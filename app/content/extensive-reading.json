@@ -4328,5 +4328,1041 @@
     "speakingPrompt": "Retell Mary’s discovery in 30–60 seconds. Describe what she notices, how she searches, and what she can and cannot conclude about the garden.",
     "speakingPromptZh": "用30—60秒复述玛丽的发现：她注意到什么、怎样寻找，以及她能得出和还不能得出的结论。",
     "sourceExcerptSha256": "2f6f918510a57af9aa259ccba1744f52d7c5a0b55638d9570d32984dc1a4aedc"
+  },
+  {
+    "date": "2026-11-01",
+    "title": "The Wonderful Wizard of Oz — Preparing for the Journey (Original Excerpt)",
+    "titleZh": "《绿野仙踪》：准备出发（原文节选）",
+    "author": "L. Frank Baum",
+    "work": "The Wonderful Wizard of Oz",
+    "chapter": "Chapter III — How Dorothy Saved the Scarecrow",
+    "sourceUrl": "https://www.gutenberg.org/files/55/55-h/55-h.htm",
+    "sourceType": "public-domain excerpt",
+    "sourceVerifiedOn": "2026-11-09",
+    "rightsNote": "英文出自L. Frank Baum（1856—1919）的公版作品。Project Gutenberg书目#55标明Public domain in the USA。保留连续原文，仅调整段落换行；中文翻译、理解题、短语和听说任务是原创配套内容。",
+    "sourceNote": "2026-10-29实际打开Project Gutenberg原文及书目#55核验。选取第三章开头从“When Dorothy was left alone”至“laying a white cloth over the top.”的连续四段。背景：多萝西准备前往翡翠城寻求返回家乡的方法；这是1900年出版的文学作品。 2026-11-09发布前再次对照在线原文，连续全文匹配。",
+    "category": "Public-domain classic — original excerpt",
+    "text": "When Dorothy was left alone she began to feel hungry. So she went to the cupboard and cut herself some bread, which she spread with butter. She gave some to Toto, and taking a pail from the shelf she carried it down to the little brook and filled it with clear, sparkling water. Toto ran over to the trees and began to bark at the birds sitting there.\n\nDorothy went to get him, and saw such delicious fruit hanging from the branches that she gathered some of it, finding it just what she wanted to help out her breakfast.\n\nThen she went back to the house, and having helped herself and Toto to a good drink of the cool, clear water, she set about making ready for the journey to the City of Emeralds.\n\nDorothy had only one other dress, but that happened to be clean and was hanging on a peg beside her bed. It was gingham, with checks of white and blue; and although the blue was somewhat faded with many washings, it was still a pretty frock. The girl washed herself carefully, dressed herself in the clean gingham, and tied her pink sunbonnet on her head. She took a little basket and filled it with bread from the cupboard, laying a white cloth over the top.",
+    "textZh": "多萝西独自留下后，开始觉得饿了。于是她走到橱柜前，给自己切了些面包，抹上黄油。她给了托托一些面包，又从架子上拿下一个桶，提到小溪边，装满清澈、闪亮的溪水。托托跑到树边，开始朝停在那里的鸟叫。\n\n多萝西去找它，看见树枝上挂着如此诱人的果实，便摘了一些，觉得正好可以丰富自己的早餐。\n\n随后她回到屋里，自己和托托痛快地喝了些清凉澄澈的水，便开始为前往翡翠城的旅程做准备。\n\n多萝西只另外有一条裙子，不过恰好是干净的，挂在床边的木钉上。那是一条蓝白格子棉布裙；虽然蓝色因为洗了很多次而有些褪色，它仍是一条漂亮裙子。女孩仔细洗漱，穿上干净的格子布裙，把粉红色遮阳帽系在头上。她拿来一个小篮子，从橱柜里装了些面包，再在上面盖上一块白布。",
+    "keyPhrases": [
+      {
+        "en": "filled it with clear, sparkling water",
+        "zh": "把它装满清澈、闪亮的水；fill...with...把……装满……"
+      },
+      {
+        "en": "set about making ready",
+        "zh": "着手做准备；set about后接动名词"
+      },
+      {
+        "en": "although the blue was somewhat faded",
+        "zh": "尽管蓝色有些褪色；although引导让步状语从句"
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "What does Dorothy do before preparing for the journey?",
+        "promptZh": "多萝西准备旅程之前做了什么？",
+        "options": [
+          "She asks the birds to carry her basket.",
+          "She eats and obtains water for herself and Toto.",
+          "She buys a new dress in the city.",
+          "She leaves the bread beside the brook."
+        ],
+        "optionsZh": [
+          "请鸟帮她提篮子。",
+          "吃东西，并为自己和托托取水。",
+          "在城里买一条新裙子。",
+          "把面包留在小溪边。"
+        ],
+        "answer": 1,
+        "explanation": "前三段依次写取面包、取水、摘水果及喝水，之后才着手准备旅程。",
+        "tag": "extensive"
+      },
+      {
+        "prompt": "What is true about the dress Dorothy chooses?",
+        "promptZh": "关于多萝西选择的裙子，哪项正确？",
+        "options": [
+          "It is completely new and bright red.",
+          "It is dirty and has no pattern.",
+          "It is clean, although the blue color has faded somewhat.",
+          "It is borrowed from someone in the City of Emeralds."
+        ],
+        "optionsZh": [
+          "全新且鲜红。",
+          "脏且没有图案。",
+          "干净，不过蓝色有些褪色。",
+          "从翡翠城某人那里借来。"
+        ],
+        "answer": 2,
+        "explanation": "末段说裙子clean、蓝白格子，蓝色因多次洗涤而faded；不能把褪色等同于脏。",
+        "tag": "extensive"
+      }
+    ],
+    "listeningTip": "先盲听抓吃饭、取水、换衣、装篮子的动作顺序，再带文精听与查词。选三组动作句做影子跟读，最后隐藏原文复述。浏览器合成朗读可调速、暂停、继续、停止，不是真题录音或专业有声书。",
+    "speakingPrompt": "Retell Dorothy’s preparations in 30–60 seconds. Put her actions in order, and describe what she takes for the journey.",
+    "speakingPromptZh": "用30—60秒复述多萝西的出发准备：按顺序说出她的行动，并描述她带上的东西。",
+    "sourceExcerptSha256": "93cce76d4c2bb838473d096c49f14ee5742fb3accf98d318e73db8290b4afb8b"
+  },
+  {
+    "date": "2026-11-02",
+    "title": "Alice’s Adventures in Wonderland — Room at the Tea Table (Original Excerpt)",
+    "titleZh": "《爱丽丝漫游奇境记》：茶桌边的位置（原文节选）",
+    "author": "Lewis Carroll",
+    "work": "Alice’s Adventures in Wonderland",
+    "chapter": "Chapter VII — A Mad Tea-Party",
+    "sourceUrl": "https://www.gutenberg.org/files/11/11-h/11-h.htm",
+    "sourceType": "public-domain excerpt",
+    "sourceVerifiedOn": "2026-11-09",
+    "rightsNote": "英文出自Lewis Carroll（1832—1898）的公版作品，Project Gutenberg书目#11标明Public domain in the USA。保留连续原文，不改写或拼接。中文翻译、理解题、短语和听说任务是原创配套内容。",
+    "sourceNote": "2026-10-30实际打开Project Gutenberg原文和书目#11核验。节选第七章开头从“There was a table set out”至“a great many more than three.”的连续原文。它是文学作品情节，不是新闻。 2026-11-09发布前再次对照在线原文，连续全文匹配。",
+    "category": "Public-domain classic — original excerpt",
+    "text": "There was a table set out under a tree in front of the house, and the March Hare and the Hatter were having tea at it: a Dormouse was sitting between them, fast asleep, and the other two were using it as a cushion, resting their elbows on it, and talking over its head. “Very uncomfortable for the Dormouse,” thought Alice; “only, as it’s asleep, I suppose it doesn’t mind.”\n\nThe table was a large one, but the three were all crowded together at one corner of it: “No room! No room!” they cried out when they saw Alice coming. “There’s plenty of room!” said Alice indignantly, and she sat down in a large arm-chair at one end of the table.\n\n“Have some wine,” the March Hare said in an encouraging tone.\n\nAlice looked all round the table, but there was nothing on it but tea. “I don’t see any wine,” she remarked.\n\n“There isn’t any,” said the March Hare.\n\n“Then it wasn’t very civil of you to offer it,” said Alice angrily.\n\n“It wasn’t very civil of you to sit down without being invited,” said the March Hare.\n\n“I didn’t know it was your table,” said Alice; “it’s laid for a great many more than three.”",
+    "textZh": "屋前的一棵树下摆着一张桌子，三月兔和帽匠正在那里喝茶。一只睡鼠坐在他们中间，睡得很沉；另两位把它当作靠垫，将胳膊肘放在它身上，越过它的头交谈。“睡鼠这样一定很不舒服，”爱丽丝想，“不过，既然它睡着了，我想它也不在意。”\n\n桌子很大，可那三位全挤在一个角落。看见爱丽丝走来，他们喊：“没地方！没地方！”“地方多得很！”爱丽丝气愤地说，在桌子一端的一把大扶手椅上坐了下来。\n\n“喝点葡萄酒吧。”三月兔用鼓励的语气说。\n\n爱丽丝环顾整张桌子，可桌上除了茶什么也没有。“我没看见葡萄酒。”她说。\n\n“是没有。”三月兔说。\n\n“那么，你请我喝它就很不礼貌。”爱丽丝生气地说。\n\n“你未经邀请就坐下，也很不礼貌。”三月兔说。\n\n“我不知道这是你的桌子，”爱丽丝说，“这里摆的餐具可远不止三个人用。”",
+    "keyPhrases": [
+      {
+        "en": "fast asleep",
+        "zh": "熟睡；fast在这里表示“沉沉地”，不是“快速地”"
+      },
+      {
+        "en": "plenty of room",
+        "zh": "充足的空间；room在这里是不可数名词“空间”"
+      },
+      {
+        "en": "without being invited",
+        "zh": "未经邀请；without后接动名词的被动形式being invited"
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "Why does Alice disagree with the cry of “No room”?",
+        "promptZh": "爱丽丝为什么不同意“没地方”的说法？",
+        "options": [
+          "The table is large and the others occupy just one corner.",
+          "She has already received a written invitation.",
+          "She wants to remove the table from the tree.",
+          "The Dormouse has offered her its chair."
+        ],
+        "optionsZh": [
+          "桌子很大，其他人只挤在一角。",
+          "她已经收到书面邀请。",
+          "她想把桌子从树下搬走。",
+          "睡鼠把椅子让给了她。"
+        ],
+        "answer": 0,
+        "explanation": "第二段说明桌子large，但三位都crowded together at one corner，因此爱丽丝认为空间很多。",
+        "tag": "extensive"
+      },
+      {
+        "prompt": "What makes the offer of wine unusual?",
+        "promptZh": "请喝葡萄酒这件事奇怪在哪里？",
+        "options": [
+          "The wine belongs to Alice.",
+          "Everyone is already drinking it.",
+          "There is no wine on the table.",
+          "The wine is hidden under the cushion."
+        ],
+        "optionsZh": [
+          "酒属于爱丽丝。",
+          "大家已经都在喝酒。",
+          "桌上根本没有葡萄酒。",
+          "酒藏在靠垫下面。"
+        ],
+        "answer": 2,
+        "explanation": "爱丽丝只看到茶；三月兔也明确说There isn’t any，指根本没有酒。",
+        "tag": "extensive"
+      }
+    ],
+    "listeningTip": "先盲听辨认谁说“没地方”和谁请喝酒，再带文精听与查词。选三组对话做影子跟读，注意语气与转折。最后隐藏原文复述。浏览器合成朗读可调速、暂停、继续和停止，不是真题录音或专业有声书。",
+    "speakingPrompt": "Retell the tea-table scene in 30–60 seconds. Explain why Alice thinks there is room and why she objects to the offer of wine.",
+    "speakingPromptZh": "用30—60秒复述茶桌场景，解释爱丽丝为什么认为有空位，以及为什么反对请她喝酒的做法。",
+    "sourceExcerptSha256": "91b31f4db38ccd3e95cf47aed9714cf93c302ebb8e960179d858b11c1b3d95cd"
+  },
+  {
+    "date": "2026-11-03",
+    "title": "The Adventures of Tom Sawyer — A Reason to Try Again",
+    "titleZh": "《汤姆·索亚历险记》：再次尝试的动力",
+    "author": "Mark Twain",
+    "work": "The Adventures of Tom Sawyer",
+    "chapter": "Chapter IV — Mary encourages Tom (continuous excerpt)",
+    "sourceUrl": "https://www.gutenberg.org/files/74/74-h/74-h.htm",
+    "sourceType": "public-domain excerpt",
+    "sourceVerifiedOn": "2026-11-09",
+    "rightsNote": "Mark Twain（1835—1910）作品，初版1876年；Project Gutenberg #74 公版英文原文连续节选。中文翻译、理解题与听说练习为本工具配套编写。",
+    "sourceNote": "2026-11-03实际打开Project Gutenberg第IV章核对，从“Oh, Tom, you poor thick-headed thing”至“called off to dress for Sunday-school.”的连续原文；没有改写或跨段拼接。情节为文学作品内容，不是新闻或四级真题。 2026-11-09发布前再次对照在线原文，连续全文匹配。",
+    "category": "Public-domain classic — original excerpt",
+    "text": "“Oh, Tom, you poor thick-headed thing, I’m not teasing you. I wouldn’t do that. You must go and learn it again. Don’t you be discouraged, Tom, you’ll manage it—and if you do, I’ll give you something ever so nice. There, now, that’s a good boy.”\n\n“All right! What is it, Mary, tell me what it is.”\n\n“Never you mind, Tom. You know if I say it’s nice, it is nice.”\n\n“You bet you that’s so, Mary. All right, I’ll tackle it again.”\n\nAnd he did “tackle it again”—and under the double pressure of curiosity and prospective gain he did it with such spirit that he accomplished a shining success. Mary gave him a brand-new “Barlow” knife worth twelve and a half cents; and the convulsion of delight that swept his system shook him to his foundations.\n\nTrue, the knife would not cut anything, but it was a “sure-enough” Barlow, and there was inconceivable grandeur in that—though where the Western boys ever got the idea that such a weapon could possibly be counterfeited to its injury is an imposing mystery and will always remain so, perhaps. Tom contrived to scarify the cupboard with it, and was arranging to begin on the bureau, when he was called off to dress for Sunday-school.",
+    "textZh": "“哦，汤姆，你这个可怜的小笨蛋，我不是在逗你。我不会那么做的。你得再去学一遍。别灰心，汤姆，你会学会的——要是你学会了，我就送你一样非常好的东西。好了，这才是好孩子。”\n\n“好吧！是什么，玛丽，告诉我是什么。”\n\n“先别管，汤姆。你知道，我说它好，它就一定好。”\n\n“那当然，玛丽。好吧，我再试一次。”\n\n他的确“再试了一次”。在好奇心和预期奖赏的双重推动下，他干劲十足，取得了出色的成功。玛丽给了他一把全新的“巴洛”小刀，值十二个半美分；一阵狂喜席卷全身，令他激动得浑身发抖。\n\n诚然，这把刀什么也切不动，但它是一把“货真价实”的巴洛小刀，这就有着难以想象的光彩——然而，西部的男孩们究竟从哪儿得来这种想法，觉得这样一件器物还可能被仿造得更差，实在是个难解之谜，也许永远如此。汤姆设法用它在碗柜上划出了痕迹，正准备对五斗柜动手时，有人叫他去换衣服，准备上主日学校。",
+    "keyPhrases": [
+      {
+        "en": "Don’t you be discouraged",
+        "zh": "别灰心；原文为口语祈使句"
+      },
+      {
+        "en": "under the double pressure of curiosity and prospective gain",
+        "zh": "在好奇心与预期奖赏的双重推动下"
+      },
+      {
+        "en": "tackle it again",
+        "zh": "再次着手应对这件事"
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "What helps motivate Tom to try again?",
+        "promptZh": "是什么推动汤姆再次尝试？",
+        "options": [
+          "A promise of something nice and curiosity about it.",
+          "A request to repair the cupboard immediately.",
+          "A wish to buy a new book with his own money.",
+          "A warning that Mary will stop speaking to him."
+        ],
+        "optionsZh": [
+          "一份好东西的许诺，以及他对此的好奇。",
+          "立即维修碗柜的要求。",
+          "想用自己的钱买新书。",
+          "玛丽不再与他说话的警告。"
+        ],
+        "answer": 0,
+        "explanation": "叙述者明确提到curiosity与prospective gain，前文玛丽许诺一件好东西。",
+        "tag": "extensive"
+      },
+      {
+        "prompt": "Which detail creates a humorous contrast in the final paragraph?",
+        "promptZh": "末段的哪一细节形成幽默对比？",
+        "options": [
+          "Mary refuses to give Tom any reward.",
+          "Tom cannot find the cupboard.",
+          "The prized knife cannot actually cut anything.",
+          "The knife costs much more than Tom expected."
+        ],
+        "optionsZh": [
+          "玛丽拒绝奖励汤姆。",
+          "汤姆找不到碗柜。",
+          "备受珍视的小刀实际上什么也切不动。",
+          "小刀比汤姆预想的贵得多。"
+        ],
+        "answer": 2,
+        "explanation": "前段极写汤姆的狂喜，末段却说knife would not cut anything，构成功用与珍视程度的反差。",
+        "tag": "extensive"
+      }
+    ],
+    "listeningTip": "浏览器合成朗读（非原著有声书或真题录音）。先盲听人物与奖赏，再带文精听并查词；以三条关键短语所在的句子为3组影子跟读。保留原著口语用法，理解后用标准英语脱稿复述。",
+    "speakingPrompt": "In 30–60 seconds, explain how Mary encourages Tom, why he tries again, and what makes his reward amusing.",
+    "speakingPromptZh": "用30—60秒说明玛丽怎样鼓励汤姆、他为何再次尝试，以及奖品有何令人发笑之处。",
+    "sourceExcerptSha256": "57da3efb06448303d61a029bc4736c097005c6eab09a525f904a049af3d03792"
+  },
+  {
+    "date": "2026-11-04",
+    "title": "The Secret Garden — A Door Behind the Ivy",
+    "titleZh": "《秘密花园》：常春藤后面的门",
+    "author": "Frances Hodgson Burnett",
+    "work": "The Secret Garden",
+    "chapter": "Chapter VIII — The Robin Who Showed the Way (door discovery excerpt)",
+    "sourceUrl": "https://www.gutenberg.org/files/113/113-h/113-h.htm",
+    "sourceType": "public-domain excerpt",
+    "sourceVerifiedOn": "2026-11-09",
+    "rightsNote": "Frances Hodgson Burnett（1849—1924）作品，初版1911年；Project Gutenberg #113 公版英文原文连续节选。中文翻译、理解题和听说练习为本工具配套编写。",
+    "sourceNote": "2026-11-03实际打开Project Gutenberg第VIII章，核对从“One of the nice little gusts of wind”至“which her fingers found a hole in?”的连续三段原文。无改写或拼接；为真实出版名著的小说情节，不是新闻。 2026-11-09发布前再次对照在线原文，连续全文匹配。",
+    "category": "Public-domain classic — original excerpt",
+    "text": "One of the nice little gusts of wind rushed down the walk, and it was a stronger one than the rest. It was strong enough to wave the branches of the trees, and it was more than strong enough to sway the trailing sprays of untrimmed ivy hanging from the wall. Mary had stepped close to the robin, and suddenly the gust of wind swung aside some loose ivy trails, and more suddenly still she jumped toward it and caught it in her hand.\n\nThis she did because she had seen something under it—a round knob which had been covered by the leaves hanging over it. It was the knob of a door.\n\nShe put her hands under the leaves and began to pull and push them aside. Thick as the ivy hung, it nearly all was a loose and swinging curtain, though some had crept over wood and iron. Mary’s heart began to thump and her hands to shake a little in her delight and excitement. The robin kept singing and twittering away and tilting his head on one side, as if he were as excited as she was. What was this under her hands which was square and made of iron and which her fingers found a hole in?",
+    "textZh": "一阵令人愉快的小风沿着小径吹来，比其他阵风更强。它强到足以摇动树枝，更足以让墙上垂下的、未经修剪的常春藤枝条摆动。玛丽已经走到知更鸟附近，突然，风把一些松散的藤条吹向一边；她随即更突然地跳过去，用手抓住了它。\n\n她这样做，是因为看到了藤条下面的东西——一个圆把手，原先被垂在上面的叶子遮住了。那是一扇门的把手。\n\n她把手伸到叶子下面，开始将叶子拉开、推到一旁。虽然常春藤垂得很密，却几乎全像一道松散摇摆的帘子，尽管有些藤蔓爬到了木头和铁件上。玛丽的心开始怦怦跳，双手也因喜悦和兴奋而微微颤抖。知更鸟不停地歌唱、啁啾，把头歪向一边，仿佛与她同样兴奋。她手底下这个方方正正、由铁制成、手指还能摸到一个孔的东西，究竟是什么呢？",
+    "keyPhrases": [
+      {
+        "en": "swung aside some loose ivy trails",
+        "zh": "把一些松散的常春藤藤条吹向一边"
+      },
+      {
+        "en": "Thick as the ivy hung",
+        "zh": "虽然常春藤垂得很密；形容词前置的让步结构"
+      },
+      {
+        "en": "in her delight and excitement",
+        "zh": "在她喜悦而兴奋之时"
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "What first allows Mary to notice the door knob?",
+        "promptZh": "是什么最先让玛丽注意到门把手？",
+        "options": [
+          "The robin carries a key to her.",
+          "A stronger gust of wind moves some ivy aside.",
+          "Someone opens the door from inside.",
+          "All the leaves suddenly fall from the wall."
+        ],
+        "optionsZh": [
+          "知更鸟把钥匙送给她。",
+          "一阵更强的风把一些常春藤吹开。",
+          "有人从里面开门。",
+          "墙上的叶子突然全部落下。"
+        ],
+        "answer": 1,
+        "explanation": "第一段的风吹开藤条，第二段说明她看到了此前被叶子盖住的圆把手。",
+        "tag": "extensive"
+      },
+      {
+        "prompt": "How is Mary’s reaction mainly shown?",
+        "promptZh": "作者主要怎样表现玛丽的反应？",
+        "options": [
+          "Through a letter she writes to her uncle.",
+          "Through a warning spoken by another child.",
+          "Through an explanation that she feels bored.",
+          "Through her quick movements, beating heart, and shaking hands."
+        ],
+        "optionsZh": [
+          "通过她写给叔叔的信。",
+          "通过另一个孩子的警告。",
+          "通过她觉得无聊的解释。",
+          "通过她迅速的动作、跳动的心和颤抖的手。"
+        ],
+        "answer": 3,
+        "explanation": "jumped、heart began to thump、hands to shake等动作和身体反应共同表现兴奋。",
+        "tag": "extensive"
+      }
+    ],
+    "listeningTip": "先盲听抓住“风—发现—动作”的顺序，再带文精听和查词；将三条关键短语放回原句，分3组影子跟读。最后隐藏原文，用30—60秒复述发现经过。使用浏览器合成朗读，可调速、暂停、继续和停止，不是真题录音。",
+    "speakingPrompt": "Retell Mary’s discovery in 30–60 seconds. Describe what the wind changes, what Mary sees, and which actions reveal her feelings.",
+    "speakingPromptZh": "用30—60秒复述玛丽的发现：风改变了什么、她看到了什么，以及哪些动作表现了她的心情。",
+    "sourceExcerptSha256": "1f1595c121ddd10d8c46525e0df165358465197036efa525dc3c2d7b45f54506"
+  },
+  {
+    "date": "2026-11-05",
+    "title": "Black Beauty — The Sound of the Hunt",
+    "titleZh": "《黑骏马》：远处传来的猎犬声",
+    "author": "Anna Sewell",
+    "work": "Black Beauty",
+    "chapter": "Part I, Chapter 02 — The Hunt (opening excerpt)",
+    "sourceUrl": "https://www.gutenberg.org/files/271/271-h/271-h.htm",
+    "sourceType": "public-domain excerpt",
+    "sourceVerifiedOn": "2026-11-09",
+    "rightsNote": "作品初版1877年，Anna Sewell（1820—1878）；Project Gutenberg 电子书271标注美国公版。使用连续英文原文节选，中文翻译及学习题为本工具配套编写。",
+    "sourceNote": "已于2026-11-02实际打开 Project Gutenberg 原文核对：第一部分第02章开头，连续节选至“at the top of their voices.”，未改写、未拼接；本文为名著原文，不是新闻或四级真题。 2026-11-09发布前再次对照在线原文，连续全文匹配。",
+    "category": "Public-domain classic — original excerpt",
+    "text": "Before I was two years old a circumstance happened which I have never forgotten. It was early in the spring; there had been a little frost in the night, and a light mist still hung over the woods and meadows. I and the other colts were feeding at the lower part of the field when we heard, quite in the distance, what sounded like the cry of dogs.\n\nThe oldest of the colts raised his head, pricked his ears, and said, “There are the hounds!” and immediately cantered off, followed by the rest of us to the upper part of the field, where we could look over the hedge and see several fields beyond. My mother and an old riding horse of our master's were also standing near, and seemed to know all about it.\n\n“They have found a hare,” said my mother, “and if they come this way we shall see the hunt.”\n\nAnd soon the dogs were all tearing down the field of young wheat next to ours. I never heard such a noise as they made. They did not bark, nor howl, nor whine, but kept on a “yo! yo, o, o! yo! yo, o, o!” at the top of their voices.",
+    "textZh": "在我还不满两岁的时候，发生了一件我一直没有忘记的事。那是初春，夜里下过一点霜，薄雾仍笼罩着树林和草地。我和其他小马正在田地较低的地方吃草，这时听见远处传来像是狗叫的声音。\n\n小马中年纪最大的一匹抬起头，竖起耳朵，说：“猎犬来了！”然后立刻小跑着离开，我们其余的马跟着它来到田地较高的地方，从那里可以越过树篱，看见更远处的几片田地。我的母亲和主人一匹年老的骑乘马也站在附近，看起来对这件事很熟悉。\n\n“它们发现了一只野兔，”母亲说，“要是它们往这边来，我们就能看到打猎了。”\n\n很快，狗群便沿着我们旁边那块长着麦苗的田地飞奔而来。我从未听过它们发出那样的喧闹声。它们不是普通地吠叫、嗥叫或呜咽，而是扯着嗓子不停地发出“哟！哟，哦，哦！哟！哟，哦，哦！”的叫声。",
+    "keyPhrases": [
+      {
+        "en": "quite in the distance",
+        "zh": "在相当远的地方"
+      },
+      {
+        "en": "pricked his ears",
+        "zh": "竖起耳朵，表示警觉或注意"
+      },
+      {
+        "en": "seemed to know all about it",
+        "zh": "似乎对这件事很熟悉"
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "Why did the young horses move to the upper part of the field?",
+        "promptZh": "小马们为什么来到田地较高的地方？",
+        "options": [
+          "To escape from a flood.",
+          "To get a better view beyond the hedge.",
+          "To find their evening food.",
+          "To avoid speaking to the older horses."
+        ],
+        "optionsZh": [
+          "躲避洪水。",
+          "更清楚地看到树篱外的情况。",
+          "寻找晚上的食物。",
+          "避免与年长的马交谈。"
+        ],
+        "answer": 1,
+        "explanation": "原文说明从高处能够 look over the hedge and see several fields beyond，即获得更开阔的视野；没有洪水或觅食的依据。",
+        "tag": "extensive"
+      },
+      {
+        "prompt": "What can be inferred about the narrator’s mother?",
+        "promptZh": "可以推断叙述者的母亲怎样？",
+        "options": [
+          "She is familiar with the activity taking place.",
+          "She cannot hear the approaching dogs.",
+          "She wants the colts to join the hunters.",
+          "She knows that the dogs will certainly come closer."
+        ],
+        "optionsZh": [
+          "她熟悉正在发生的活动。",
+          "她听不到靠近的狗。",
+          "她希望小马加入猎人。",
+          "她知道狗一定会继续靠近。"
+        ],
+        "answer": 0,
+        "explanation": "母亲解释猎犬发现了野兔，且叙述者说她似乎很了解情况，因此可以推断她熟悉狩猎；if 表示条件，不能把它推成一定发生。",
+        "tag": "extensive"
+      }
+    ],
+    "listeningTip": "浏览器合成朗读（非真人名著录音）：第一遍只听季节、声音和移动方向；带文查词后，将“听见狗叫—移到高处—母亲解释”分为3组影子跟读；最后不看原文复述。",
+    "speakingPrompt": "In 30–60 seconds, retell what the young horses heard, where they moved, and what the mother explained. Use past-tense verbs and distinguish what they observed from what they expected.",
+    "speakingPromptZh": "用30—60秒复述小马听到了什么、移动到哪里，以及母亲如何解释。使用过去时，并区分他们实际观察到的事与预期会发生的事。",
+    "sourceExcerptSha256": "a3ecf641780f278c1bbf421dbea1513e552eebc5515269c40fe7e69047324d82"
+  },
+  {
+    "date": "2026-11-06",
+    "title": "Black Beauty Travels by Train",
+    "titleZh": "《黑骏马》：第一次坐火车",
+    "author": "Anna Sewell",
+    "work": "Black Beauty",
+    "chapter": "Chapter 27 — Ruined and Going Downhill",
+    "sourceUrl": "https://www.gutenberg.org/files/271/271-h/271-h.htm",
+    "sourceType": "public-domain excerpt",
+    "sourceVerifiedOn": "2026-11-10",
+    "rightsNote": "英文为公版名著连续原文。中文翻译、题目、解析及听说任务为配套内容。",
+    "sourceNote": "已于2026-11-09核对Project Gutenberg第271号电子书所列章节。 2026-11-10发布前再次对照在线原文，连续全文匹配。",
+    "category": "公版名著原文",
+    "text": "Through the recommendation of York, I was bought by the master of the livery stables. I had to go by train, which was new to me, and required a good deal of courage the first time; but as I found the puffing, rushing, whistling, and, more than all, the trembling of the horse-box in which I stood did me no real harm, I soon took it quietly. When I reached the end of my journey I found myself in a tolerably comfortable stable, and well attended to. These stables were not so airy and pleasant as those I had been used to. The stalls were laid on a slope instead of being level, and as my head was kept tied to the manger, I was obliged always to stand on the slope, which was very fatiguing. Men do not seem to know yet that horses can do more work if they can stand comfortably and can turn about; however, I was well fed and well cleaned, and, on the whole, I think our master took as much care of us as he could. He kept a good many horses and carriages of different kinds for hire. Sometimes his own men drove them; at others, the horse and chaise were let to gentlemen or ladies who drove themselves.",
+    "textZh": "经约克推荐，出租车马行的主人买下了我。我不得不坐火车，这对我是新鲜事，第一次很需要勇气。可是，我发现喷气声、疾驶声、汽笛声，尤其是脚下运马车厢的震动并没有真正伤害我，便很快安静地接受了。旅途结束后，我被安置在还算舒服的马厩，得到妥善照料。这些马厩没有我过去住惯的那样通风、舒适。马栏的地面是斜的，我的头拴在食槽边，便只得一直站在斜坡上，十分疲累。人们似乎还不知道，马如果站得舒适，还能转身，就能干更多活。不过我吃得好，身上也刷得干净。总的来说，我想主人已经尽力照料我们了。他备有许多马和各式马车供人租用。有时由他手下的人驾车，有时则把马和轻便马车租给自己驾车的先生女士。",
+    "keyPhrases": [
+      {
+        "en": "a good deal of courage",
+        "zh": "很大的勇气"
+      },
+      {
+        "en": "instead of being level",
+        "zh": "没有保持水平，地面反而倾斜"
+      },
+      {
+        "en": "on the whole",
+        "zh": "总体而言"
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "Why does the horse grow calm on the train?",
+        "promptZh": "马为何在火车上平静下来？",
+        "options": [
+          "It can run outside.",
+          "It finds the movement harmless.",
+          "The driver stops.",
+          "It falls asleep."
+        ],
+        "optionsZh": [
+          "能在外面跑。",
+          "它发现震动没有伤害自己。",
+          "司机停车了。",
+          "它睡着了。"
+        ],
+        "answer": 1,
+        "explanation": "叙述者先害怕，确认各种声响和震动无害后便平静了。",
+        "tag": "extensive"
+      },
+      {
+        "prompt": "What makes standing tiring?",
+        "promptZh": "为什么站立很累？",
+        "options": [
+          "A long rope.",
+          "An empty stall.",
+          "A noisy yard.",
+          "A sloping floor and a tied head."
+        ],
+        "optionsZh": [
+          "绳子太长。",
+          "马栏空荡。",
+          "院子吵闹。",
+          "地面倾斜且头被拴着。"
+        ],
+        "answer": 3,
+        "explanation": "两项条件合在一起使它无法换到舒适的地方。",
+        "tag": "extensive"
+      }
+    ],
+    "listeningTip": "先盲听抓住叙述者的态度，再带文查词。选三组短句做影子跟读，最后合上原文复述。可调速、暂停、继续或停止合成朗读。",
+    "speakingPrompt": "In 30–60 seconds, explain why the train became less frightening and why the new stable still caused discomfort.",
+    "speakingPromptZh": "用30—60秒说明火车为何不再可怕，新马厩又为何让黑骏马不舒服。",
+    "sourceExcerptSha256": "51dcf63a4b23a9ad90658ce3fec2547298edca40211d4092c4dde09af1dea304"
+  },
+  {
+    "date": "2026-11-07",
+    "title": "A First Look at Birtwick Park",
+    "titleZh": "《黑骏马》初到庄园",
+    "author": "Anna Sewell",
+    "work": "Black Beauty",
+    "chapter": "Chapter 4 — Birtwick Park",
+    "sourceUrl": "https://www.gutenberg.org/files/271/271-h/271-h.htm",
+    "sourceType": "public-domain excerpt",
+    "sourceVerifiedOn": "2026-11-10",
+    "rightsNote": "英文为公版名著连续原文。中文翻译、题目、解析及听说任务为配套内容。",
+    "sourceNote": "已于2026-11-09核对Project Gutenberg第271号电子书所列章节。 2026-11-10发布前再次对照在线原文，连续全文匹配。",
+    "category": "公版名著原文",
+    "text": "At this time I used to stand in the stable and my coat was brushed every day till it shone like a rook's wing. It was early in May, when there came a man from Squire Gordon's, who took me away to the hall. My master said, “Good-by, Darkie; be a good horse, and always do your best.” I could not say “good-by”, so I put my nose into his hand; he patted me kindly, and I left my first home. As I lived some years with Squire Gordon, I may as well tell something about the place. Squire Gordon's park skirted the village of Birtwick. It was entered by a large iron gate, at which stood the first lodge, and then you trotted along on a smooth road between clumps of large old trees; then another lodge and another gate, which brought you to the house and the gardens. Beyond this lay the home paddock, the old orchard, and the stables. There was accommodation for many horses and carriages; but I need only describe the stable into which I was taken; this was very roomy, with four good stalls; a large swinging window opened into the yard, which made it pleasant and airy.",
+    "textZh": "那时我常站在马厩里，每天有人给我刷毛，一直刷到毛像秃鼻乌鸦的翅膀一样发亮。五月初，戈登乡绅家来了个人，把我带往府上。主人说，再见，小黑，做匹好马，凡事尽力。我说不出再见，就把鼻子放到他手心。他温和地拍拍我，我离开了第一个家。我在戈登乡绅那里住过几年，不妨讲讲那个地方。庄园沿着伯特威克村边缘延伸。进门是一扇大铁门和第一座门房，接着沿平坦的路从一丛丛老树之间小跑过去，再经过一座门房和一道门，就到了住宅和花园。再往前是围场、老果园和马厩。这里可容纳许多马匹和马车。我只说自己住的马厩吧，里面宽敞，有四个好马栏。一扇可开合的大窗通向院子，室内舒适又通风。",
+    "keyPhrases": [
+      {
+        "en": "do your best",
+        "zh": "尽力而为"
+      },
+      {
+        "en": "as well tell",
+        "zh": "不妨讲一讲（may as well tell）"
+      },
+      {
+        "en": "was taken",
+        "zh": "被带到"
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "How does the horse say goodbye?",
+        "promptZh": "马怎样道别？",
+        "options": [
+          "It kicks a gate.",
+          "It cries aloud.",
+          "It puts its nose into a hand.",
+          "It refuses to leave."
+        ],
+        "optionsZh": [
+          "踢门。",
+          "大叫。",
+          "把鼻子放进主人手心。",
+          "拒绝离开。"
+        ],
+        "answer": 2,
+        "explanation": "叙述者无法用话语道别，而以接触回应。",
+        "tag": "extensive"
+      },
+      {
+        "prompt": "What made the stable airy?",
+        "promptZh": "马厩为何通风？",
+        "options": [
+          "A large window.",
+          "A narrow road.",
+          "An iron gate.",
+          "An orchard wall."
+        ],
+        "optionsZh": [
+          "一扇大窗。",
+          "狭窄道路。",
+          "铁门。",
+          "果园的墙。"
+        ],
+        "answer": 0,
+        "explanation": "原文结尾将空气流通归因于朝向院子的大窗。",
+        "tag": "extensive"
+      }
+    ],
+    "listeningTip": "先盲听抓住叙述者的态度，再带文查词。选三组短句做影子跟读，最后合上原文复述。可调速、暂停、继续或停止合成朗读。",
+    "speakingPrompt": "Describe the horse's farewell and its route to the new stable in 30–60 seconds.",
+    "speakingPromptZh": "用30—60秒讲述黑骏马怎样道别，又经过哪些地方到达新马厩。",
+    "sourceExcerptSha256": "6b6a88b4cdb16588f5d21ee39ddd9d00451f74a5341a0ecc1500f899580307d3"
+  },
+  {
+    "date": "2026-11-08",
+    "title": "Learning to Carry a Rider",
+    "titleZh": "《黑骏马》初受训练",
+    "author": "Anna Sewell",
+    "work": "Black Beauty",
+    "chapter": "Chapter 3 — My Breaking In",
+    "sourceUrl": "https://www.gutenberg.org/files/271/271-h/271-h.htm",
+    "sourceType": "public-domain excerpt",
+    "sourceVerifiedOn": "2026-11-10",
+    "rightsNote": "英文为公版名著连续原文。中文翻译、题目、解析及听说任务为配套内容。",
+    "sourceNote": "已于2026-11-09核对Project Gutenberg第271号电子书所列章节。 2026-11-10发布前再次对照在线原文，连续全文匹配。",
+    "category": "公版名著原文",
+    "text": "I was now beginning to grow handsome; my coat had grown fine and soft, and was bright black. I had one white foot and a pretty white star on my forehead. I was thought very handsome; my master would not sell me till I was four years old; he said lads ought not to work like men, and colts ought not to work like horses till they were quite grown up. When I was four years old Squire Gordon came to look at me. He examined my eyes, my mouth, and my legs; he felt them all down; and then I had to walk and trot and gallop before him. He seemed to like me, and said, “When he has been well broken in he will do very well.” My master said he would break me in himself, as he should not like me to be frightened or hurt, and he lost no time about it, for the next day he began. Every one may not know what breaking in is, therefore I will describe it. It means to teach a horse to wear a saddle and bridle, and to carry on his back a man, woman or child; to go just the way they wish, and to go quietly.",
+    "textZh": "这时我开始长得漂亮了，毛变得柔细，乌黑发亮。我有一只白脚，额上有一颗漂亮的白星。大家觉得我很俊美，主人说不到四岁不卖我，孩子不该像成年人那样干活，小马也要等到完全长大才能像成年马那样工作。我四岁时戈登乡绅来看我。他检查我的眼睛、嘴和腿，上下摸了摸我的腿，又让我在他面前走、小跑、飞奔。他似乎很喜欢我，说我驯好了就会是匹很好的马。主人说要自己驯我，因为不愿我受惊或受伤。他一点没耽搁，第二天就开始了。并非人人都知道驯马是怎么回事，我就讲讲。它是教马会披鞍戴辔，背上驮个男人、女人或孩子，按照骑马人的意愿走，并且安静地走。",
+    "keyPhrases": [
+      {
+        "en": "grown up",
+        "zh": "长大了"
+      },
+      {
+        "en": "lost no time",
+        "zh": "立即行动；毫不耽搁"
+      },
+      {
+        "en": "a saddle and bridle",
+        "zh": "马鞍和马辔"
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "Why did the master wait before selling the horse?",
+        "promptZh": "主人为何等到马长大才卖？",
+        "options": [
+          "He disliked visitors.",
+          "He believed young horses needed time to grow.",
+          "He wanted a white horse.",
+          "The road was closed."
+        ],
+        "optionsZh": [
+          "不喜欢来客。",
+          "认为小马需要成长时间。",
+          "想要白马。",
+          "道路封闭。"
+        ],
+        "answer": 1,
+        "explanation": "主人把小马和孩子作比，反对过早让其承担成年负担。",
+        "tag": "extensive"
+      },
+      {
+        "prompt": "Who began training the horse?",
+        "promptZh": "谁开始驯马？",
+        "options": [
+          "A child.",
+          "A stranger.",
+          "Its master.",
+          "A rider from town."
+        ],
+        "optionsZh": [
+          "小孩。",
+          "陌生人。",
+          "原主人。",
+          "城里骑手。"
+        ],
+        "answer": 2,
+        "explanation": "主人为避免马受伤受惊，决定亲自训练。",
+        "tag": "extensive"
+      }
+    ],
+    "listeningTip": "先盲听抓住叙述者的态度，再带文查词。选三组短句做影子跟读，最后合上原文复述。可调速、暂停、继续或停止合成朗读。",
+    "speakingPrompt": "In 30–60 seconds, explain why the master waited and what the first training was meant to teach.",
+    "speakingPromptZh": "用30—60秒说明主人为何等待，以及初步训练要教什么。",
+    "sourceExcerptSha256": "1b4be0444b16aac1369bfa6ee4f7289e078c7703647fc4e069c0a968c8d2ba37"
+  },
+  {
+    "title": "The Hare and the Tortoise",
+    "titleZh": "《伊索寓言》龟兔赛跑",
+    "chapter": "The Hare and the Tortoise, p. 96",
+    "text": "A Hare was making fun of the Tortoise one day for being so slow.\n\n\"Do you ever get anywhere?\" he asked with a mocking laugh.\n\n\"Yes,\" replied the Tortoise, \"and I get there sooner than you think. I'll run you a race and prove it.\"\n\nThe Hare was much amused at the idea of running a race with the Tortoise, but for the fun of the thing he agreed. So the Fox, who had consented to act as judge, marked the distance and started the runners off.\n\nThe Hare was soon far out of sight, and to make the Tortoise feel very deeply how ridiculous it was for him to try a race with a Hare, he lay down beside the course to take a nap until the Tortoise should catch up.\n\nThe Tortoise meanwhile kept going slowly but steadily, and, after a time, passed the place where the Hare was sleeping. But the Hare slept on very peacefully; and when at last he did wake up, the Tortoise was near the goal. The Hare now ran his swiftest, but he could not overtake the Tortoise in time.\n\nThe race is not always to the swift.",
+    "textZh": "一天，兔子取笑乌龟走得太慢。\n\n“你到底能走到什么地方吗？”他讥笑着问。\n\n“当然，”乌龟答道，“我比你想的到得还早。我们比一场，我证明给你看。”\n\n兔子觉得和乌龟赛跑很可笑，但为了好玩他同意了。答应当裁判的狐狸标出了赛程，让选手们出发。\n\n兔子很快就跑得没了踪影。为了让乌龟深切体会同兔子赛跑有多荒唐，他躺在跑道旁小睡，打算等乌龟赶上来。\n\n与此同时，乌龟一直慢慢却稳稳地向前走，过了一阵便经过兔子睡觉的地方。兔子依然睡得很安稳，等他终于醒来，乌龟已接近终点。兔子使出全力飞奔，却没能及时超过乌龟。\n\n胜利并非总归跑得快的人。",
+    "keyPhrases": [
+      {
+        "en": "make fun of",
+        "zh": "取笑"
+      },
+      {
+        "en": "out of sight",
+        "zh": "在视野之外"
+      },
+      {
+        "en": "catch up",
+        "zh": "赶上"
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "Why does the Hare stop beside the course?",
+        "promptZh": "兔子为何停在赛道旁？",
+        "options": [
+          "His foot is hurt.",
+          "The judge orders a rest.",
+          "He wants to show how little he fears the race.",
+          "He has reached the goal."
+        ],
+        "optionsZh": [
+          "他的脚受伤了。",
+          "裁判命令休息。",
+          "想显出自己有多不把比赛放在眼里。",
+          "已经抵达终点。"
+        ],
+        "answer": 2,
+        "explanation": "兔子特意等乌龟赶上，试图让对方觉得挑战他很可笑。",
+        "tag": "extensive"
+      },
+      {
+        "prompt": "Which detail best explains the result?",
+        "promptZh": "哪个细节最能解释结果？",
+        "options": [
+          "The Tortoise keeps going during the Hare's nap.",
+          "The Fox moves the finish line.",
+          "The Hare chooses a longer path.",
+          "The Tortoise runs faster at the start."
+        ],
+        "optionsZh": [
+          "兔子睡觉时乌龟仍在前行。",
+          "狐狸移动了终点。",
+          "兔子选了更长的路。",
+          "乌龟起跑更快。"
+        ],
+        "answer": 0,
+        "explanation": "乌龟持续前进，在兔子睡觉时接近终点。",
+        "tag": "extensive"
+      }
+    ],
+    "speakingPrompt": "Retell the race in 30–60 seconds. Explain the purpose of the nap and its effect on the result.",
+    "speakingPromptZh": "用30—60秒复述比赛，说清小睡的目的以及它对结果的影响。",
+    "date": "2026-11-09",
+    "author": "Aesop（伊索，传统归属）",
+    "work": "The Aesop for Children",
+    "category": "公版寓言原文",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/19994/pg19994-images.html",
+    "sourceType": "public-domain excerpt",
+    "sourceVerifiedOn": "2026-11-10",
+    "rightsNote": "选自1919年版公版英文作品。中文翻译和理解题、听说任务为本课配套内容。",
+    "sourceNote": "2026-11-09已打开Project Gutenberg第19994号电子书，逐段核对本篇连续原文。 2026-11-10发布前再次对照在线原文，连续全文匹配。",
+    "listeningTip": "先隐藏原文盲听，判断角色遇到了什么问题。再打开原文核对，选三组短句跟读，最后隐藏原文复述。合成语音可调速、暂停、继续和停止。",
+    "sourceExcerptSha256": "554d678017ff2d9086134c52bab1a8b018bc040ed269c4adce2868b7c09608f0"
+  },
+  {
+    "title": "The Bees and Wasps, and the Hornet",
+    "titleZh": "《伊索寓言》蜜蜂、黄蜂和大黄蜂",
+    "chapter": "The Bees and Wasps, and the Hornet, p. 98",
+    "text": "A store of honey had been found in a hollow tree, and the Wasps declared positively that it belonged to them. The Bees were just as sure that the treasure was theirs. The argument grew very pointed, and it looked as if the affair could not be settled without a battle, when at last, with much good sense, they agreed to let a judge decide the matter. So they brought the case before the Hornet, justice of the peace in that part of the woods.\n\nWhen the Judge called the case, witnesses declared that they had seen certain winged creatures in the neighborhood of the hollow tree, who hummed loudly, and whose bodies were striped, yellow and black, like Bees.\n\nCounsel for the Wasps immediately insisted that this description fitted his clients exactly.\n\nSuch evidence did not help Judge Hornet to any decision, so he adjourned court for six weeks to give him time to think it over. When the case came up again, both sides had a large number of witnesses. An Ant was first to take the stand, and was about to be cross-examined, when a wise old Bee addressed the Court.",
+    "textZh": "人们在一棵空心树里发现了一批蜂蜜，黄蜂断言蜂蜜归自己。蜜蜂也同样确信这份宝物是自己的。争论越发尖锐，眼看非打一场不可，最后双方明智地同意让法官裁决。他们于是把案子提交给这片树林里的治安法官大黄蜂。\n\n法官开庭审理时，证人说，他们曾在空心树附近见过一些有翅膀的生物，嗡嗡声很响，身体有黄黑相间的条纹，像蜜蜂。\n\n黄蜂一方的辩护人立即坚持说，这种描述与他的当事人完全相符。\n\n这些证据无法帮助大黄蜂法官作出决定。于是他宣布休庭六周，给自己时间仔细考虑。再次开庭时，双方都带来了许多证人。一只蚂蚁首先上证人席，正要接受交叉询问，这时一只聪明的老蜜蜂向法庭发言了。",
+    "keyPhrases": [
+      {
+        "en": "belonged to them",
+        "zh": "属于它们"
+      },
+      {
+        "en": "think it over",
+        "zh": "仔细考虑这件事"
+      },
+      {
+        "en": "take the stand",
+        "zh": "上证人席作证"
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "What starts the disagreement?",
+        "promptZh": "是什么引起争执？",
+        "options": [
+          "Both groups claim the same honey.",
+          "The Hornet has lost his home.",
+          "The Ant refuses to speak.",
+          "A tree falls across a path."
+        ],
+        "optionsZh": [
+          "双方都声称同一批蜂蜜属于自己。",
+          "大黄蜂丢了家。",
+          "蚂蚁拒绝开口。",
+          "树倒在小路上。"
+        ],
+        "answer": 0,
+        "explanation": "首段双方都声称蜂蜜归自己。",
+        "tag": "extensive"
+      },
+      {
+        "prompt": "What weakness does counsel point out in the description?",
+        "promptZh": "辩护人指出描述有什么弱点？",
+        "options": [
+          "There is no mention of colour.",
+          "It describes an animal without wings.",
+          "The tree is in another wood.",
+          "The same description fits the Wasps too."
+        ],
+        "optionsZh": [
+          "没有提颜色。",
+          "描述的是无翅动物。",
+          "树在另一片林子里。",
+          "同样的描述也符合黄蜂。"
+        ],
+        "answer": 3,
+        "explanation": "fitted his clients exactly说明描述缺乏区分度。",
+        "tag": "extensive"
+      }
+    ],
+    "speakingPrompt": "In 30–60 seconds, explain the dispute and why the first witnesses did not settle it. Stop at the point where the old Bee speaks.",
+    "speakingPromptZh": "用30—60秒说明争端和第一批证词为何无助于裁决；讲到老蜜蜂发言处为止。",
+    "date": "2026-11-10",
+    "author": "Aesop（伊索，传统归属）",
+    "work": "The Aesop for Children",
+    "category": "公版寓言原文",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/19994/pg19994-images.html",
+    "sourceType": "public-domain excerpt",
+    "sourceVerifiedOn": "2026-11-10",
+    "rightsNote": "选自1919年版公版英文作品。中文翻译和理解题、听说任务为本课配套内容。",
+    "sourceNote": "2026-11-09已打开Project Gutenberg第19994号电子书，逐段核对本篇连续原文。 2026-11-10发布前再次对照在线原文，连续全文匹配。",
+    "listeningTip": "先隐藏原文盲听，判断角色遇到了什么问题。再打开原文核对，选三组短句跟读，最后隐藏原文复述。合成语音可调速、暂停、继续和停止。",
+    "sourceExcerptSha256": "ec32d386b4dd5caf7ab5a285114db1256a395af0939dc156e7710c28f8cb5ceb"
+  },
+  {
+    "date": "2026-11-11",
+    "title": "A Portrait and a Weather Record",
+    "titleZh": "《时间机器》选读：肖像与天气记录",
+    "author": "H. G. Wells",
+    "work": "The Time Machine",
+    "chapter": "I. Introduction",
+    "sourceUrl": "https://www.gutenberg.org/files/35/35-h/35-h.htm",
+    "sourceType": "public-domain excerpt",
+    "sourceVerifiedOn": "2026-11-10",
+    "rightsNote": "公版小说连续原文；中文译文、问题与听说任务为课程配套内容。",
+    "sourceNote": "Project Gutenberg #35，第一章，从时间旅行者谈四维几何到解释气压曲线。观点来自小说人物。 2026-11-10发布前再次对照在线原文，连续全文匹配。",
+    "category": "公版名著原文节选",
+    "text": "“Well, I do not mind telling you I have been at work upon this geometry of Four Dimensions for some time. Some of my results are curious. For instance, here is a portrait of a man at eight years old, another at fifteen, another at seventeen, another at twenty-three, and so on. All these are evidently sections, as it were, Three-Dimensional representations of his Four-Dimensioned being, which is a fixed and unalterable thing.”\n\n“Scientific people,” proceeded the Time Traveller, after the pause required for the proper assimilation of this, “know very well that Time is only a kind of Space. Here is a popular scientific diagram, a weather record. This line I trace with my finger shows the movement of the barometer. Yesterday it was so high, yesterday night it fell, then this morning it rose again, and so gently upward to here. Surely the mercury did not trace this line in any of the dimensions of Space generally recognised? But certainly it traced such a line, and that line, therefore, we must conclude, was along the Time-Dimension.”",
+    "textZh": "“好吧，我不妨告诉各位，我研究这种四维几何已经有一段时间了。有些结果很有意思。比如，这是一幅一个人八岁时的肖像，另一幅是他十五岁时的，又一幅是十七岁时的，再一幅是二十三岁时的，等等。可以说，这些显然都是一个个截面，是他的四维存在的三维呈现，而那个存在是固定不变的。”\n\n时间旅行者停了一下，让大家充分消化这段话，接着说：“搞科学的人很清楚，时间只是空间的一种。这是一幅通俗科学图表，一份天气记录。我用手指划过的这条线展示了气压计读数的变化。昨天在这么高的位置，昨晚降了下去，今早又升上来，然后缓缓上升到这里。显然，水银柱并没有在通常承认的任何空间维度里画出这条线吧？可它的确画出了这样一条线，因此我们只能得出结论：那条线是沿着时间维度画出来的。”",
+    "keyPhrases": [
+      {
+        "en": "for some time",
+        "zh": "有一段时间了"
+      },
+      {
+        "en": "as it were",
+        "zh": "可以说；打个比方说"
+      },
+      {
+        "en": "a weather record",
+        "zh": "一份天气记录"
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "What varies across the portraits?",
+        "promptZh": "这些肖像中有什么不同？",
+        "options": [
+          "The man’s age.",
+          "The name of the artist.",
+          "The country shown.",
+          "The kind of weather."
+        ],
+        "optionsZh": [
+          "这个人的年龄。",
+          "艺术家的名字。",
+          "所画的国家。",
+          "天气类型。"
+        ],
+        "answer": 0,
+        "explanation": "例子列出同一个人八岁、十五岁等年龄阶段的肖像。",
+        "tag": "extensive"
+      },
+      {
+        "prompt": "Why does the traveller trace a line with his finger?",
+        "promptZh": "旅行者为何用手指划过一条线？",
+        "options": [
+          "To draw a new portrait.",
+          "To show where a ship went.",
+          "To show changes in a reading over time.",
+          "To measure the height of a wall."
+        ],
+        "optionsZh": [
+          "画新肖像。",
+          "指出船的路线。",
+          "展示读数随时间的变化。",
+          "测量墙高。"
+        ],
+        "answer": 2,
+        "explanation": "他指的是气压计的记录曲线，举出昨天、昨晚、今早的升降。",
+        "tag": "extensive"
+      }
+    ],
+    "listeningTip": "先听年龄，再听气压升降的先后。带文核对，选三组时间短语跟读。",
+    "speakingPrompt": "In 30–60 seconds, explain how the two examples help the traveller talk about time.",
+    "speakingPromptZh": "用30—60秒说明旅行者怎样用两组例子谈论时间。",
+    "sourceExcerptSha256": "8b8a564af67433f1551e3abee7aac5b3868ec2c10378378e22cf52a8109ac520"
+  },
+  {
+    "date": "2026-11-12",
+    "title": "The Quiet Guest at the Inn",
+    "titleZh": "《金银岛》选读：沉默的房客",
+    "author": "Robert Louis Stevenson",
+    "work": "Treasure Island",
+    "chapter": "Part One, I. The Old Sea-dog at the “Admiral Benbow”",
+    "sourceUrl": "https://www.gutenberg.org/files/120/120-h/120-h.htm",
+    "sourceVerifiedOn": "2026-11-10",
+    "sourceType": "public-domain excerpt",
+    "category": "公版名著原文节选",
+    "sourceNote": "Project Gutenberg #120，第一章中连续两段。叙述者通过房客的一连串行为修正了对他的猜测。 2026-11-10发布前再次对照在线原文，连续全文匹配。",
+    "rightsNote": "英文为公版小说原文，中文译文、理解题与听说任务为课程配套内容。",
+    "text": "He was a very silent man by custom. All day he hung round the cove or upon the cliffs with a brass telescope; all evening he sat in a corner of the parlour next the fire and drank rum and water very strong. Mostly he would not speak when spoken to, only look up sudden and fierce and blow through his nose like a fog-horn; and we and the people who came about our house soon learned to let him be. Every day when he came back from his stroll he would ask if any seafaring men had gone by along the road.\n\nAt first we thought it was the want of company of his own kind that made him ask this question, but at last we began to see he was desirous to avoid them. When a seaman did put up at the Admiral Benbow (as now and then some did, making by the coast road for Bristol) he would look in at him through the curtained door before he entered the parlour; and he was always sure to be as silent as a mouse when any such was present.",
+    "textZh": "他向来寡言。白天，他总拿着一架黄铜望远镜在小海湾或悬崖上转悠。一到晚上，他就坐在客厅靠火炉的角落里，喝掺了水却仍很烈的朗姆酒。别人同他说话，他大多一言不发，只猛然凶巴巴地抬起头，像雾号般从鼻子里喷一口气。我们和来店里的人很快学会了让他独处。他每天散步回来，总要问一句，有没有出海的人打路上经过。\n\n起先我们以为，他这样打听是想找同行作伴，后来才渐渐看出他是想躲开他们。偶尔真有水手投宿在本鲍上将旅店（他们沿着海岸公路去布里斯托尔，有时会在此落脚），他进入客厅之前总会隔着挂了帘子的门朝那人张望。只要有这种人在场，他总是安静得像只老鼠。",
+    "keyPhrases": [
+      {
+        "en": "let him be",
+        "zh": "让他独处；不打扰他"
+      },
+      {
+        "en": "now and then",
+        "zh": "有时；偶尔"
+      },
+      {
+        "en": "as silent as a mouse",
+        "zh": "非常安静；一声不响"
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "What did the guest ask about after his walk?",
+        "promptZh": "房客散步回来会打听什么？",
+        "options": [
+          "Whether the fire was hot.",
+          "Whether sailors had passed along the road.",
+          "Where his telescope had been made.",
+          "How far away the cliffs were."
+        ],
+        "optionsZh": [
+          "炉火旺不旺。",
+          "有没有水手路过。",
+          "他的望远镜在哪里制造。",
+          "悬崖离这里有多远。"
+        ],
+        "answer": 1,
+        "explanation": "第一段末写到他每天问是否有seafaring men沿路经过。",
+        "tag": "extensive"
+      },
+      {
+        "prompt": "How did the narrator’s understanding change?",
+        "promptZh": "叙述者的理解有何变化？",
+        "options": [
+          "He came to think the man owned the inn.",
+          "He decided the man wanted a different drink.",
+          "He found the man could not use a telescope.",
+          "He realised the man wanted to avoid other sailors."
+        ],
+        "optionsZh": [
+          "后来认为那人拥有旅店。",
+          "认定他想换一种饮料。",
+          "发现他不会用望远镜。",
+          "意识到他想躲开其他水手。"
+        ],
+        "answer": 3,
+        "explanation": "初以为找同行作伴，看到他隔帘察看、保持沉默后才明白他想回避对方。",
+        "tag": "extensive"
+      }
+    ],
+    "listeningTip": "盲听抓住at first和at last。带文核对转折，选三组行为描写影子跟读。",
+    "speakingPrompt": "In 30–60 seconds, describe one habit of the guest and explain why the narrator changed his mind.",
+    "speakingPromptZh": "用30—60秒说出房客的一个习惯，解释叙述者为何改变看法。",
+    "sourceExcerptSha256": "a528e642712cb5fb0fdd5f47982be6d43b581c6a4905ff3e7a003bc76fe61322"
+  },
+  {
+    "date": "2026-11-13",
+    "title": "A Saddle That Fits",
+    "titleZh": "《黑骏马》一副合背的马鞍",
+    "author": "Anna Sewell",
+    "work": "Black Beauty",
+    "chapter": "Chapter 5 — A Fair Start",
+    "sourceUrl": "https://www.gutenberg.org/files/271/271-h/271-h.htm",
+    "sourceType": "public-domain excerpt",
+    "sourceVerifiedOn": "2026-11-10",
+    "rightsNote": "英文为公版名著连续原文。中文翻译、题目、解析及听说任务为配套内容。",
+    "sourceNote": "已于2026-11-09核对Project Gutenberg第271号电子书所列章节。 2026-11-10发布前再次对照在线原文，连续全文匹配。",
+    "category": "公版名著原文",
+    "text": "The name of the coachman was John Manly; he had a wife and one little child, and they lived in the coachman's cottage, very near the stables. The next morning he took me into the yard and gave me a good grooming, and just as I was going into my box, with my coat soft and bright, the squire came in to look at me, and seemed pleased. “John,” he said, “I meant to have tried the new horse this morning, but I have other business. You may as well take him around after breakfast; go by the common and the Highwood, and back by the watermill and the river; that will show his paces.” “I will, sir,” said John. After breakfast he came and fitted me with a bridle. He was very particular in letting out and taking in the straps, to fit my head comfortably; then he brought a saddle, but it was not broad enough for my back; he saw it in a minute and went for another, which fitted nicely. He rode me first slowly, then a trot, then a canter, and when we were on the common he gave me a light touch with his whip, and we had a splendid gallop.",
+    "textZh": "车夫名叫约翰·曼利，有妻子和一个小孩，住在靠近马厩的车夫小屋。次日早晨，他把我带到院子里仔细梳洗。我的皮毛柔软发亮，正要回自己的马栏，乡绅来看我，显得很满意。乡绅对约翰说，本打算今早试骑新马，但还有别的事，叫他早饭后带我出去，经公地和高林，再沿水磨坊和河流返回，这能看出我的步态。约翰答应了。早饭后他给我戴马辔，十分仔细地调整带子，让我的头觉得舒服。他拿来的马鞍不够宽，他一下就看出来了，去换了一副，十分合适。他起先骑得很慢，接着让我小跑，再慢跑。到了公地，他用鞭子轻轻碰了我一下，我们痛快地飞奔起来。",
+    "keyPhrases": [
+      {
+        "en": "may as well",
+        "zh": "不妨"
+      },
+      {
+        "en": "was very particular in",
+        "zh": "对……格外仔细"
+      },
+      {
+        "en": "a light touch",
+        "zh": "轻轻一碰"
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "Why does John ride the horse that morning?",
+        "promptZh": "为何那天早上由约翰骑马？",
+        "options": [
+          "The horse refuses to go.",
+          "The squire has other business.",
+          "The river is closed.",
+          "The child wants a ride."
+        ],
+        "optionsZh": [
+          "马不肯走。",
+          "乡绅有别的事。",
+          "河道封闭。",
+          "孩子想骑马。"
+        ],
+        "answer": 1,
+        "explanation": "乡绅本打算试骑，但临时有其他事务。",
+        "tag": "extensive"
+      },
+      {
+        "prompt": "How does John respond to the first saddle?",
+        "promptZh": "约翰怎样处理首副马鞍？",
+        "options": [
+          "He tightens it more.",
+          "He cuts the straps.",
+          "He gets a wider one.",
+          "He stops riding forever."
+        ],
+        "optionsZh": [
+          "系得更紧。",
+          "割断带子。",
+          "换一副更宽的。",
+          "永不再骑。"
+        ],
+        "answer": 2,
+        "explanation": "首副不够宽，他立即换上合适的马鞍。",
+        "tag": "extensive"
+      }
+    ],
+    "listeningTip": "先盲听抓住叙述者的态度，再带文查词。选三组短句做影子跟读，最后合上原文复述。可调速、暂停、继续或停止合成朗读。",
+    "speakingPrompt": "In 30–60 seconds, describe how John fits the equipment and changes the horse's pace.",
+    "speakingPromptZh": "用30—60秒说出约翰怎样调整马具和马的速度。",
+    "sourceExcerptSha256": "46883d357fcd13f7cf79b9764c6396dab8c85439cc1ab7a9f7808ac659d200e3"
+  },
+  {
+    "date": "2026-11-14",
+    "title": "What Black Beauty Missed",
+    "titleZh": "黑骏马想念的是什么",
+    "author": "Anna Sewell",
+    "work": "Black Beauty",
+    "chapter": "Part I, Chapter 6 — Liberty",
+    "sourceUrl": "https://www.gutenberg.org/files/271/271-h/271-h.htm",
+    "sourceType": "public-domain excerpt",
+    "sourceVerifiedOn": "2026-11-11",
+    "rightsNote": "英文为公版名著连续原文。中文翻译、题目、解析及听说任务为配套内容。",
+    "sourceNote": "本次取文核验： 2026-11-11发布前再次对照在线原文，连续全文匹配。",
+    "category": "公版名著原文",
+    "text": "I was quite happy in my new place, and if there was one thing that I missed it must not be thought I was discontented; all who had to do with me were good and I had a light airy stable and the best of food. What more could I want? Why, liberty! For three years and a half of my life I had had all the liberty I could wish for; but now, week after week, month after month, and no doubt year after year, I must stand up in a stable night and day except when I am wanted, and then I must be just as steady and quiet as any old horse who has worked twenty years. Straps here and straps there, a bit in my mouth, and blinkers over my eyes. Now, I am not complaining, for I know it must be so. I only mean to say that for a young horse full of strength and spirits, who has been used to some large field or plain where he can fling up his head and toss up his tail and gallop away at full speed, then round and back again with a snort to his companions—I say it is hard never to have a bit more liberty to do as you like.",
+    "textZh": "我在新地方过得很愉快。如果说我还想念一样东西，可别以为我不知足；照料我的人都待我很好，马厩明亮通风，食物也是最好的。我还能想要什么呢？当然是自由！我这辈子有三年半想多自由就有多自由；现在却一周接一周、一月接一月，想来还要一年接一年，日夜站在马厩里，直到有人需要我。那时候，我又必须像一匹干了二十年活的老马一样稳重安静。这里一根带子，那里一根带子，嘴里衔着嚼子，眼前戴着眼罩。我并没有抱怨，因为我知道这也是没法子的。我只是想说，一匹年轻的马浑身都是劲儿，早已习惯在辽阔的田野或平原上昂头甩尾，全速跑远，再绕回来朝伙伴们打个响鼻；对这样的马来说，一点也不能多享些随心所欲的自由，实在难受。",
+    "keyPhrases": [
+      {
+        "en": "week after week",
+        "zh": "一周又一周"
+      },
+      {
+        "en": "full of strength and spirits",
+        "zh": "充满力量和活力"
+      },
+      {
+        "en": "at full speed",
+        "zh": "全速地"
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "What does the horse miss despite good care?",
+        "promptZh": "尽管照料周到，马仍想念什么？",
+        "options": [
+          "A bigger meal.",
+          "Freedom to move as he wishes.",
+          "Working longer hours.",
+          "A darker stable."
+        ],
+        "optionsZh": [
+          "更丰盛的一餐。",
+          "自由活动。",
+          "更长的工作时间。",
+          "更暗的马厩。"
+        ],
+        "answer": 1,
+        "explanation": "马先肯定马厩和食物，再直接说出liberty。",
+        "tag": "extensive"
+      },
+      {
+        "prompt": "Why does the horse mention an old working horse?",
+        "promptZh": "叙述者为什么提到干了多年活的老马？",
+        "options": [
+          "To name his new companion.",
+          "To compare the food they eat.",
+          "To show how calm he is expected to be despite his youth.",
+          "To explain where he was born."
+        ],
+        "optionsZh": [
+          "介绍新伙伴。",
+          "比较饲料。",
+          "说明自己虽年轻却被要求像老马一样沉静。",
+          "说明出生地点。"
+        ],
+        "answer": 2,
+        "explanation": "steady and quiet把外在要求与年轻马的活力对照。",
+        "tag": "extensive"
+      }
+    ],
+    "listeningTip": "先盲听抓住叙述者的态度，再带文查词。选三组短句做影子跟读，最后合上原文复述。可调速、暂停、继续或停止合成朗读。",
+    "speakingPrompt": "In 30–60 seconds, contrast the good care Black Beauty receives with the freedom he misses. Use two details.",
+    "speakingPromptZh": "用30—60秒复述：黑骏马得到哪些照料，又想念什么自由？用两个原文细节说明。",
+    "sourceExcerptSha256": "fbc9e9df0bf2bd2fc1a774b7b6fe8fe1d6e5fa0457adf6563793b77601524110"
   }
 ]

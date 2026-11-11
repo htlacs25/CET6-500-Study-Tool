@@ -1569,5 +1569,565 @@
       "text": "After the walk, tell us whether the route information was clear.",
       "zh": "步行结束后，请告诉我们路线信息是否清楚。"
     }
+  ],
+  "2026-11-01": [
+    {
+      "text": "Welcome to our Sunday reading practice session.",
+      "zh": "欢迎参加周日阅读练习。"
+    },
+    {
+      "text": "Before we begin, please check the title printed above the passage.",
+      "zh": "开始之前，请核对文章上方印出的标题。"
+    },
+    {
+      "text": "Today we are using an original practice text, not a past examination paper.",
+      "zh": "今天使用原创练习文章，不是历年真题。"
+    },
+    {
+      "text": "You will have eight minutes to read it and answer four questions.",
+      "zh": "你有八分钟阅读文章并回答四道题。"
+    },
+    {
+      "text": "Keep your first answers visible when you check the explanation afterward.",
+      "zh": "之后核对解析时，请保留最初的答案。"
+    },
+    {
+      "text": "Please use a different color for corrections.",
+      "zh": "请用另一种颜色订正。"
+    },
+    {
+      "text": "For each mistake, underline the sentence that supports the correct choice.",
+      "zh": "每道错题都要画出支持正确选项的句子。"
+    },
+    {
+      "text": "Then explain why your first choice seemed reasonable.",
+      "zh": "然后解释最初为什么觉得自己所选的答案合理。"
+    },
+    {
+      "text": "Do not count an answer you remember from yesterday as fresh evidence.",
+      "zh": "不要把昨天记住的答案当作新的能力证据。"
+    },
+    {
+      "text": "After a short break, compare your reasoning with a partner.",
+      "zh": "短暂休息后，与同伴比较解题思路。"
+    },
+    {
+      "text": "We will finish by choosing one specific skill for the next session.",
+      "zh": "最后，我们将为下次练习选定一项具体技能。"
+    }
+  ],
+  "2026-11-02": [
+    {
+      "text": "This is a reminder for students joining the library workshop on Monday.",
+      "zh": "这是给参加周一图书馆工作坊的学生的提醒。"
+    },
+    {
+      "text": "The workshop will begin at three in the afternoon.",
+      "zh": "工作坊将在下午三点开始。"
+    },
+    {
+      "text": "We have moved from Room Two to the computer room upstairs.",
+      "zh": "地点从二号室改到楼上的计算机室。"
+    },
+    {
+      "text": "Please bring one short passage and the address of its original source.",
+      "zh": "请带一篇短文及其原始来源地址。"
+    },
+    {
+      "text": "You do not need to print the whole article.",
+      "zh": "你不需要打印整篇文章。"
+    },
+    {
+      "text": "During the first activity, you will compare a quotation with the original wording.",
+      "zh": "第一项活动中，你将把引文与原文措辞进行比较。"
+    },
+    {
+      "text": "Next, you will decide whether a conclusion is supported by the available evidence.",
+      "zh": "接着，你将判断现有证据是否支持某个结论。"
+    },
+    {
+      "text": "If your source has no author, make a note of that fact.",
+      "zh": "如果来源未注明作者，请记录这一事实。"
+    },
+    {
+      "text": "A missing name does not automatically prove that the claim is false.",
+      "zh": "缺少姓名并不会自动证明主张是假的。"
+    },
+    {
+      "text": "It does mean that further checking may be necessary.",
+      "zh": "但这确实意味着可能需要进一步核查。"
+    },
+    {
+      "text": "At the end, each pair will explain one change to its original conclusion.",
+      "zh": "最后，每组两人将解释对最初结论的一处修改。"
+    }
+  ],
+  "2026-11-03": [
+    {
+      "text": "Welcome to the study skills session in the language centre.",
+      "zh": "欢迎来到语言中心的学习技能课。"
+    },
+    {
+      "text": "Today we will compare recognizing an answer with recalling it independently.",
+      "zh": "今天我们将比较识别答案与独立回想答案。"
+    },
+    {
+      "text": "First, read the short notice on your desk for two minutes.",
+      "zh": "首先，用两分钟阅读桌上的简短通知。"
+    },
+    {
+      "text": "Then turn the paper over and write down three important details.",
+      "zh": "然后把纸翻过去，写下三个重要细节。"
+    },
+    {
+      "text": "Do not check the notice while you are writing.",
+      "zh": "书写时不要查看通知。"
+    },
+    {
+      "text": "Your partner will ask one question about the order of events.",
+      "zh": "你的搭档会问一个有关事件顺序的问题。"
+    },
+    {
+      "text": "After that, compare your notes with the original and mark any differences.",
+      "zh": "随后，将笔记与原文比较，并标出所有不同之处。"
+    },
+    {
+      "text": "Please keep your first notes rather than replacing them with a perfect copy.",
+      "zh": "请保留首次笔记，而不是把它们换成一份完美的抄本。"
+    },
+    {
+      "text": "The final activity uses a different notice with a similar structure.",
+      "zh": "最后一项活动使用一则结构相似但内容不同的通知。"
+    },
+    {
+      "text": "This will help us discuss which parts of your method you can reuse.",
+      "zh": "这将帮助我们讨论你能再次使用方法中的哪些部分。"
+    },
+    {
+      "text": "The session ends at four, but the room stays open until five.",
+      "zh": "课程四点结束，但房间开放到五点。"
+    }
+  ],
+  "2026-11-04": [
+    {
+      "text": "Good afternoon, and thank you for joining the student discussion group.",
+      "zh": "下午好，感谢大家参加学生讨论小组。"
+    },
+    {
+      "text": "We will meet in the small hall beside the sports centre today.",
+      "zh": "今天我们在体育中心旁的小礼堂集合。"
+    },
+    {
+      "text": "The usual room is unavailable because its heating system is being repaired.",
+      "zh": "平常的房间无法使用，因为供暖系统正在维修。"
+    },
+    {
+      "text": "Our topic is how to respond when a teammate misses a deadline.",
+      "zh": "我们的主题是队友错过截止时间时如何回应。"
+    },
+    {
+      "text": "Please listen to the whole explanation before suggesting a solution.",
+      "zh": "请先听完整个解释，再提出解决办法。"
+    },
+    {
+      "text": "You may ask for details, but avoid guessing another person’s intentions.",
+      "zh": "你可以询问细节，但应避免猜测别人的意图。"
+    },
+    {
+      "text": "Each group should agree on one practical next step and a new deadline.",
+      "zh": "每组应商定一个可行的下一步行动和一个新的截止时间。"
+    },
+    {
+      "text": "Write both decisions on the card provided at the entrance.",
+      "zh": "将两项决定都写在入口处提供的卡片上。"
+    },
+    {
+      "text": "You do not have to present your private experiences to the whole class.",
+      "zh": "你不必向全班介绍自己的私事。"
+    },
+    {
+      "text": "The examples in our activity are invented for discussion.",
+      "zh": "活动中的例子是为讨论而编写的。"
+    },
+    {
+      "text": "After twenty minutes, one volunteer from each group will share its proposed response.",
+      "zh": "二十分钟后，每组的一位志愿者将分享本组提议的回应方式。"
+    }
+  ],
+  "2026-11-05": [
+    {
+      "text": "Here is an update for volunteers helping with the campus repair event.",
+      "zh": "下面是给参加校园维修活动的志愿者的最新通知。"
+    },
+    {
+      "text": "The event will still take place on Saturday morning.",
+      "zh": "活动仍将在星期六上午举行。"
+    },
+    {
+      "text": "However, the room has changed because the science hall is being painted.",
+      "zh": "不过，地点已经改变，因为科学楼正在粉刷。"
+    },
+    {
+      "text": "Please meet in the ground floor workshop beside the student centre.",
+      "zh": "请到学生中心旁边的一楼工作室集合。"
+    },
+    {
+      "text": "Arrive at nine fifteen, fifteen minutes before the doors open to visitors.",
+      "zh": "请在九点十五分到达，比向访客开门的时间早十五分钟。"
+    },
+    {
+      "text": "Bring a notebook, but leave your own tools at home.",
+      "zh": "带上笔记本，但把自己的工具留在家里。"
+    },
+    {
+      "text": "The workshop will provide equipment that has already been checked for safety.",
+      "zh": "工作室会提供已经完成安全检查的设备。"
+    },
+    {
+      "text": "New volunteers should observe an experienced helper before attempting any repair.",
+      "zh": "新志愿者应先观察一位有经验的帮手，再尝试任何维修。"
+    },
+    {
+      "text": "If a device looks unsafe, record the problem and ask the supervisor.",
+      "zh": "如果设备看起来不安全，记录问题并询问负责人。"
+    },
+    {
+      "text": "Do not promise that every broken item can be fixed.",
+      "zh": "不要承诺每件损坏的物品都能修好。"
+    },
+    {
+      "text": "Our main aim is to offer careful advice and reduce unnecessary waste.",
+      "zh": "我们的主要目标是提供审慎的建议，并减少不必要的浪费。"
+    }
+  ],
+  "2026-11-06": [
+    {
+      "text": "Listen carefully if you normally change buses beside the station.",
+      "zh": "如果你通常在车站旁换公交，请仔细听。"
+    },
+    {
+      "text": "From Monday the short connecting bus will leave from the museum gate.",
+      "zh": "从周一起，短途接驳车从博物馆门口发车。"
+    },
+    {
+      "text": "The old stop is closing while workers repair the road.",
+      "zh": "修路期间老站点关闭。"
+    },
+    {
+      "text": "You can still buy tickets inside the station.",
+      "zh": "你仍可以在车站内购票。"
+    },
+    {
+      "text": "Allow seven minutes to walk to the new stop.",
+      "zh": "请留出七分钟步行到新站。"
+    },
+    {
+      "text": "Use the crossing beside the clock instead of crossing between parked cars.",
+      "zh": "走钟旁的人行横道，不要从停放的汽车中间穿过。"
+    },
+    {
+      "text": "The first service leaves at eight as usual.",
+      "zh": "首班车照常八点出发。"
+    },
+    {
+      "text": "Only the place has changed.",
+      "zh": "只改变了地点。"
+    },
+    {
+      "text": "If walking is difficult, ask at the station desk for help.",
+      "zh": "如果步行不便，请去车站服务台寻求帮助。"
+    }
+  ],
+  "2026-11-07": [
+    {
+      "text": "Please collect the cups before you water the garden.",
+      "zh": "请在浇水前收回杯子。"
+    },
+    {
+      "text": "Yesterday one cup filled with water from a can.",
+      "zh": "昨天有个杯子装进了水壶里的水。"
+    },
+    {
+      "text": "Its reading could not tell us how much rain had fallen.",
+      "zh": "它的读数无法说明下了多少雨。"
+    },
+    {
+      "text": "Write the amount on the card beside each row.",
+      "zh": "把每排的水量写在旁边的卡片上。"
+    },
+    {
+      "text": "Leave the narrow strip near the gate dry this morning.",
+      "zh": "今天早晨不要浇大门旁的窄地带。"
+    },
+    {
+      "text": "A visitor will use it to show us how to test soil.",
+      "zh": "有位访客会用它演示怎样检测土壤。"
+    },
+    {
+      "text": "After her visit, follow the usual plan for that strip.",
+      "zh": "她走后，那块地照常处理。"
+    }
+  ],
+  "2026-11-08": [
+    {
+      "text": "The first test will use the short cable beside the monitor.",
+      "zh": "第一次测试用显示器旁的短线。"
+    },
+    {
+      "text": "Please leave the long cable in its box for now.",
+      "zh": "暂时把长线留在盒子里。"
+    },
+    {
+      "text": "Both cables have blue ends, so look at the length.",
+      "zh": "两根线的端头都是蓝的，要看长度。"
+    },
+    {
+      "text": "If the image disappears, write down the time.",
+      "zh": "若画面消失，请记下时间。"
+    },
+    {
+      "text": "Keep the music playing while I change the cable.",
+      "zh": "我换线时让音乐继续播放。"
+    },
+    {
+      "text": "We need to know whether the sound stops as well.",
+      "zh": "我们需要知道声音是否也会停止。"
+    },
+    {
+      "text": "You can close the box after the second test.",
+      "zh": "第二次测试后可以合上盒子。"
+    }
+  ],
+  "2026-11-09": [
+    {
+      "text": "This message is for volunteers helping with the student play on Friday.",
+      "zh": "这条通知面向协助周五学生戏剧演出的志愿者。"
+    },
+    {
+      "text": "The evening show still starts at seven in the main hall.",
+      "zh": "晚场仍于七点在主礼堂开演。"
+    },
+    {
+      "text": "The time printed on the tickets is correct.",
+      "zh": "票面印的时间正确。"
+    },
+    {
+      "text": "We have changed only the time for meeting backstage.",
+      "zh": "我们只调整了后台集合的时间。"
+    },
+    {
+      "text": "Please arrive at five instead of half past five.",
+      "zh": "请在五点到达，而不是五点半。"
+    },
+    {
+      "text": "A new table will be delivered through the side door.",
+      "zh": "一张新桌子将从侧门送进来。"
+    },
+    {
+      "text": "Two people must stay there to guide the delivery team.",
+      "zh": "需要两个人留在那里为送货人员指路。"
+    },
+    {
+      "text": "Everyone else should put a programme on each seat.",
+      "zh": "其他人应在每个座位上放一张节目单。"
+    },
+    {
+      "text": "Do not use the front door until the table is in place.",
+      "zh": "桌子就位前请不要使用正门。"
+    },
+    {
+      "text": "The director will give a short welcome after that.",
+      "zh": "之后导演会作简短的欢迎致辞。"
+    }
+  ],
+  "2026-11-10": [
+    {
+      "text": "Welcome to our practice hearing for the student speaking club.",
+      "zh": "欢迎参加学生演讲社的模拟听证活动。"
+    },
+    {
+      "text": "Each team has a different account of the same event.",
+      "zh": "每个小组拿到同一事件的一种不同叙述。"
+    },
+    {
+      "text": "Please read your own card before you speak to anyone.",
+      "zh": "和别人交谈之前，请先读自己的卡片。"
+    },
+    {
+      "text": "The first speaker has two minutes to describe the event.",
+      "zh": "第一位发言人有两分钟描述事件。"
+    },
+    {
+      "text": "The second speaker may ask one question about a missing detail.",
+      "zh": "第二位发言人可以针对一个缺失的细节提问。"
+    },
+    {
+      "text": "Last week some teams asked three questions at once.",
+      "zh": "上周有些小组一口气问了三个问题。"
+    },
+    {
+      "text": "That made it difficult to match each reply with its question.",
+      "zh": "这使每个回答难以与对应的问题匹配。"
+    },
+    {
+      "text": "This time write the single question on the board first.",
+      "zh": "这次请先把唯一的问题写到黑板上。"
+    },
+    {
+      "text": "At the end, note one fact that both accounts support.",
+      "zh": "最后，请写下一条两种叙述都支持的事实。"
+    },
+    {
+      "text": "Leave any remaining disagreement open for our next meeting.",
+      "zh": "其余分歧留到下次活动再讨论。"
+    }
+  ],
+  "2026-11-11": [
+    {
+      "text": "We have changed the meeting point for the sky watch tonight.",
+      "zh": "今晚观星活动的集合地点有变。"
+    },
+    {
+      "text": "Please gather beside the west gate at seven fifteen.",
+      "zh": "请七点十五分在西门旁集合。"
+    },
+    {
+      "text": "The roof is closed because workers are checking the stairs.",
+      "zh": "工人正在检查楼梯，所以屋顶暂时关闭。"
+    },
+    {
+      "text": "We will walk together to the field behind the dining hall.",
+      "zh": "我们将一起走到餐厅后面的空地。"
+    },
+    {
+      "text": "Bring a pencil and a small notebook for your drawings.",
+      "zh": "请带铅笔和小笔记本来画图。"
+    },
+    {
+      "text": "You can borrow a sky map when you arrive.",
+      "zh": "到达时可以借一张星图。"
+    },
+    {
+      "text": "We will first find a bright star with our own eyes.",
+      "zh": "我们首先用肉眼找一颗明亮的恒星。"
+    },
+    {
+      "text": "Then each pair will draw its position above the trees.",
+      "zh": "随后每组两人画下它在树上方的位置。"
+    },
+    {
+      "text": "If clouds cover the star, record the time and leave a gap.",
+      "zh": "如果云遮住星星，就记下时间并留空。"
+    },
+    {
+      "text": "A gap is more useful to us than a guess.",
+      "zh": "对我们来说，留空比猜一个结果更有用。"
+    }
+  ],
+  "2026-11-12": [
+    {
+      "text": "Here is a reminder for the cooking workshop on Thursday afternoon.",
+      "zh": "提醒大家注意周四下午的烹饪工作坊安排。"
+    },
+    {
+      "text": "The first team should arrive at half past two.",
+      "zh": "第一组应该两点半到达。"
+    },
+    {
+      "text": "The second team will join us twenty minutes later.",
+      "zh": "第二组将在二十分钟后加入。"
+    },
+    {
+      "text": "Both teams will use the kitchen beside the main hall.",
+      "zh": "两组都将使用大厅旁边的厨房。"
+    },
+    {
+      "text": "Each pair will receive one bowl and a printed recipe.",
+      "zh": "每组两人会领到一个碗和一份印好的食谱。"
+    },
+    {
+      "text": "Please weigh the rice before adding any water.",
+      "zh": "请先称米，再加水。"
+    },
+    {
+      "text": "Write the weight at the top of the sheet.",
+      "zh": "把重量写在纸张上方。"
+    },
+    {
+      "text": "If you share a bowl, put both names on the same sheet.",
+      "zh": "如果共用一个碗，就把两个人的名字写在同一张纸上。"
+    },
+    {
+      "text": "Do not write a second report for the same bowl.",
+      "zh": "同一个碗不要写第二份报告。"
+    },
+    {
+      "text": "At the end, tell us one change you would try next time.",
+      "zh": "结束时，请说说下次你想尝试的一项调整。"
+    }
+  ],
+  "2026-11-13": [
+    {
+      "text": "Our tour begins with the painting beside the window.",
+      "zh": "参观从窗边的画开始。"
+    },
+    {
+      "text": "Before looking at the colours, find the bridge in the centre.",
+      "zh": "看颜色前先找中间的桥。"
+    },
+    {
+      "text": "There is a model on the small table to your left.",
+      "zh": "你左边的小桌上有个模型。"
+    },
+    {
+      "text": "Please touch the model only, since the painting is on loan.",
+      "zh": "请只触摸模型，画作是借来的。"
+    },
+    {
+      "text": "If you prefer to listen, stay where you are.",
+      "zh": "若你更喜欢听，就待在原处。"
+    },
+    {
+      "text": "I will describe the whole scene before discussing individual figures.",
+      "zh": "我会先描述整个场景，再谈其中的人物。"
+    },
+    {
+      "text": "A second guide will take questions after that.",
+      "zh": "之后由另一位讲解员回答问题。"
+    }
+  ],
+  "2026-11-14": [
+    {
+      "text": "If you have brought a bag for repair, keep your number card.",
+      "zh": "如果你带袋子来维修，请保管好号码卡。"
+    },
+    {
+      "text": "The number on it matches the label inside your bag.",
+      "zh": "卡上的号码与袋子里面标签上的号码相同。"
+    },
+    {
+      "text": "We can usually mend a small hole this afternoon.",
+      "zh": "我们通常今天下午就能补好小破洞。"
+    },
+    {
+      "text": "A broken strap takes longer because we must test it under weight.",
+      "zh": "带子断了需要更久，因为我们必须测试它的承重能力。"
+    },
+    {
+      "text": "Please leave a phone number only if you want a call.",
+      "zh": "只有希望接到电话时才请留下电话号码。"
+    },
+    {
+      "text": "Otherwise, check the board beside the entrance after four.",
+      "zh": "否则，请在四点后查看入口旁的告示板。"
+    },
+    {
+      "text": "It lists card numbers, never the names of borrowers.",
+      "zh": "板上只列卡号，绝不列借用者的姓名。"
+    },
+    {
+      "text": "Show your card to collect the bag from the far counter.",
+      "zh": "到最里面的柜台出示卡片即可取回袋子。"
+    }
   ]
 }
