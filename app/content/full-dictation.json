@@ -2129,5 +2129,303 @@
       "text": "Show your card to collect the bag from the far counter.",
       "zh": "到最里面的柜台出示卡片即可取回袋子。"
     }
+  ],
+  "2026-11-15": [
+    {
+      "text": "For this afternoon's test, sit in the last two rows.",
+      "zh": "今天下午测试时请坐最后两排。"
+    },
+    {
+      "text": "Keep your answer sheet face down until the music starts.",
+      "zh": "音乐开始前请把答题纸正面朝下。"
+    },
+    {
+      "text": "Write only the last word of each line.",
+      "zh": "每行只写最后一个词。"
+    },
+    {
+      "text": "If you miss a word, leave that space empty.",
+      "zh": "漏听一个词就把对应位置留空。"
+    },
+    {
+      "text": "We need to know which sounds failed to reach you.",
+      "zh": "我们要知道哪些声音没有传到你耳中。"
+    },
+    {
+      "text": "After the break, change seats with someone in the other row.",
+      "zh": "休息后和另一排的一位同学交换座位。"
+    },
+    {
+      "text": "Please keep your own sheet when you move.",
+      "zh": "换位置时请带上自己的答题纸。"
+    }
+  ],
+  "2026-11-16": [
+    {
+      "text": "Before lunch, please collect two bowls from your work table.",
+      "zh": "午饭前请从工作台拿两只碗。"
+    },
+    {
+      "text": "Turn them over and write your pair number on each base.",
+      "zh": "翻过来，在每个碗底写上你们的小组号码。"
+    },
+    {
+      "text": "Add a letter to show which clay you used.",
+      "zh": "再用一个字母表示你们用了哪种黏土。"
+    },
+    {
+      "text": "Leave the bowls on the table until the labels are dry.",
+      "zh": "标签干透前让碗留在桌上。"
+    },
+    {
+      "text": "After lunch, I will show you the two shelf positions.",
+      "zh": "午饭后我会给你们看架子上的两个位置。"
+    },
+    {
+      "text": "If a bowl already has a crack, tell me before moving it.",
+      "zh": "如果碗已经有裂纹，移动前请告诉我。"
+    }
+  ],
+  "2026-11-17": [
+    {
+      "text": "Meet the guide on the upper path at half past nine.",
+      "zh": "九点半在高处的小路上和向导会合。"
+    },
+    {
+      "text": "You can see the marked pole from the wooden bench.",
+      "zh": "从木长椅处能看见那根带刻度的杆。"
+    },
+    {
+      "text": "Please stand beside the bench for your first photograph.",
+      "zh": "请站在长椅旁拍第一张照片。"
+    },
+    {
+      "text": "Keep both the pole and the rock in the picture.",
+      "zh": "要把杆子和礁石都拍进画面。"
+    },
+    {
+      "text": "Write the time under the photograph when you get back.",
+      "zh": "回来后在照片下方写上时间。"
+    },
+    {
+      "text": "If the pole is hidden by fog, record that instead.",
+      "zh": "如果雾遮住了杆子，就把这个情况记下来。"
+    },
+    {
+      "text": "We will compare the records indoors after the walk.",
+      "zh": "步行结束后，我们会在室内比较记录。"
+    }
+  ],
+  "2026-11-18": [
+    {
+      "text": "The print shop needs our final file before eleven.",
+      "zh": "印刷店需要我们在十一点前提交定稿。"
+    },
+    {
+      "text": "Please check the room number against the message from the organiser.",
+      "zh": "请对照主办方的信息核对房间号。"
+    },
+    {
+      "text": "The poster in the hall was printed last month.",
+      "zh": "大厅里的海报是上个月印的。"
+    },
+    {
+      "text": "It still has the number of the smaller room.",
+      "zh": "上面仍然是那间小教室的号码。"
+    },
+    {
+      "text": "Once the check is complete, put your initials beside the heading.",
+      "zh": "核查完毕后请在标题旁签上姓名首字母。"
+    },
+    {
+      "text": "Send the editor one file with all the changes included.",
+      "zh": "请把包含全部改动的一个文件发给编辑。"
+    },
+    {
+      "text": "Separate messages make it harder to identify the final version.",
+      "zh": "分开发消息会更难确认最终版本。"
+    }
+  ],
+  "2026-11-19": [
+    {
+      "text": "This afternoon, please count visitors at the side door.",
+      "zh": "今天下午请在侧门统计来客人数。"
+    },
+    {
+      "text": "Ben will stand at the main entrance with another sheet.",
+      "zh": "本将在正门拿着另一张记录表。"
+    },
+    {
+      "text": "Make one mark whenever someone comes in to collect a book.",
+      "zh": "每当有人进来取书，就画一道记号。"
+    },
+    {
+      "text": "If someone leaves empty-handed, use the column on the right.",
+      "zh": "若有人空手离开，就记在右栏。"
+    },
+    {
+      "text": "Do not erase the mark you made when that person arrived.",
+      "zh": "不要擦掉那个人进来时画的记号。"
+    },
+    {
+      "text": "At four, bring both sheets to the desk for comparison.",
+      "zh": "四点把两张表拿到柜台比较。"
+    }
+  ],
+  "2026-11-20": [
+    {
+      "text": "Tonight we will use the new chart for the first time.",
+      "zh": "今晚我们首次使用新表格。"
+    },
+    {
+      "text": "Write the time before you start looking through the window.",
+      "zh": "先写下时间，再从窗户观察。"
+    },
+    {
+      "text": "If clouds hide the moon, leave the drawing space empty.",
+      "zh": "如果云遮住月亮，就把绘图区留空。"
+    },
+    {
+      "text": "Then put a tick in the weather column beside it.",
+      "zh": "然后在旁边的天气栏打钩。"
+    },
+    {
+      "text": "If you miss the whole visit, write absent beside your name.",
+      "zh": "如果整次都没参加，就在名字旁写缺席。"
+    },
+    {
+      "text": "Please return your sheet on Monday, even if every circle is empty.",
+      "zh": "请在周一交表，即使每个圆圈都是空的。"
+    }
+  ],
+  "2026-11-21": [
+    {
+      "text": "Please keep the two seats beside the door available until the interval.",
+      "zh": "请把门边两个座位留到中场。"
+    },
+    {
+      "text": "A visitor has called to say her train is delayed.",
+      "zh": "一名观众来电说火车晚点。"
+    },
+    {
+      "text": "If she arrives during the first scene, guide her to those seats quietly.",
+      "zh": "若第一场中到达，请安静引她入座。"
+    },
+    {
+      "text": "Do not ask other visitors to move while the actors are speaking.",
+      "zh": "演员说话时不要让别的观众换座。"
+    },
+    {
+      "text": "The seating plan at the desk shows the reserved places.",
+      "zh": "服务台座位图标出了预留位置。"
+    },
+    {
+      "text": "Ask me before offering those seats to anyone else.",
+      "zh": "给其他人这些座位前请先问我。"
+    }
+  ],
+  "2026-11-22": [
+    {
+      "text": "Please photograph the current label before you take it down.",
+      "zh": "拆下现有标签之前请先拍照。"
+    },
+    {
+      "text": "Write the version number on the back of the new one.",
+      "zh": "在新标签背面写上版本号。"
+    },
+    {
+      "text": "For the first test, ask visitors to work without spoken advice.",
+      "zh": "首次测试请参观者在没有口头提示时操作。"
+    },
+    {
+      "text": "You may help them after you have recorded their first attempt.",
+      "zh": "记下第一次尝试后可以提供帮助。"
+    },
+    {
+      "text": "Keep the old label in the folder beside the model.",
+      "zh": "把旧标签留在模型旁的文件夹里。"
+    },
+    {
+      "text": "We need both versions to explain what changed at tomorrow's meeting.",
+      "zh": "明天开会需要两个版本来解释改了什么。"
+    }
+  ],
+  "2026-11-23": [
+    {
+      "text": "We will record the final scene after lunch tomorrow.",
+      "zh": "明天午饭后我们录最后一场。"
+    },
+    {
+      "text": "Bring the version that includes the message on the screen.",
+      "zh": "带上包含屏幕消息的版本。"
+    },
+    {
+      "text": "Please leave the narrator's lines out of this recording.",
+      "zh": "这次录制请略去叙述者台词。"
+    },
+    {
+      "text": "After the first attempt, we will ask two listeners what they understood.",
+      "zh": "第一次录完后请两名听众说说理解了什么。"
+    },
+    {
+      "text": "Do not explain the character's feelings before they answer.",
+      "zh": "他们回答前不要解释人物感受。"
+    },
+    {
+      "text": "We want to find out what the scene communicates by itself.",
+      "zh": "我们想了解这一场本身传达了什么。"
+    }
+  ],
+  "2026-11-24": [
+    {
+      "text": "For this demonstration, stand beside me and face the window.",
+      "zh": "这次示范请站我旁边，朝向窗户。"
+    },
+    {
+      "text": "Leave enough space to extend both arms without touching anyone.",
+      "zh": "留出足够空间展开双臂而不碰到人。"
+    },
+    {
+      "text": "First watch my right hand, and then copy the movement.",
+      "zh": "先看我的右手，再模仿动作。"
+    },
+    {
+      "text": "We will practise the first two steps before adding the turn.",
+      "zh": "加入转身前先练前两步。"
+    },
+    {
+      "text": "If you lose the sequence, wait for the next beginning.",
+      "zh": "如果跟丢顺序，就等下一次开始。"
+    },
+    {
+      "text": "We will use the mirror only after everyone knows the directions.",
+      "zh": "大家都熟悉方向后再用镜子。"
+    }
+  ],
+  "2026-11-25": [
+    {
+      "text": "Please keep every booking on the list until Friday afternoon.",
+      "zh": "请把每笔预约都保留在名单上到周五下午。"
+    },
+    {
+      "text": "Use a separate column to show whether the meeting has happened.",
+      "zh": "另用一栏标明面谈是否已经进行。"
+    },
+    {
+      "text": "Do not delete students who are still waiting for an appointment.",
+      "zh": "不要删除仍在等待预约的学生。"
+    },
+    {
+      "text": "Mark short requests and longer meetings with different letters.",
+      "zh": "用不同字母标注短事务和长面谈。"
+    },
+    {
+      "text": "At the meeting, we will compare waiting times within each group.",
+      "zh": "开会时比较每组内部的等待时间。"
+    },
+    {
+      "text": "Bring the original list as well as your summary.",
+      "zh": "摘要和原始名单都带来。"
+    }
   ]
 }

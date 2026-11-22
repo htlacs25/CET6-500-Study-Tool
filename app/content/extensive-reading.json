@@ -5364,5 +5364,819 @@
     "speakingPrompt": "In 30–60 seconds, contrast the good care Black Beauty receives with the freedom he misses. Use two details.",
     "speakingPromptZh": "用30—60秒复述：黑骏马得到哪些照料，又想念什么自由？用两个原文细节说明。",
     "sourceExcerptSha256": "fbc9e9df0bf2bd2fc1a774b7b6fe8fe1d6e5fa0457adf6563793b77601524110"
+  },
+  {
+    "date": "2026-11-15",
+    "title": "Ginger Remembers Her First Home",
+    "titleZh": "金杰回忆幼年",
+    "author": "Anna Sewell",
+    "work": "Black Beauty",
+    "chapter": "Part I, Chapter 7 — Ginger",
+    "sourceUrl": "https://www.gutenberg.org/files/271/271-h/271-h.htm",
+    "sourceType": "public-domain excerpt",
+    "sourceVerifiedOn": "2026-11-15",
+    "rightsNote": "英文为公版名著连续原文。中文翻译、题目、解析及听说任务为配套内容。",
+    "sourceNote": "Original downloaded 2026-11-15 from Project Gutenberg. Continuous excerpt compared with that retained source on 2026-11-22; live site returned HTTP 503.",
+    "category": "公版名著原文",
+    "text": "One day when Ginger and I were standing alone in the shade, we had a great deal of talk; she wanted to know all about my bringing up and breaking in, and I told her. “Well,” said she, “if I had had your bringing up I might have had as good a temper as you, but now I don't believe I ever shall.” “Why not?” I said. “Because it has been all so different with me,” she replied. “I never had any one, horse or man, that was kind to me, or that I cared to please, for in the first place I was taken from my mother as soon as I was weaned, and put with a lot of other young colts; none of them cared for me, and I cared for none of them. There was no kind master like yours to look after me, and talk to me, and bring me nice things to eat. The man that had the care of us never gave me a kind word in my life. I do not mean that he ill-used me, but he did not care for us one bit further than to see that we had plenty to eat, and shelter in the winter.",
+    "textZh": "一天，金杰和我独自在树荫下站着，聊了很久。她想知道我怎样长大、怎样受训，我便告诉了她。她说，要是自己像我这样长大，脾气也许会和我一样好，可如今她觉得永远也做不到了。我问为什么。她说自己的经历完全不同。从没有哪个人或哪匹马对她好，也没有谁是她想讨好的。她刚断奶便被带离母亲，和一群小马放在一起。它们不在乎她，她也不在乎它们。没有像我的主人那样和善的人照看她、和她说话、给她带好吃的。负责照料它们的人从未对她说过一句温和的话。她并非说他虐待她，只是他所关心的不过是它们有没有吃饱、冬天有没有遮蔽之处。",
+    "keyPhrases": [
+      {
+        "en": "in the shade",
+        "zh": "在阴凉处"
+      },
+      {
+        "en": "a great deal of",
+        "zh": "大量的"
+      },
+      {
+        "en": "in the first place",
+        "zh": "首先；当初"
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "What prompts Ginger to describe her childhood?",
+        "promptZh": "什么促使金杰回忆幼年？",
+        "options": [
+          "Moving to a new field.",
+          "A letter from her owner.",
+          "A winter storm.",
+          "Hearing how her companion was raised."
+        ],
+        "optionsZh": [
+          "搬到新的牧场。",
+          "主人的来信。",
+          "冬日风暴。",
+          "听了伙伴成长的经历。"
+        ],
+        "answer": 3,
+        "explanation": "对话从询问伙伴如何长大和受训开始。",
+        "tag": "extensive"
+      },
+      {
+        "prompt": "What did the keeper provide?",
+        "promptZh": "看护人提供了什么？",
+        "options": [
+          "Food and winter shelter.",
+          "Kind conversation.",
+          "Visits to her mother.",
+          "Daily treats."
+        ],
+        "optionsZh": [
+          "食物和冬天的栖身之处。",
+          "亲切交谈。",
+          "探望母亲。",
+          "每日零食。"
+        ],
+        "answer": 0,
+        "explanation": "结尾列出看护人关心的两项基本需要。",
+        "tag": "extensive"
+      }
+    ],
+    "listeningTip": "先盲听抓住叙述者的态度，再带文查词。选三组短句做影子跟读，最后合上原文复述。可调速、暂停、继续或停止合成朗读。",
+    "speakingPrompt": "In 30–60 seconds, explain why Ginger compares her childhood with her companion's.",
+    "speakingPromptZh": "用30—60秒复述两匹马的成长经历有何不同，以及金杰怎样解释自己的脾气。",
+    "sourceExcerptSha256": "5f1ab84b7af1b4a03d24d66a7f0983a47b9153a90a1880cc9ca5a76a3c2ba13c"
+  },
+  {
+    "date": "2026-11-16",
+    "title": "The Water Below the Bridge",
+    "titleZh": "桥下的水",
+    "author": "Anna Sewell",
+    "work": "Black Beauty",
+    "chapter": "Part I, Chapter 12 — A Stormy Day",
+    "sourceUrl": "https://www.gutenberg.org/files/271/271-h/271-h.htm",
+    "sourceType": "public-domain excerpt",
+    "sourceVerifiedOn": "2026-11-15",
+    "rightsNote": "英文为公版名著连续原文。中文翻译、题目、解析及听说任务为配套内容。",
+    "sourceNote": "Original downloaded 2026-11-15 from Project Gutenberg. Continuous excerpt compared with that retained source on 2026-11-22; live site returned HTTP 503.",
+    "category": "公版名著原文",
+    "text": "One day late in the autumn my master had a long journey to go on business. I was put into the dog-cart, and John went with his master. I always liked to go in the dog-cart, it was so light and the high wheels ran along so pleasantly. There had been a great deal of rain, and now the wind was very high and blew the dry leaves across the road in a shower. We went along merrily till we came to the toll-bar and the low wooden bridge. The river banks were rather high, and the bridge, instead of rising, went across just level, so that in the middle, if the river was full, the water would be nearly up to the woodwork and planks; but as there were good substantial rails on each side, people did not mind it. The man at the gate said the river was rising fast, and he feared it would be a bad night. Many of the meadows were under water, and in one low part of the road the water was halfway up to my knees; the bottom was good, and master drove gently, so it was no matter.",
+    "textZh": "深秋的一天，主人要出远门办事。我被套上双轮轻便马车，约翰随主人同行。我一直喜欢拉这种车，因为车轻，高高的车轮滚起来十分轻快。之前下了许多雨，此时风很大，把干叶纷纷吹过路面。我们愉快地行进，直到收费关卡和低矮的木桥。河岸较高，桥面平直，并未向上拱起。河水涨满时，桥中央的水几乎会碰到木结构和桥板。不过两边都有牢固的栏杆，人们不太介意。守门人说水涨得很快，他担心夜里天气要糟。许多草地已被淹，路面一处低洼地的水深到了我的半膝。所幸路底坚实，主人驾车也轻缓，所以并无大碍。",
+    "keyPhrases": [
+      {
+        "en": "go on business",
+        "zh": "出门办事"
+      },
+      {
+        "en": "instead of",
+        "zh": "代替；而非"
+      },
+      {
+        "en": "under water",
+        "zh": "被水淹没"
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "Why did the horse enjoy pulling this cart?",
+        "promptZh": "马为何喜欢拉这辆车？",
+        "options": [
+          "It was light with high wheels.",
+          "It had a roof.",
+          "It carried food.",
+          "It had no driver."
+        ],
+        "optionsZh": [
+          "车轻、车轮高。",
+          "它有顶棚。",
+          "它运饲料。",
+          "它没有车夫。"
+        ],
+        "answer": 0,
+        "explanation": "开头从重量和车轮解释喜爱之情。",
+        "tag": "extensive"
+      },
+      {
+        "prompt": "Which detail supports the gatekeeper's concern?",
+        "promptZh": "哪个细节支持守门人的担心？",
+        "options": [
+          "John came along.",
+          "Fields were already flooded.",
+          "The wheels were high.",
+          "The road bed was firm."
+        ],
+        "optionsZh": [
+          "约翰同行。",
+          "草地已经被淹。",
+          "车轮很高。",
+          "路底坚实。"
+        ],
+        "answer": 1,
+        "explanation": "草地被淹是水位上涨已经带来的影响。",
+        "tag": "extensive"
+      }
+    ],
+    "listeningTip": "先盲听抓住叙述者的态度，再带文查词。选三组短句做影子跟读，最后合上原文复述。可调速、暂停、继续或停止合成朗读。",
+    "speakingPrompt": "In 30–60 seconds, describe two signs of high water and the horse's experience on the road.",
+    "speakingPromptZh": "用30—60秒说出两处水位上涨的迹象，复述马在路上的经历。",
+    "sourceExcerptSha256": "29f8c3ff038dde070489cfe2c87a7af8c63de86067b4f960435237a063545ee9"
+  },
+  {
+    "date": "2026-11-17",
+    "title": "A Voice That Drivers Heard",
+    "titleZh": "车夫愿意听的一席话",
+    "author": "Anna Sewell",
+    "work": "Black Beauty",
+    "chapter": "Part I, Chapter 11 — Plain Speaking",
+    "sourceUrl": "https://www.gutenberg.org/files/271/271-h/271-h.htm",
+    "sourceType": "public-domain excerpt",
+    "sourceVerifiedOn": "2026-11-15",
+    "rightsNote": "英文为公版名著连续原文。中文翻译、题目、解析及听说任务为配套内容。",
+    "sourceNote": "Original downloaded 2026-11-15 from Project Gutenberg. Continuous excerpt compared with that retained source on 2026-11-22; live site returned HTTP 503.",
+    "category": "公版名著原文",
+    "text": "The longer I lived at Birtwick the more proud and happy I felt at having such a place. Our master and mistress were respected and beloved by all who knew them; they were good and kind to everybody and everything; not only men and women, but horses and donkeys, dogs and cats, cattle and birds; there was no oppressed or ill-used creature that had not a friend in them, and their servants took the same tone. If any of the village children were known to treat any creature cruelly they soon heard about it from the Hall. The squire and Farmer Grey had worked together, as they said, for more than twenty years to get check-reins on the cart-horses done away with, and in our parts you seldom saw them; and sometimes, if mistress met a heavily laden horse with his head strained up she would stop the carriage and get out, and reason with the driver in her sweet serious voice, and try to show him how foolish and cruel it was. I don't think any man could withstand our mistress. I wish all ladies were like her.",
+    "textZh": "我在伯特威克住得越久，就越为自己有这么个住处感到骄傲和快乐。认识主人夫妇的人都敬爱他们。他们对所有人和动物都很好，对男女是这样，对马、驴、猫、狗、牛和鸟也是这样。任何受欺压或虐待的生灵都能在他们身上找到朋友，仆人们也以同样的态度待人待物。要是听说村里的孩子残忍对待动物，庄园很快就会出面过问。乡绅和格雷农夫说，他们已共同努力二十多年，要废除役用马的勒颈缰，在我们这里这东西已很少见。有时女主人遇到一匹负重很大、头却被勒得高高的马，就会停车下来，用她温柔而认真的声音和车夫讲道理，设法让他看清这种做法多么愚蠢残忍。我想没有人能抵挡得住我们女主人的劝说。真希望所有女士都像她。",
+    "keyPhrases": [
+      {
+        "en": "reason with",
+        "zh": "与……讲道理"
+      },
+      {
+        "en": "worked together",
+        "zh": "一起努力"
+      },
+      {
+        "en": "for more than twenty years",
+        "zh": "持续二十多年"
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "What example shows that the servants followed their employers?",
+        "promptZh": "哪处表明仆人受主人影响？",
+        "options": [
+          "They trained the cattle to pull carts.",
+          "They adopted the same attitude.",
+          "They bought the estate.",
+          "They avoided the children."
+        ],
+        "optionsZh": [
+          "他们训练牛拉车。",
+          "他们采取同样的态度。",
+          "他们买了庄园。",
+          "他们躲避孩子。"
+        ],
+        "answer": 1,
+        "explanation": "took the same tone意为沿用相同态度。",
+        "tag": "extensive"
+      },
+      {
+        "prompt": "What did the mistress do when she saw a heavily laden horse restrained in this way?",
+        "promptZh": "女主人见到重载的马被勒住头会怎么做？",
+        "options": [
+          "Ignore the load.",
+          "Buy another horse.",
+          "Stop and reason with the driver.",
+          "Take the driver's wages."
+        ],
+        "optionsZh": [
+          "不理货物。",
+          "另买马。",
+          "停车同车夫讲道理。",
+          "扣车夫工资。"
+        ],
+        "answer": 2,
+        "explanation": "原文描述她下车并用温和认真的语气解释。",
+        "tag": "extensive"
+      }
+    ],
+    "listeningTip": "先盲听抓住叙述者的态度，再带文查词。选三组短句做影子跟读，最后合上原文复述。可调速、暂停、继续或停止合成朗读。",
+    "speakingPrompt": "In 30–60 seconds, describe two ways the household tried to improve the treatment of animals.",
+    "speakingPromptZh": "用30—60秒讲述庄园里的人怎样通过长期行动和当面劝说改善动物待遇。",
+    "sourceExcerptSha256": "88089a77712197a0f1529ac96e99311759621f5bea5ebc2879bcc6dde3970c0c"
+  },
+  {
+    "date": "2026-11-18",
+    "title": "The Price of One Less Journey",
+    "titleZh": "少跑一趟的代价",
+    "author": "Anna Sewell",
+    "work": "Black Beauty",
+    "chapter": "Part IV, Chapter 46 — Jakes and the Lady",
+    "sourceUrl": "https://www.gutenberg.org/files/271/271-h/271-h.htm",
+    "sourceType": "public-domain excerpt",
+    "sourceVerifiedOn": "2026-11-15",
+    "rightsNote": "英文为公版名著连续原文。中文翻译、题目、解析及听说任务为配套内容。",
+    "sourceNote": "Original downloaded 2026-11-15 from Project Gutenberg. Continuous excerpt compared with that retained source on 2026-11-22; live site returned HTTP 503.",
+    "category": "公版名著原文",
+    "text": "I was sold to a corn dealer and baker, whom Jerry knew, and with him he thought I should have good food and fair work. In the first he was quite right, and if my master had always been on the premises I do not think I should have been overloaded, but there was a foreman who was always hurrying and driving every one, and frequently when I had quite a full load he would order something else to be taken on. My carter, whose name was Jakes, often said it was more than I ought to take, but the other always overruled him. “'Twas no use going twice when once would do, and he chose to get business forward.” Jakes, like the other carters, always had the check-rein up, which prevented me from drawing easily, and by the time I had been there three or four months I found the work telling very much on my strength. One day I was loaded more than usual, and part of the road was a steep uphill. I used all my strength, but I could not get on, and was obliged continually to stop.",
+    "textZh": "我被卖给一个既卖谷物又做面包的人，杰里认识他，觉得我跟着他能吃得好、干活也公道。吃得好这一点他确实说对了。如果主人总在现场，我想我不会被迫载重过度，但有个工头不停催赶所有人，往往在我已满载时还命人再加点货。我的车夫名叫杰克斯，常说这已超过我该拉的分量，工头却总把他的话压下去，认为一次能拉完就没必要跑两次，他要让生意快点往前走。杰克斯也像其他车夫那样总把勒颈缰拉紧，让我很难顺畅地拉车。干了三四个月，我发觉这活儿相当消耗我的体力。一天，我拉得比平常更多，路中有一段陡坡。我使尽全力仍走不动，不得不一次次停下来。",
+    "keyPhrases": [
+      {
+        "en": "on the premises",
+        "zh": "在现场；在经营场所"
+      },
+      {
+        "en": "more than usual",
+        "zh": "比平常更多"
+      },
+      {
+        "en": "by the time",
+        "zh": "到……时"
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "Where did Jerry's expectation prove correct?",
+        "promptZh": "杰里预期中的哪一部分实现了？",
+        "options": [
+          "The owner always stayed there.",
+          "There were no steep roads.",
+          "The horse got good food.",
+          "Every load was light."
+        ],
+        "optionsZh": [
+          "主人总在现场。",
+          "路都不陡。",
+          "马吃得不错。",
+          "每次货都轻。"
+        ],
+        "answer": 2,
+        "explanation": "in the first回指前句两件事中的第一件。",
+        "tag": "extensive"
+      },
+      {
+        "prompt": "Why did the foreman insist on a full load?",
+        "promptZh": "工头为何坚持多装？",
+        "options": [
+          "He wanted to feed the horse.",
+          "The driver requested it.",
+          "There were no other carts in town.",
+          "He wanted to avoid making two trips."
+        ],
+        "optionsZh": [
+          "想喂马。",
+          "车夫要求如此。",
+          "全镇没有别的车。",
+          "想省去第二趟。"
+        ],
+        "answer": 3,
+        "explanation": "工头认为一次运完比跑两趟更快。",
+        "tag": "extensive"
+      }
+    ],
+    "listeningTip": "先盲听抓住叙述者的态度，再带文查词。选三组短句做影子跟读，最后合上原文复述。可调速、暂停、继续或停止合成朗读。",
+    "speakingPrompt": "In 30–60 seconds, explain how the foreman's choice affected the horse on the hill.",
+    "speakingPromptZh": "用30—60秒说明工头的选择怎样影响了马在坡上的表现。",
+    "sourceExcerptSha256": "01afd0e6e761ddf278ae9c9a57b123511115d95ff18fe0e7a06a97d42441279b"
+  },
+  {
+    "date": "2026-11-19",
+    "title": "Merrylegs Gives a Lesson",
+    "titleZh": "小马给孩子们上了一课",
+    "author": "Anna Sewell",
+    "work": "Black Beauty",
+    "chapter": "Part I, Chapter 9 — Merrylegs",
+    "sourceUrl": "https://www.gutenberg.org/files/271/271-h/271-h.htm",
+    "sourceType": "public-domain excerpt",
+    "sourceVerifiedOn": "2026-11-15",
+    "rightsNote": "英文为公版名著连续原文。中文翻译、题目、解析及听说任务为配套内容。",
+    "sourceNote": "Original downloaded 2026-11-15 from Project Gutenberg. Continuous excerpt compared with that retained source on 2026-11-22; live site returned HTTP 503.",
+    "category": "公版名著原文",
+    "text": "Mr. Blomefield, the vicar, had a large family of boys and girls; sometimes they used to come and play with Miss Jessie and Flora. One of the girls was as old as Miss Jessie; two of the boys were older, and there were several little ones. When they came there was plenty of work for Merrylegs, for nothing pleased them so much as getting on him by turns and riding him all about the orchard and the home paddock, and this they would do by the hour together. One afternoon he had been out with them a long time, and when James brought him in and put on his halter he said: “There, you rogue, mind how you behave yourself, or we shall get into trouble.” “What have you been doing, Merrylegs?” I asked. “Oh!” said he, tossing his little head, “I have only been giving those young people a lesson; they did not know when they had had enough, nor when I had had enough, so I just pitched them off backward; that was the only thing they could understand.”",
+    "textZh": "教区牧师布洛姆菲尔德先生家里有一大群儿女。他们有时会来找杰西小姐和弗洛拉玩。一个女孩和杰西同岁，两个男孩比她大，另外还有好几个小孩子。他们一来，小马欢蹄就有得忙了。他们最开心的就是轮流骑上它，在果园和家里的围场四处转，这一骑便是几个钟头。一天下午，它已经陪他们在外面待了很久。詹姆斯把它牵进来，给它套上笼头，说：“你这淘气鬼，注意规矩，不然我们要有麻烦。”我问：“欢蹄，你做了什么？”它甩甩小脑袋说：“哦，我只是给那些年轻人上了一课。他们既不知道自己什么时候该够了，也不知道我什么时候受够了，所以我就把他们向后掀了下去。他们只懂这种办法。”",
+    "keyPhrases": [
+      {
+        "en": "by turns",
+        "zh": "轮流"
+      },
+      {
+        "en": "plenty of work",
+        "zh": "许多活儿"
+      },
+      {
+        "en": "get into trouble",
+        "zh": "惹上麻烦"
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "What did the visiting children most enjoy?",
+        "promptZh": "来访的孩子们最喜欢什么？",
+        "options": [
+          "Picking fruit for James.",
+          "Feeding the birds.",
+          "Walking home alone.",
+          "Taking turns riding the pony."
+        ],
+        "optionsZh": [
+          "给詹姆斯摘果子。",
+          "喂鸟。",
+          "独自走回家。",
+          "轮流骑小马。"
+        ],
+        "answer": 3,
+        "explanation": "前段说明没有什么比骑马更令他们高兴。",
+        "tag": "extensive"
+      },
+      {
+        "prompt": "Why did Merrylegs give the riders a lesson?",
+        "promptZh": "欢蹄为什么要教训骑马的人？",
+        "options": [
+          "They did not know when to stop.",
+          "They refused to ride.",
+          "They lost the halter.",
+          "They left too early."
+        ],
+        "optionsZh": [
+          "他们不知道什么时候该停。",
+          "他们不愿骑。",
+          "他们弄丢了笼头。",
+          "他们离开太早。"
+        ],
+        "answer": 0,
+        "explanation": "小马讲出自己的感受，认为他们没有顾及双方的限度。",
+        "tag": "extensive"
+      }
+    ],
+    "listeningTip": "先盲听抓住叙述者的态度，再带文查词。选三组短句做影子跟读，最后合上原文复述。可调速、暂停、继续或停止合成朗读。",
+    "speakingPrompt": "In 30–60 seconds tell the story from the pony's point of view.",
+    "speakingPromptZh": "用30—60秒从小马的角度讲述孩子们做了什么，它为什么要给他们上这一课。",
+    "sourceExcerptSha256": "793cb123ae510d591149f8c4e52bc686440eeb29b5cb0680ccc6f682494d807b"
+  },
+  {
+    "date": "2026-11-20",
+    "title": "Why Jerry Kept One Day Free",
+    "titleZh": "杰里为什么每周留一天休息",
+    "author": "Anna Sewell",
+    "work": "Black Beauty",
+    "chapter": "Part III, Chapter 36 — The Sunday Cab",
+    "sourceUrl": "https://www.gutenberg.org/files/271/271-h/271-h.htm",
+    "sourceType": "public-domain excerpt",
+    "sourceVerifiedOn": "2026-11-15",
+    "rightsNote": "英文为公版名著连续原文。中文翻译、题目、解析及听说任务为配套内容。",
+    "sourceNote": "Original downloaded 2026-11-15 from Project Gutenberg. Continuous excerpt compared with that retained source on 2026-11-22; live site returned HTTP 503.",
+    "category": "公版名著原文",
+    "text": "“Oh!” said the other, “I did not know yours was a six-days' cab; but of course it would be very easy to alter your license. I would see that you did not lose by it; the fact is, Mrs. Briggs very much prefers you to drive her.” “I should be glad to oblige the lady, sir, but I had a seven-days' license once, and the work was too hard for me, and too hard for my horses. Year in and year out, not a day's rest, and never a Sunday with my wife and children; and never able to go to a place of worship, which I had always been used to do before I took to the driving box. So for the last five years I have only taken a six-days' license, and I find it better all the way round.” “Well, of course,” replied Mr. Briggs, “it is very proper that every person should have rest, and be able to go to church on Sundays, but I should have thought you would not have minded such a short distance for the horse, and only once a day; you would have all the afternoon and evening for yourself, and we are very good customers, you know.”",
+    "textZh": "“哦！”对方说，“我不知道你的马车只领了六天营运的执照。当然，换执照会很容易。我会保证你不为此吃亏。说实话，布里格斯太太非常希望由你驾车送她。”杰里说：“先生，我很乐意为那位女士效劳，可我以前领过七天执照，那样工作对我和我的马都太辛苦了。年复一年，一天休息都没有，星期天也没法陪妻子和孩子。我甚至没法去做礼拜，而在当车夫以前，我一直有这个习惯。所以过去五年我都只领六天的执照，我发觉这样各方面都更好。”“嗯，当然，”布里格斯先生回答，“人人都该有时间休息，星期天也该能去教堂，这是很正当的。不过我原以为，这么短的一段路，马一天只跑一趟，你应该不会介意。整个下午和晚上都归你自己，而且你也知道，我们是很好的主顾。”",
+    "keyPhrases": [
+      {
+        "en": "year in and year out",
+        "zh": "年复一年"
+      },
+      {
+        "en": "for the last five years",
+        "zh": "在过去五年里"
+      },
+      {
+        "en": "all the way round",
+        "zh": "从各方面来看"
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "Why had Jerry changed his licence?",
+        "promptZh": "杰里此前为什么换了执照？",
+        "options": [
+          "Seven days of work left him and his horses no rest.",
+          "His family sold the cab.",
+          "Church moved closer.",
+          "His customer moved away."
+        ],
+        "optionsZh": [
+          "一周工作七天让他和马都没有休息。",
+          "家人卖了马车。",
+          "教堂搬近了。",
+          "他的顾客搬走了。"
+        ],
+        "answer": 0,
+        "explanation": "杰里描述了长期没有休息的生活。",
+        "tag": "extensive"
+      },
+      {
+        "prompt": "How does Mr Briggs try to persuade Jerry?",
+        "promptZh": "布里格斯先生怎样劝杰里？",
+        "options": [
+          "He cancels the service.",
+          "He stresses the short trip and the free afternoon.",
+          "He offers a new horse.",
+          "He asks the children to drive."
+        ],
+        "optionsZh": [
+          "取消用车。",
+          "强调车程短且下午仍有空。",
+          "送他一匹新马。",
+          "请孩子们驾车。"
+        ],
+        "answer": 1,
+        "explanation": "最后一句从距离和剩余时间两方面劝说。",
+        "tag": "extensive"
+      }
+    ],
+    "listeningTip": "先盲听抓住叙述者的态度，再带文查词。选三组短句做影子跟读，最后合上原文复述。可调速、暂停、继续或停止合成朗读。",
+    "speakingPrompt": "In 30–60 seconds explain what each speaker thinks a day of rest means.",
+    "speakingPromptZh": "用30—60秒比较两人对休息日的理解，各说出一个理由。",
+    "sourceExcerptSha256": "5a225bbfd435a7f5754cc2991701513741f6b1109f5688d2123d44952b04c04b"
+  },
+  {
+    "date": "2026-11-21",
+    "title": "Smoke in the Stable",
+    "titleZh": "马厩里的烟",
+    "author": "Anna Sewell",
+    "work": "Black Beauty",
+    "chapter": "Part I, Chapter 16 — The Fire",
+    "sourceUrl": "https://www.gutenberg.org/files/271/271-h/271-h.htm",
+    "sourceType": "public-domain excerpt",
+    "sourceVerifiedOn": "2026-11-15",
+    "rightsNote": "英文为公版名著连续原文。中文翻译、题目、解析及听说任务为配套内容。",
+    "sourceNote": "Original downloaded 2026-11-15 from Project Gutenberg. Continuous excerpt compared with that retained source on 2026-11-22; live site returned HTTP 503.",
+    "category": "公版名著原文",
+    "text": "Later on in the evening a traveler's horse was brought in by the second hostler, and while he was cleaning him a young man with a pipe in his mouth lounged into the stable to gossip. “I say, Towler,” said the hostler, “just run up the ladder into the loft and put some hay down into this horse's rack, will you? only lay down your pipe.” “All right,” said the other, and went up through the trapdoor; and I heard him step across the floor overhead and put down the hay. James came in to look at us the last thing, and then the door was locked. I cannot say how long I had slept, nor what time in the night it was, but I woke up very uncomfortable, though I hardly knew why. I got up; the air seemed all thick and choking. I heard Ginger coughing and one of the other horses seemed very restless; it was quite dark, and I could see nothing, but the stable seemed full of smoke, and I hardly knew how to breathe. The trapdoor had been left open, and I thought that was the place it came through.",
+    "textZh": "那天晚上晚些时候，第二个马夫牵进一位旅客的马。他给马清理时，一个嘴叼烟斗的年轻人闲晃进马厩聊天。马夫说：“托勒，爬梯子到阁楼，给这匹马的草架放点干草好吗？只是先放下烟斗。”“好，”那人说着从活板门上去。我听见他走过楼板，放下干草。詹姆斯最后进来看了我们一次，随后门锁上了。我不知道睡了多久，也不知是几点，却非常不舒服地醒来，又说不清缘故。我站起来，空气似乎浓重得令人窒息。我听见姜儿咳嗽，另一匹马也很不安。四周很黑，什么也看不见，但马厩似乎满是烟，我几乎不知道怎么呼吸。活板门没关，我想烟就是从那里来的。",
+    "keyPhrases": [
+      {
+        "en": "lay down",
+        "zh": "放下"
+      },
+      {
+        "en": "look at us",
+        "zh": "来看我们"
+      },
+      {
+        "en": "full of smoke",
+        "zh": "满是烟"
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "What did the hostler ask Towler to put down first?",
+        "promptZh": "马夫让托勒先放下什么？",
+        "options": [
+          "The ladder.",
+          "His pipe.",
+          "His coat.",
+          "The lantern."
+        ],
+        "optionsZh": [
+          "梯子。",
+          "烟斗。",
+          "外套。",
+          "灯笼。"
+        ],
+        "answer": 1,
+        "explanation": "请求末尾明确提醒放下烟斗。",
+        "tag": "extensive"
+      },
+      {
+        "prompt": "What made the narrator uncomfortable after waking?",
+        "promptZh": "醒后什么令叙述者难受？",
+        "options": [
+          "Bright sunshine.",
+          "Cold rain.",
+          "Thick smoky air.",
+          "A loud concert."
+        ],
+        "optionsZh": [
+          "强烈阳光。",
+          "冷雨。",
+          "浓烟笼罩的空气。",
+          "吵闹音乐会。"
+        ],
+        "answer": 2,
+        "explanation": "叙述中有窒息、咳嗽和烟。",
+        "tag": "extensive"
+      }
+    ],
+    "listeningTip": "先盲听抓住叙述者的态度，再带文查词。选三组短句做影子跟读，最后合上原文复述。可调速、暂停、继续或停止合成朗读。",
+    "speakingPrompt": "In 30–60 seconds describe what happened before sleep and the warning signs afterward.",
+    "speakingPromptZh": "用30—60秒概述睡前的事以及醒后出现的危险迹象。",
+    "sourceExcerptSha256": "e918ca6d0e4213ccb9f58a7b85651de7c4389814df489a797cb34368ff920a7f"
+  },
+  {
+    "date": "2026-11-22",
+    "title": "Small Things on a Long Journey",
+    "titleZh": "长途旅程中的小事",
+    "author": "Anna Sewell",
+    "work": "Black Beauty",
+    "chapter": "Part I, Chapter 15 — The Old Hostler",
+    "sourceUrl": "https://www.gutenberg.org/files/271/271-h/271-h.htm",
+    "sourceType": "public-domain excerpt",
+    "sourceVerifiedOn": "2026-11-15",
+    "rightsNote": "英文为公版名著连续原文。中文翻译、题目、解析及听说任务为配套内容。",
+    "sourceNote": "Original downloaded 2026-11-15 from Project Gutenberg. Continuous excerpt compared with that retained source on 2026-11-22; live site returned HTTP 503.",
+    "category": "公版名著原文",
+    "text": "After this it was decided by my master and mistress to pay a visit to some friends who lived about forty-six miles from our home, and James was to drive them. The first day we traveled thirty-two miles. There were some long, heavy hills, but James drove so carefully and thoughtfully that we were not at all harassed. He never forgot to put on the brake as we went downhill, nor to take it off at the right place. He kept our feet on the smoothest part of the road, and if the uphill was very long, he set the carriage wheels a little across the road, so as not to run back, and gave us a breathing. All these little things help a horse very much, particularly if he gets kind words into the bargain. We stopped once or twice on the road, and just as the sun was going down we reached the town where we were to spend the night. We stopped at the principal hotel, which was in the market-place; it was a very large one; we drove under an archway into a long yard, at the further end of which were the stables and coachhouses. Two hostlers came to take us out.",
+    "textZh": "此后，主人夫妇决定去拜访住在四十六英里外的朋友，由詹姆斯驾车。第一天我们走了三十二英里。沿途有几段漫长难爬的山坡，但詹姆斯驾车细心周到，我们一点也没受折磨。下坡时他从不忘拉上制动器，到合适地方又把它松开。他总让我们的脚走在最平坦的路面上。如果上坡特别长，他便把车轮稍稍横向路面，免得车倒滑，然后让我们喘口气。所有这些小事对马都很有帮助，若再加上几句和善的话就更好了。路上我们停了一两次。太阳快落下时，我们到了过夜的城镇。我们停在集市广场上的主要旅馆前，它非常大。我们穿过拱门进入一个长院子，远端是马厩和车房。两个马夫过来把我们卸下车。",
+    "keyPhrases": [
+      {
+        "en": "at the right place",
+        "zh": "在适当的地方"
+      },
+      {
+        "en": "into the bargain",
+        "zh": "此外；还"
+      },
+      {
+        "en": "spend the night",
+        "zh": "过夜"
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "How did James help on a very long hill?",
+        "promptZh": "长坡上詹姆斯怎样帮助马？",
+        "options": [
+          "He removed the wheels.",
+          "He stopped speaking forever.",
+          "He secured the carriage and allowed a rest.",
+          "He made them run faster."
+        ],
+        "optionsZh": [
+          "拆掉车轮。",
+          "从此不说话。",
+          "稳住车并让马休息。",
+          "催它们快跑。"
+        ],
+        "answer": 2,
+        "explanation": "原文描述防倒滑后给马喘息。",
+        "tag": "extensive"
+      },
+      {
+        "prompt": "When did they reach the town?",
+        "promptZh": "他们何时到城镇？",
+        "options": [
+          "Before dawn.",
+          "At noon.",
+          "After three nights.",
+          "As the sun was going down."
+        ],
+        "optionsZh": [
+          "黎明前。",
+          "中午。",
+          "三夜后。",
+          "太阳落山时。"
+        ],
+        "answer": 3,
+        "explanation": "原文明确日落时到达。",
+        "tag": "extensive"
+      }
+    ],
+    "listeningTip": "先盲听抓住叙述者的态度，再带文查词。选三组短句做影子跟读，最后合上原文复述。可调速、暂停、继续或停止合成朗读。",
+    "speakingPrompt": "In 30–60 seconds explain three small actions that made James a careful driver.",
+    "speakingPromptZh": "用30—60秒说明詹姆斯怎样通过三个小动作照顾马。",
+    "sourceExcerptSha256": "d35c6fd954767186a0d03180dad0f89122389d05264a1ab44d0583e471e8f994"
+  },
+  {
+    "date": "2026-11-23",
+    "title": "Questions About James",
+    "titleZh": "关于詹姆斯的询问",
+    "author": "Anna Sewell",
+    "work": "Black Beauty",
+    "chapter": "Part I, Chapter 14 — James Howard",
+    "sourceUrl": "https://www.gutenberg.org/files/271/271-h/271-h.htm",
+    "sourceType": "public-domain excerpt",
+    "sourceVerifiedOn": "2026-11-15",
+    "rightsNote": "英文为公版名著连续原文。中文翻译、题目、解析及听说任务为配套内容。",
+    "sourceNote": "Original downloaded 2026-11-15 from Project Gutenberg. Continuous excerpt compared with that retained source on 2026-11-22; live site returned HTTP 503.",
+    "category": "公版名著原文",
+    "text": "Early one morning in December John had just led me into my box after my daily exercise, and was strapping my cloth on and James was coming in from the corn chamber with some oats, when the master came into the stable. He looked rather serious, and held an open letter in his hand. John fastened the door of my box, touched his cap, and waited for orders. “Good-morning, John,” said the master. “I want to know if you have any complaint to make of James.” “Complaint, sir? No, sir.” “Is he industrious at his work and respectful to you?” “Yes, sir, always.” “You never find he slights his work when your back is turned?” “Never, sir.” “That's well; but I must put another question. Have you no reason to suspect, when he goes out with the horses to exercise them or to take a message, that he stops about talking to his acquaintances, or goes into houses where he has no business, leaving the horses outside?” “No, sir, certainly not; and if anybody has been saying that about James, I don't believe it, and I don't mean to believe it unless I have it fairly proved before witnesses;",
+    "textZh": "十二月的一个清晨，约翰刚带我锻炼回来，领进隔间，正替我扣好盖布。詹姆斯从储粮间拿燕麦进来时，主人走进了马厩。他看起来颇严肃，手里拿着一封展开的信。约翰关好隔间门，摸了摸帽子，等候吩咐。“早上好，约翰，”主人说，“我想知道你对詹姆斯有什么不满吗？”“不满，先生？没有。”“他工作勤快，也尊重你吗？”“是的，一直如此。”“你从没发现他在你转身后敷衍工作？”“从没有。”“很好。不过我还得再问一个问题。他牵马去锻炼或送信时，你有没有理由怀疑他停下来和熟人闲聊，或者把马留在外头，进到不该去的人家里？”“没有，先生，当然没有。如果有人这样说詹姆斯，我不信；除非有证人在场证明，我绝不相信。",
+    "keyPhrases": [
+      {
+        "en": "waited for orders",
+        "zh": "等待吩咐"
+      },
+      {
+        "en": "at his work",
+        "zh": "在工作中"
+      },
+      {
+        "en": "when your back is turned",
+        "zh": "当你背过身去时"
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "What did the master hold?",
+        "promptZh": "主人拿着什么？",
+        "options": [
+          "A bag of oats.",
+          "A broken harness.",
+          "A map.",
+          "An open letter."
+        ],
+        "optionsZh": [
+          "一袋燕麦。",
+          "坏马具。",
+          "地图。",
+          "一封展开的信。"
+        ],
+        "answer": 3,
+        "explanation": "开头描写手里的信。",
+        "tag": "extensive"
+      },
+      {
+        "prompt": "How does John describe James so far?",
+        "promptZh": "约翰目前如何评价詹姆斯？",
+        "options": [
+          "As hardworking and respectful.",
+          "As frequently absent.",
+          "As careless with messages.",
+          "As afraid of horses."
+        ],
+        "optionsZh": [
+          "勤快且尊重别人。",
+          "经常缺席。",
+          "送信粗心。",
+          "怕马。"
+        ],
+        "answer": 0,
+        "explanation": "对勤勉与尊重的提问均肯定回答。",
+        "tag": "extensive"
+      }
+    ],
+    "listeningTip": "先盲听抓住叙述者的态度，再带文查词。选三组短句做影子跟读，最后合上原文复述。可调速、暂停、继续或停止合成朗读。",
+    "speakingPrompt": "In 30–60 seconds describe the master's questions and John's responses.",
+    "speakingPromptZh": "用30—60秒概述主人在核实什么，以及约翰怎样评价詹姆斯。",
+    "sourceExcerptSha256": "6b170b783bd7c6afdcad03d381d81fa889823a6ef56b3bcd5928dfceb32a6aa5"
+  },
+  {
+    "date": "2026-11-24",
+    "title": "A Cart Stuck in the Mud",
+    "titleZh": "陷在泥中的大车",
+    "author": "Anna Sewell",
+    "work": "Black Beauty",
+    "chapter": "Part I, Chapter 20 — Joe Green",
+    "sourceUrl": "https://www.gutenberg.org/files/271/271-h/271-h.htm",
+    "sourceType": "public-domain excerpt",
+    "sourceVerifiedOn": "2026-11-15",
+    "rightsNote": "英文为公版名著连续原文。中文翻译、题目、解析及听说任务为配套内容。",
+    "sourceNote": "Original downloaded 2026-11-15 from Project Gutenberg. Continuous excerpt compared with that retained source on 2026-11-22; live site returned HTTP 503.",
+    "category": "公版名著原文",
+    "text": "Joe Green went on very well; he learned quickly, and was so attentive and careful that John began to trust him in many things; but as I have said, he was small of his age, and it was seldom that he was allowed to exercise either Ginger or me; but it so happened one morning that John was out with Justice in the luggage cart, and the master wanted a note to be taken immediately to a gentleman's house, about three miles distant, and sent his orders for Joe to saddle me and take it, adding the caution that he was to ride steadily. The note was delivered, and we were quietly returning when we came to the brick-field. Here we saw a cart heavily laden with bricks; the wheels had stuck fast in the stiff mud of some deep ruts, and the carter was shouting and flogging the two horses unmercifully. Joe pulled up. It was a sad sight. There were the two horses straining and struggling with all their might to drag the cart out, but they could not move it; the sweat streamed from their legs and flanks, their sides heaved, and every muscle was strained, while the man, fiercely pulling at the head of the fore horse, swore and lashed most brutally.",
+    "textZh": "乔·格林进步顺利，学得快，又专注细心，约翰开始放心让他做许多事。不过，他在同龄人中个头较小，很少获准带姜儿或我出去锻炼。一天早上约翰驾行李车带着正义出门，主人急着把便条送到约三英里外的一位先生家，便让乔给我上鞍送去，并嘱咐他骑稳些。送完便条，我们平静地回程，经过砖场。那里有辆装满砖的车，车轮陷进深车辙里的黏泥，车夫正喊叫着无情地抽打两匹马。乔停了下来。眼前很悲惨。两匹马拼命绷紧身体挣扎，要把车拖出，却无法挪动。汗水从它们的腿和肋侧流下来，两侧起伏，每块肌肉都绷紧。那人猛拉前头那匹马的头，一边咒骂一边残酷地挥鞭。",
+    "keyPhrases": [
+      {
+        "en": "stuck fast",
+        "zh": "牢牢陷住"
+      },
+      {
+        "en": "with all their might",
+        "zh": "使出全力"
+      },
+      {
+        "en": "it so happened",
+        "zh": "事情恰巧如此"
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "Why was Joe trusted with more tasks?",
+        "promptZh": "为什么乔逐渐被委以更多任务？",
+        "options": [
+          "He learned quickly and worked carefully.",
+          "He was the oldest.",
+          "He owned the cart.",
+          "He demanded it."
+        ],
+        "optionsZh": [
+          "学得快且细心。",
+          "年纪最大。",
+          "他拥有车。",
+          "他强求。"
+        ],
+        "answer": 0,
+        "explanation": "开头列明原因。",
+        "tag": "extensive"
+      },
+      {
+        "prompt": "Why could the horses not move the cart?",
+        "promptZh": "马为何拉不动车？",
+        "options": [
+          "They had reached home.",
+          "The wheels were stuck in stiff mud.",
+          "The cart was empty.",
+          "The driver was asleep."
+        ],
+        "optionsZh": [
+          "已到家。",
+          "轮子陷在黏泥里。",
+          "车空着。",
+          "车夫睡了。"
+        ],
+        "answer": 1,
+        "explanation": "障碍来自轮子被困。",
+        "tag": "extensive"
+      }
+    ],
+    "listeningTip": "先盲听抓住叙述者的态度，再带文查词。选三组短句做影子跟读，最后合上原文复述。可调速、暂停、继续或停止合成朗读。",
+    "speakingPrompt": "In 30–60 seconds explain Joe's task and what he saw on the way back.",
+    "speakingPromptZh": "用30—60秒说明乔的任务以及回程时看到了什么。",
+    "sourceExcerptSha256": "a8b3e7d1609f1de5cdfd6a22f46af5a2676f5f7022c507fa84c89cbbd831a82d"
+  },
+  {
+    "date": "2026-11-25",
+    "title": "News of a Departure",
+    "titleZh": "离别的消息",
+    "author": "Anna Sewell",
+    "work": "Black Beauty",
+    "chapter": "Part I, Chapter 21 — The Parting",
+    "sourceUrl": "https://www.gutenberg.org/files/271/271-h/271-h.htm",
+    "sourceType": "public-domain excerpt",
+    "sourceVerifiedOn": "2026-11-15",
+    "rightsNote": "英文为公版名著连续原文。中文翻译、题目、解析及听说任务为配套内容。",
+    "sourceNote": "Original downloaded 2026-11-15 from Project Gutenberg. Continuous excerpt compared with that retained source on 2026-11-22; live site returned HTTP 503.",
+    "category": "公版名著原文",
+    "text": "Now I had lived in this happy place three years, but sad changes were about to come over us. We heard from time to time that our mistress was ill. The doctor was often at the house, and the master looked grave and anxious. Then we heard that she must leave her home at once, and go to a warm country for two or three years. The news fell upon the household like the tolling of a deathbell. Everybody was sorry; but the master began directly to make arrangements for breaking up his establishment and leaving England. We used to hear it talked about in our stable; indeed, nothing else was talked about. John went about his work silent and sad, and Joe scarcely whistled. There was a great deal of coming and going; Ginger and I had full work. The first of the party who went were Miss Jessie and Flora, with their governess. They came to bid us good-by. They hugged poor Merrylegs like an old friend, and so indeed he was. Then we heard what had been arranged for us.",
+    "textZh": "我已在这个幸福的地方住了三年，但悲伤的变化即将降临。我们时而听说女主人生病。医生常到家里，主人神情严肃忧虑。接着听说她必须马上离家，到温暖的国家住两三年。消息落在家中众人耳里，如同丧钟响起。人人难过，但主人立刻开始安排结束家中事务，离开英国。马厩里总能听到人谈这件事，事实上再没有人谈别的。约翰默默而难过地做事，乔几乎不吹口哨了。来来往往的事情很多，姜儿和我工作繁忙。最先走的是杰西小姐、弗洛拉和她们的女家庭教师。她们来向我们告别，抱着可怜的欢蹄，就像抱着老朋友，它也确实是老朋友。随后，我们听说了对我们的安排。",
+    "keyPhrases": [
+      {
+        "en": "from time to time",
+        "zh": "不时"
+      },
+      {
+        "en": "at once",
+        "zh": "马上"
+      },
+      {
+        "en": "bid us good-by",
+        "zh": "向我们道别"
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "Why was the household preparing to leave?",
+        "promptZh": "全家为何准备离开？",
+        "options": [
+          "The master lost a race.",
+          "The mistress needed to live in a warm country.",
+          "The stable had burned.",
+          "The children bought a ship."
+        ],
+        "optionsZh": [
+          "主人比赛输了。",
+          "女主人需到温暖国家居住。",
+          "马厩烧了。",
+          "孩子买了船。"
+        ],
+        "answer": 1,
+        "explanation": "开头交代疾病和迁居原因。",
+        "tag": "extensive"
+      },
+      {
+        "prompt": "Which detail shows sadness in daily life?",
+        "promptZh": "哪处细节表现日常中的难过？",
+        "options": [
+          "The horses stopped eating forever.",
+          "Nobody made arrangements.",
+          "John worked silently and Joe rarely whistled.",
+          "Everyone sang loudly."
+        ],
+        "optionsZh": [
+          "马从此不吃。",
+          "无人安排。",
+          "约翰沉默做事，乔少吹口哨。",
+          "大家高唱。"
+        ],
+        "answer": 2,
+        "explanation": "对比原先行为的变化显示气氛。",
+        "tag": "extensive"
+      }
+    ],
+    "listeningTip": "先盲听抓住叙述者的态度，再带文查词。选三组短句做影子跟读，最后合上原文复述。可调速、暂停、继续或停止合成朗读。",
+    "speakingPrompt": "In 30–60 seconds explain the reason for leaving and two signs of the household's sadness.",
+    "speakingPromptZh": "用30—60秒说明离开的原因，并举出两个体现家中悲伤气氛的细节。",
+    "sourceExcerptSha256": "77f000adbdf3f75d3a2c088d2373d7badae5e72711691c78efa585589c35f26e"
   }
 ]

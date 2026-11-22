@@ -30274,5 +30274,5546 @@
         "topic": "衣物修补：比较维修次数与实际使用次数"
       }
     ]
+  },
+  "2026-11-15": {
+    "title": "音乐排练：分清音量与清晰度",
+    "grammarTip": "核心阅读先用8分钟答4题。听力时段内另做2024年6月四级第一套第5—7题，先判断说话者是在描述事实还是表达推测。原套音频 https://eol.nju.edu.cn/cet4/papers/202406-1.html 。",
+    "words": [
+      {
+        "word": "acoustic",
+        "phonetic": "/ә'ku:stik/",
+        "pos": "adj.",
+        "meaning": "声学的；有关声音的",
+        "phrase": "acoustic test",
+        "example": "An acoustic test revealed the echo.",
+        "exampleZh": "一次声学测试发现了回声。"
+      },
+      {
+        "word": "echo",
+        "phonetic": "/'ekәu/",
+        "pos": "n.; v.",
+        "meaning": "回声；回响",
+        "phrase": "a faint echo",
+        "example": "We heard a faint echo.",
+        "exampleZh": "我们听到微弱的回声。"
+      },
+      {
+        "word": "pitch",
+        "phonetic": "/pitʃ/",
+        "pos": "n.",
+        "meaning": "音高",
+        "phrase": "the pitch",
+        "example": "The singer raised the pitch slightly.",
+        "exampleZh": "歌手把音高稍微提高了。"
+      },
+      {
+        "word": "tempo",
+        "phonetic": "/'tempәu/",
+        "pos": "n.",
+        "meaning": "速度；节奏",
+        "phrase": "a steady tempo",
+        "example": "Keep a steady tempo.",
+        "exampleZh": "保持稳定的速度。"
+      },
+      {
+        "word": "tune",
+        "phonetic": "/tju:n/",
+        "pos": "n.; v.",
+        "meaning": "曲调；调音",
+        "phrase": "a familiar tune",
+        "example": "She played a familiar tune.",
+        "exampleZh": "她演奏了一支熟悉的曲子。"
+      },
+      {
+        "word": "harmony",
+        "phonetic": "/'hɑ:mәni/",
+        "pos": "n.",
+        "meaning": "和声；和谐",
+        "phrase": "in harmony",
+        "example": "They sang in harmony.",
+        "exampleZh": "他们用和声演唱。"
+      },
+      {
+        "word": "chorus",
+        "phonetic": "/'kɒ:rәs/",
+        "pos": "n.",
+        "meaning": "副歌；合唱",
+        "phrase": "the final chorus",
+        "example": "Everyone joined in the final chorus.",
+        "exampleZh": "大家一起唱了最后的副歌。"
+      },
+      {
+        "word": "choir",
+        "phonetic": "/'kwaiә/",
+        "pos": "n.",
+        "meaning": "合唱团",
+        "phrase": "the school choir",
+        "example": "She joined the school choir.",
+        "exampleZh": "她加入了学校合唱团。"
+      },
+      {
+        "word": "solo",
+        "phonetic": "/'sәulәu/",
+        "pos": "n.; adj.",
+        "meaning": "独奏；独唱的",
+        "phrase": "a piano solo",
+        "example": "The concert ended with a piano solo.",
+        "exampleZh": "音乐会以一段钢琴独奏结束。"
+      },
+      {
+        "word": "duet",
+        "phonetic": "/djuˈet/",
+        "pos": "n.",
+        "meaning": "二重奏；二重唱",
+        "phrase": "a duet",
+        "example": "Two friends performed a duet.",
+        "exampleZh": "两个朋友表演了二重奏。"
+      },
+      {
+        "word": "baton",
+        "phonetic": "/ˈbætɒn/",
+        "pos": "n.",
+        "meaning": "指挥棒",
+        "phrase": "the baton",
+        "example": "The leader lifted the baton.",
+        "exampleZh": "指挥举起了指挥棒。"
+      },
+      {
+        "word": "auditorium",
+        "phonetic": "/ˌɔːdɪˈtɔːriəm/",
+        "pos": "n.",
+        "meaning": "礼堂；观众席",
+        "phrase": "the auditorium",
+        "example": "The concert filled the auditorium.",
+        "exampleZh": "音乐会坐满了整个礼堂。"
+      }
+    ],
+    "additionalWords": [
+      {
+        "word": "cello",
+        "phonetic": "/ˈtʃeləʊ/",
+        "pos": "n.",
+        "meaning": "大提琴",
+        "phrase": "the cello",
+        "example": "He plays the cello.",
+        "exampleZh": "他拉大提琴。"
+      },
+      {
+        "word": "trumpet",
+        "phonetic": "/'trʌmpit/",
+        "pos": "n.",
+        "meaning": "小号",
+        "phrase": "a trumpet",
+        "example": "We heard a trumpet behind the curtain.",
+        "exampleZh": "我们听到幕布后传来小号声。"
+      },
+      {
+        "word": "brass",
+        "phonetic": "/bræs.brɑ:s/",
+        "pos": "n.",
+        "meaning": "黄铜；铜管乐器",
+        "phrase": "brass section",
+        "example": "The brass section played softly.",
+        "exampleZh": "铜管声部轻声演奏。"
+      },
+      {
+        "word": "string",
+        "phonetic": "/striŋ/",
+        "pos": "n.",
+        "meaning": "弦；细绳",
+        "phrase": "violin string",
+        "example": "One violin string broke.",
+        "exampleZh": "一根小提琴弦断了。"
+      },
+      {
+        "word": "chord",
+        "phonetic": "/kɒ:d/",
+        "pos": "n.",
+        "meaning": "和弦",
+        "phrase": "the first chord",
+        "example": "Play the first chord again.",
+        "exampleZh": "再弹一次第一个和弦。"
+      },
+      {
+        "word": "microphone",
+        "phonetic": "/'maikrәfәun/",
+        "pos": "n.",
+        "meaning": "麦克风",
+        "phrase": "the microphone",
+        "example": "Please move the microphone closer.",
+        "exampleZh": "请把麦克风移近一些。"
+      },
+      {
+        "word": "speaker",
+        "phonetic": "/'spi:kә/",
+        "pos": "n.",
+        "meaning": "扬声器；讲话者",
+        "phrase": "the speaker",
+        "example": "Place the speaker beside the stage.",
+        "exampleZh": "把扬声器放在舞台旁。"
+      },
+      {
+        "word": "vibration",
+        "phonetic": "/vai'breiʃәn/",
+        "pos": "n.",
+        "meaning": "振动",
+        "phrase": "a slight vibration",
+        "example": "I felt a slight vibration.",
+        "exampleZh": "我感到轻微的振动。"
+      },
+      {
+        "word": "audible",
+        "phonetic": "/'ɒ:dәbl/",
+        "pos": "adj.",
+        "meaning": "听得见的",
+        "phrase": "barely audible",
+        "example": "The words were barely audible.",
+        "exampleZh": "这些话勉强听得见。"
+      },
+      {
+        "word": "volume",
+        "phonetic": "/'vɒljum/",
+        "pos": "n.",
+        "meaning": "音量；体积",
+        "phrase": "the volume",
+        "example": "Turn down the volume.",
+        "exampleZh": "把音量调低。"
+      }
+    ],
+    "grammar": [
+      {
+        "prompt": "The words that the choir sings ___ hard to hear.",
+        "promptZh": "合唱团唱的词很难听清。",
+        "options": [
+          "is",
+          "be",
+          "has",
+          "are"
+        ],
+        "optionsZh": [
+          "单数系动词",
+          "原形",
+          "有",
+          "复数系动词"
+        ],
+        "answer": 3,
+        "explanation": "主句主语words是复数，sings属于定语从句。",
+        "tag": "grammar"
+      },
+      {
+        "prompt": "The listeners waited ___ the music began.",
+        "promptZh": "听众一直等到音乐开始。",
+        "options": [
+          "until",
+          "although",
+          "unless",
+          "during"
+        ],
+        "optionsZh": [
+          "直到",
+          "虽然",
+          "除非",
+          "在……期间"
+        ],
+        "answer": 0,
+        "explanation": "until接从句，表示等待的终点。",
+        "tag": "grammar"
+      },
+      {
+        "prompt": "This recording sounds ___.",
+        "promptZh": "这段录音听起来清楚。",
+        "options": [
+          "cleared",
+          "clear",
+          "clearly",
+          "clarity"
+        ],
+        "optionsZh": [
+          "清除了",
+          "清楚的",
+          "清楚地",
+          "清晰度"
+        ],
+        "answer": 1,
+        "explanation": "sound作系动词，后接形容词。",
+        "tag": "grammar"
+      },
+      {
+        "prompt": "We practise the final line ___.",
+        "promptZh": "我们每天练习最后一行。",
+        "options": [
+          "all days of",
+          "each days",
+          "every day",
+          "everyday"
+        ],
+        "optionsZh": [
+          "所有……的日子",
+          "单复数不符",
+          "每天",
+          "日常的"
+        ],
+        "answer": 2,
+        "explanation": "句末作时间状语，用分写的every day。",
+        "tag": "grammar"
+      },
+      {
+        "prompt": "They kept the microphone in ___ same place.",
+        "promptZh": "他们把麦克风放在同一位置。",
+        "options": [
+          "an",
+          "many",
+          "some",
+          "the"
+        ],
+        "optionsZh": [
+          "不定冠词",
+          "许多",
+          "一些",
+          "定冠词"
+        ],
+        "answer": 3,
+        "explanation": "the same是固定搭配。",
+        "tag": "grammar"
+      },
+      {
+        "prompt": "She asked whether the audience ___ hear the words.",
+        "promptZh": "她问观众能否听清歌词。",
+        "options": [
+          "could",
+          "had to have",
+          "has",
+          "being"
+        ],
+        "optionsZh": [
+          "能够",
+          "必须已经",
+          "有",
+          "正在"
+        ],
+        "answer": 0,
+        "explanation": "情态动词could后接动词原形hear。",
+        "tag": "grammar"
+      }
+    ],
+    "reading": {
+      "title": "Loud Enough to Hear the Wrong Words",
+      "titleZh": "声音够响，为何还听错词？",
+      "level": "四级原创限时阅读",
+      "topic": "音乐排练：分清音量与清晰度",
+      "passage": "During a choir rehearsal, students at the back of the hall could hear the tune but missed the words. The director raised the volume. Everyone agreed that the song was louder, yet listeners still wrote down the wrong last line. One volunteer noticed that the final sound of each word seemed to arrive twice.\n\nInstead of buying a stronger speaker, the group tried covering the bare wall behind the listeners with a heavy curtain. They kept the microphone in the same place and asked the singers to repeat the verse. More listeners got the words right. That result pleased the director until a student pointed out that the listeners had now heard the same verse three times.\n\nFor the next rehearsal, two groups would listen to different verses, once with the curtain and once without it. Half would hear the curtain version first. The director would count the words each group wrote correctly as well as asking how loud the music seemed. Her question had changed: could the audience follow a new song on the first hearing?",
+      "passageZh": "合唱团排练时，礼堂后面的学生听得见曲调，却听不清歌词。指挥调高音量。大家都觉得歌声更响了，但听众还是写错最后一句。一个志愿者注意到，每个词的尾音好像传来了两次。\n\n大家没有购买功率更大的扬声器，而是试着用厚帘子遮住听众身后的空墙。他们保持麦克风的位置不变，请歌手再唱一遍同一段。更多人写对了歌词。指挥起初很高兴，直到一个学生指出，听众已经把这段听了三遍。\n\n下次排练，两组人将听不同的歌词，有帘子和没帘子的情况各一次。一半人先听有帘子的版本。指挥除了问音乐听起来多响，还会数各组写对的词。她想弄清的问题变成了：听众第一次听一首新歌时能听懂吗？",
+      "questions": [
+        {
+          "prompt": "What did raising the volume change?",
+          "promptZh": "调大音量改变了什么？",
+          "options": [
+            "All words became clear.",
+            "The tune changed.",
+            "The echo disappeared.",
+            "The song seemed louder."
+          ],
+          "optionsZh": [
+            "所有词都清楚了。",
+            "曲调变了。",
+            "回声消失了。",
+            "听起来更响。"
+          ],
+          "answer": 3,
+          "explanation": "第一段把响度增加与末句仍写错并列。",
+          "tag": "reading"
+        },
+        {
+          "prompt": "What did the volunteer hear?",
+          "promptZh": "志愿者听到了什么？",
+          "options": [
+            "Word endings seemed to repeat.",
+            "A second choir joined in.",
+            "The microphone stopped.",
+            "The singers changed the words."
+          ],
+          "optionsZh": [
+            "词尾像是重复了。",
+            "另一支合唱团加入。",
+            "麦克风停止工作。",
+            "歌手改了词。"
+          ],
+          "answer": 0,
+          "explanation": "arrive twice指尾音像传来了两遍。",
+          "tag": "reading"
+        },
+        {
+          "prompt": "Why was the first curtain result uncertain?",
+          "promptZh": "第一次拉帘的结果为何难以解释？",
+          "options": [
+            "The curtain fell down.",
+            "Listeners already knew the verse.",
+            "Nobody counted answers.",
+            "The director moved the microphone."
+          ],
+          "optionsZh": [
+            "帘子掉了。",
+            "听众已经熟悉歌词。",
+            "没人统计答案。",
+            "指挥移动了麦克风。"
+          ],
+          "answer": 1,
+          "explanation": "反复听同一段也可能提高正确率。",
+          "tag": "reading"
+        },
+        {
+          "prompt": "What does the director now want to measure?",
+          "promptZh": "指挥现在想测什么？",
+          "options": [
+            "Which singers can read music.",
+            "How long a curtain lasts.",
+            "Understanding unfamiliar lyrics on first hearing.",
+            "The price of a louder speaker."
+          ],
+          "optionsZh": [
+            "哪些歌手会识谱。",
+            "帘子能用多久。",
+            "初听时能否听懂陌生歌词。",
+            "更响音箱的价格。"
+          ],
+          "answer": 2,
+          "explanation": "末句明说评判的是第一次听新歌的效果。",
+          "tag": "reading"
+        }
+      ]
+    },
+    "listening": {
+      "title": "The Second Sound Check",
+      "level": "四级原创短篇 · 浏览器合成朗读",
+      "topic": "音乐排练：分清音量与清晰度",
+      "passage": "For this afternoon's test, sit in the last two rows. Keep your answer sheet face down until the music starts. Write only the last word of each line. If you miss a word, leave that space empty. We need to know which sounds failed to reach you. After the break, change seats with someone in the other row. Please keep your own sheet when you move.",
+      "passageZh": "今天下午测试时请坐最后两排。音乐开始前请把答题纸正面朝下。每行只写最后一个词。漏听一个词就把对应位置留空。我们要知道哪些声音没有传到你耳中。休息后和另一排的一位同学交换座位。换位置时请带上自己的答题纸。",
+      "questions": [
+        {
+          "prompt": "What should you write during the song?",
+          "promptZh": "听歌时该写什么？",
+          "options": [
+            "Every word.",
+            "The title only.",
+            "Your seat number.",
+            "The last word of each line."
+          ],
+          "optionsZh": [
+            "所有词。",
+            "只写歌名。",
+            "座号。",
+            "每行的最后一个词。"
+          ],
+          "answer": 3,
+          "explanation": "only限制了记录范围。",
+          "tag": "listeningChoice"
+        },
+        {
+          "prompt": "What must you take when changing seats?",
+          "promptZh": "换座位要带什么？",
+          "options": [
+            "Your answer sheet.",
+            "The speaker.",
+            "The curtain.",
+            "A second microphone."
+          ],
+          "optionsZh": [
+            "自己的答题纸。",
+            "扬声器。",
+            "帘子。",
+            "另一支麦克风。"
+          ],
+          "answer": 0,
+          "explanation": "末句要求保留自己的答题纸。",
+          "tag": "listeningChoice"
+        }
+      ]
+    },
+    "sent": {
+      "text": "The curtain that the singers borrowed reduced the echo behind the audience.",
+      "main": "The curtain reduced the echo.",
+      "mainZh": "帘子减少了回声。",
+      "translation": "歌手借来的帘子减少了听众身后的回声。",
+      "core": [
+        "curtain",
+        "reduced",
+        "echo"
+      ],
+      "keywords": [
+        "帘子",
+        "减少",
+        "回声"
+      ],
+      "structure": "that引导定语从句，borrowed是从句谓语，reduced是主句谓语。",
+      "grammar": [
+        "that引导定语从句，borrowed是从句谓语，reduced是主句谓语。"
+      ],
+      "examTip": "核心阅读先用8分钟答4题。听力时段内另做2024年6月四级第一套第5—7题，先判断说话者是在描述事实还是表达推测。原套音频 https://eol.nju.edu.cn/cet4/papers/202406-1.html 。",
+      "level": "四级长难句",
+      "topic": "音乐排练：分清音量与清晰度"
+    },
+    "trans": [
+      {
+        "source": "末句的词很难听清。",
+        "answer": "The words in the last line are hard to hear.",
+        "alternative": "It is hard to hear the words in the last line.",
+        "acceptedAnswers": [
+          "The words in the last line are hard to hear.",
+          "It is hard to hear the words in the last line."
+        ],
+        "keywords": [
+          "words",
+          "last line",
+          "hear"
+        ],
+        "grammar": "复数主语配are",
+        "chunks": [
+          "the last line",
+          "hard to hear"
+        ],
+        "level": "四级翻译",
+        "topic": "音乐排练：分清音量与清晰度"
+      },
+      {
+        "source": "我们每天都检查麦克风。",
+        "answer": "We check the microphone every day.",
+        "alternative": "Every day we check the microphone.",
+        "acceptedAnswers": [
+          "We check the microphone every day.",
+          "Every day we check the microphone."
+        ],
+        "keywords": [
+          "check",
+          "microphone",
+          "every day"
+        ],
+        "grammar": "每天用分写的every day",
+        "chunks": [
+          "check the microphone",
+          "every day"
+        ],
+        "level": "四级翻译",
+        "topic": "音乐排练：分清音量与清晰度"
+      }
+    ]
+  },
+  "2026-11-16": {
+    "title": "陶艺工作室：找出比较中的遗漏条件",
+    "grammarTip": "阅读先用8分钟找出证据中的第三种解释。听力时段内接做2024年6月四级第一套第8—11题，记录说话人改变话题时的线索。https://eol.nju.edu.cn/cet4/papers/202406-1.html 。",
+    "words": [
+      {
+        "word": "pottery",
+        "phonetic": "/'pɒtәri/",
+        "pos": "n.",
+        "meaning": "陶器；制陶",
+        "phrase": "local pottery",
+        "example": "She studies local pottery.",
+        "exampleZh": "她研究当地的陶器。"
+      },
+      {
+        "word": "clay",
+        "phonetic": "/klei/",
+        "pos": "n.",
+        "meaning": "黏土",
+        "phrase": "the clay",
+        "example": "Keep the clay under a cloth.",
+        "exampleZh": "把黏土放在布下面。"
+      },
+      {
+        "word": "kiln",
+        "phonetic": "/kɪln/",
+        "pos": "n.",
+        "meaning": "窑",
+        "phrase": "the kiln",
+        "example": "The cups cooled in the kiln.",
+        "exampleZh": "杯子在窑中冷却。"
+      },
+      {
+        "word": "potter",
+        "phonetic": "/'pɒtә/",
+        "pos": "n.",
+        "meaning": "陶工",
+        "phrase": "local potter",
+        "example": "A local potter showed us the wheel.",
+        "exampleZh": "一位当地陶工给我们展示了陶轮。"
+      },
+      {
+        "word": "mould",
+        "phonetic": "/mәuld/",
+        "pos": "n.; v.",
+        "meaning": "模具；塑造",
+        "phrase": "a mould",
+        "example": "Press the clay into a mould.",
+        "exampleZh": "把黏土压进模具。"
+      },
+      {
+        "word": "glaze",
+        "phonetic": "/ɡleɪz/",
+        "pos": "n.; v.",
+        "meaning": "釉；上釉",
+        "phrase": "a blue glaze",
+        "example": "The bowl has a blue glaze.",
+        "exampleZh": "这只碗上了蓝釉。"
+      },
+      {
+        "word": "porcelain",
+        "phonetic": "/'pɒ:slin/",
+        "pos": "n.",
+        "meaning": "瓷；瓷器",
+        "phrase": "white porcelain",
+        "example": "The shop sells white porcelain.",
+        "exampleZh": "这家店出售白瓷。"
+      },
+      {
+        "word": "bowl",
+        "phonetic": "/bәul/",
+        "pos": "n.",
+        "meaning": "碗",
+        "phrase": "a small bowl",
+        "example": "Fill a small bowl with water.",
+        "exampleZh": "把一只小碗盛满水。"
+      },
+      {
+        "word": "saucer",
+        "phonetic": "/'sɒ:sә/",
+        "pos": "n.",
+        "meaning": "茶碟",
+        "phrase": "its saucer",
+        "example": "Put the cup on its saucer.",
+        "exampleZh": "把杯子放在茶碟上。"
+      },
+      {
+        "word": "rim",
+        "phonetic": "/rim/",
+        "pos": "n.",
+        "meaning": "边缘；口沿",
+        "phrase": "the rim",
+        "example": "A chip is missing from the rim.",
+        "exampleZh": "碗口缺了一小块。"
+      },
+      {
+        "word": "base",
+        "phonetic": "/beis/",
+        "pos": "n.",
+        "meaning": "底座；底部",
+        "phrase": "a wide base",
+        "example": "The jar has a wide base.",
+        "exampleZh": "这个罐子的底很宽。"
+      },
+      {
+        "word": "hollow",
+        "phonetic": "/'hɒlәu/",
+        "pos": "adj.",
+        "meaning": "中空的",
+        "phrase": "hollow inside",
+        "example": "The figure is hollow inside.",
+        "exampleZh": "这尊塑像内部是空的。"
+      }
+    ],
+    "additionalWords": [
+      {
+        "word": "crack",
+        "phonetic": "/kræk/",
+        "pos": "n.; v.",
+        "meaning": "裂纹；裂开",
+        "phrase": "a narrow crack",
+        "example": "Look for a narrow crack.",
+        "exampleZh": "找一条细小的裂纹。"
+      },
+      {
+        "word": "brittle",
+        "phonetic": "/'britl/",
+        "pos": "adj.",
+        "meaning": "易碎的",
+        "phrase": "quite brittle",
+        "example": "Thin dry clay is quite brittle.",
+        "exampleZh": "干薄黏土很容易碎。"
+      },
+      {
+        "word": "moist",
+        "phonetic": "/mɒist/",
+        "pos": "adj.",
+        "meaning": "微湿的",
+        "phrase": "slightly moist",
+        "example": "Keep your hands slightly moist.",
+        "exampleZh": "让双手保持微湿。"
+      },
+      {
+        "word": "shrinkage",
+        "phonetic": "/'ʃriŋkidʒ/",
+        "pos": "n.",
+        "meaning": "收缩；缩水",
+        "phrase": "the shrinkage",
+        "example": "We measured the shrinkage after drying.",
+        "exampleZh": "我们测量了干燥后的收缩量。"
+      },
+      {
+        "word": "rough",
+        "phonetic": "/rʌf/",
+        "pos": "adj.",
+        "meaning": "粗糙的",
+        "phrase": "the rough surface",
+        "example": "Feel the rough surface.",
+        "exampleZh": "摸摸这粗糙的表面。"
+      },
+      {
+        "word": "smooth",
+        "phonetic": "/smu:ð/",
+        "pos": "adj.; v.",
+        "meaning": "光滑的；抹平",
+        "phrase": "perfectly smooth",
+        "example": "The handle feels perfectly smooth.",
+        "exampleZh": "把手摸起来很光滑。"
+      },
+      {
+        "word": "glossy",
+        "phonetic": "/'glɒ:si/",
+        "pos": "adj.",
+        "meaning": "有光泽的",
+        "phrase": "a glossy finish",
+        "example": "The tile has a glossy finish.",
+        "exampleZh": "这块砖表面有光泽。"
+      },
+      {
+        "word": "powder",
+        "phonetic": "/'paudә/",
+        "pos": "n.",
+        "meaning": "粉末",
+        "phrase": "the white powder",
+        "example": "Mix the white powder with water.",
+        "exampleZh": "把白色粉末和水混合。"
+      },
+      {
+        "word": "tile",
+        "phonetic": "/tail/",
+        "pos": "n.",
+        "meaning": "瓦；瓷砖",
+        "phrase": "square tile",
+        "example": "One square tile serves as a sample.",
+        "exampleZh": "用一块方砖作样品。"
+      },
+      {
+        "word": "soften",
+        "phonetic": "/'sɒftn/",
+        "pos": "v.",
+        "meaning": "使变软；变软",
+        "phrase": "soften the clay",
+        "example": "Water can soften the clay.",
+        "exampleZh": "水能使黏土变软。"
+      }
+    ],
+    "grammar": [
+      {
+        "prompt": "The cups on the shelf ___ dry.",
+        "promptZh": "架上的杯子是干的。",
+        "options": [
+          "are",
+          "is",
+          "has",
+          "be"
+        ],
+        "optionsZh": [
+          "复数系动词",
+          "单数系动词",
+          "有",
+          "原形"
+        ],
+        "answer": 0,
+        "explanation": "主语cups为复数，dry作表语。",
+        "tag": "grammar"
+      },
+      {
+        "prompt": "The bowl that I ___ yesterday has a crack.",
+        "promptZh": "我昨天做的碗有条裂纹。",
+        "options": [
+          "makes",
+          "made",
+          "make",
+          "making"
+        ],
+        "optionsZh": [
+          "三单",
+          "做了",
+          "做",
+          "制作中"
+        ],
+        "answer": 1,
+        "explanation": "yesterday要求从句用过去时。",
+        "tag": "grammar"
+      },
+      {
+        "prompt": "Mark the base before ___ the bowl.",
+        "promptZh": "移动碗之前先标记碗底。",
+        "options": [
+          "moved",
+          "moves",
+          "moving",
+          "move"
+        ],
+        "optionsZh": [
+          "过去式",
+          "三单",
+          "动名词",
+          "原形"
+        ],
+        "answer": 2,
+        "explanation": "before作介词后接动名词。",
+        "tag": "grammar"
+      },
+      {
+        "prompt": "There was ___ clay left for another cup.",
+        "promptZh": "还剩够做一只杯子的黏土。",
+        "options": [
+          "many",
+          "a few",
+          "several",
+          "enough"
+        ],
+        "optionsZh": [
+          "许多",
+          "几个",
+          "若干",
+          "足够的"
+        ],
+        "answer": 3,
+        "explanation": "clay为不可数名词。",
+        "tag": "grammar"
+      },
+      {
+        "prompt": "Each pair ___ two bowls to the table tomorrow.",
+        "promptZh": "明天每组会带两个碗到桌边。",
+        "options": [
+          "will bring",
+          "brought",
+          "bringing",
+          "have brought"
+        ],
+        "optionsZh": [
+          "将带来",
+          "带来了",
+          "带来中",
+          "已带来"
+        ],
+        "answer": 0,
+        "explanation": "tomorrow指将来。",
+        "tag": "grammar"
+      },
+      {
+        "prompt": "They made two bowls ___ the same shape.",
+        "promptZh": "他们做了两个形状相同的碗。",
+        "options": [
+          "toward",
+          "of",
+          "over",
+          "until"
+        ],
+        "optionsZh": [
+          "朝向",
+          "具有",
+          "越过",
+          "直到"
+        ],
+        "answer": 1,
+        "explanation": "of the same shape表示形状相同。",
+        "tag": "grammar"
+      }
+    ],
+    "reading": {
+      "title": "The Shelf Beside the Window",
+      "titleZh": "窗边那层架子",
+      "level": "四级原创限时阅读",
+      "topic": "陶艺工作室：找出比较中的遗漏条件",
+      "passage": "A pottery class left twenty unfinished cups to dry. When the students returned, three cups on the top shelf had cracks. A student blamed the new clay, since all three cups had been made from the new supply. The teacher asked where the rest of that supply had gone. There were no cups from it on the lower shelf. The class could not tell whether the clay or its position had mattered.\n\nOne group suggested moving all the new cups downstairs next time. That might save the cups, said the teacher, but it would still leave the question open. She asked each pair to make two small bowls from the same piece of clay, using the same mould. They would place one bowl near the window and one below it. Half the pairs would use old clay and half would use new clay.\n\nThe students agreed to mark the bases before drying began. A label on the shelf alone would be of little use once someone picked up a bowl.",
+      "passageZh": "陶艺课上，大家留下二十只未完成的杯子晾干。学生们回来后发现，上层架子有三只杯子开裂了。一名学生怪新黏土不好，因为三只都是用新到的黏土做的。老师问剩余的新黏土做的杯子放在哪儿。下层一只也没有。大家无法判断问题出在黏土还是摆放位置。\n\n一组建议下次把所有用新土做的杯子都放到楼下。老师说，这也许能保住杯子，却仍然回答不了问题。她让每两人从同一块黏土取料，用同一个模具做两只小碗，一只放在窗边，一只放在下方。一半小组用旧土，另一半用新土。\n\n学生们同意在开始晾干前给碗底做记号。如果只在架子上贴标签，碗一被人拿起，标签就没多大用处了。",
+      "questions": [
+        {
+          "prompt": "Why did a student suspect the clay?",
+          "promptZh": "为什么一名学生怀疑黏土？",
+          "options": [
+            "Every cracked cup used new clay.",
+            "All twenty cups cracked.",
+            "The teacher disliked the colour.",
+            "Old cups were heavier."
+          ],
+          "optionsZh": [
+            "开裂的杯子都用了新土。",
+            "二十只都裂了。",
+            "老师不喜欢颜色。",
+            "旧杯较重。"
+          ],
+          "answer": 0,
+          "explanation": "第一段给出三只开裂杯共有的特点。",
+          "tag": "reading"
+        },
+        {
+          "prompt": "What information was missing?",
+          "promptZh": "缺了哪一种信息？",
+          "options": [
+            "The names of the pupils.",
+            "How new clay behaved on the lower shelf.",
+            "The number of shelves.",
+            "Who bought the window."
+          ],
+          "optionsZh": [
+            "学生姓名。",
+            "新土放下层的表现。",
+            "架子层数。",
+            "谁买的窗户。"
+          ],
+          "answer": 1,
+          "explanation": "新土只出现在上层，两项条件无法分开。",
+          "tag": "reading"
+        },
+        {
+          "prompt": "Why use the same mould for a pair?",
+          "promptZh": "为什么一对碗用同一个模具？",
+          "options": [
+            "To identify the owner.",
+            "To replace the labels.",
+            "To keep their shape similar.",
+            "To double the drying speed."
+          ],
+          "optionsZh": [
+            "识别主人。",
+            "取代标签。",
+            "使形状接近。",
+            "加倍干燥速度。"
+          ],
+          "answer": 2,
+          "explanation": "每对保持材料和形状相近，再改变位置。",
+          "tag": "reading"
+        },
+        {
+          "prompt": "Why mark the base?",
+          "promptZh": "为什么在碗底做标记？",
+          "options": [
+            "The shelf is too wet.",
+            "It makes the bowl stronger.",
+            "It keeps clay cool.",
+            "The mark travels with the bowl."
+          ],
+          "optionsZh": [
+            "架子太湿。",
+            "这样使碗更结实。",
+            "能给黏土降温。",
+            "标记会随碗移动。"
+          ],
+          "answer": 3,
+          "explanation": "末段说拿起碗后架子标签就失去作用。",
+          "tag": "reading"
+        }
+      ]
+    },
+    "listening": {
+      "title": "Labels Before Lunch",
+      "level": "四级原创短篇 · 浏览器合成朗读",
+      "topic": "陶艺工作室：找出比较中的遗漏条件",
+      "passage": "Before lunch, please collect two bowls from your work table. Turn them over and write your pair number on each base. Add a letter to show which clay you used. Leave the bowls on the table until the labels are dry. After lunch, I will show you the two shelf positions. If a bowl already has a crack, tell me before moving it.",
+      "passageZh": "午饭前请从工作台拿两只碗。翻过来，在每个碗底写上你们的小组号码。再用一个字母表示你们用了哪种黏土。标签干透前让碗留在桌上。午饭后我会给你们看架子上的两个位置。如果碗已经有裂纹，移动前请告诉我。",
+      "questions": [
+        {
+          "prompt": "What does the letter identify?",
+          "promptZh": "字母标示什么？",
+          "options": [
+            "The type of clay.",
+            "The table number.",
+            "The lunch time.",
+            "The teacher."
+          ],
+          "optionsZh": [
+            "黏土种类。",
+            "桌号。",
+            "午餐时间。",
+            "教师。"
+          ],
+          "answer": 0,
+          "explanation": "which clay说明字母的用途。",
+          "tag": "listeningChoice"
+        },
+        {
+          "prompt": "When should an existing crack be reported?",
+          "promptZh": "已有裂纹要何时报告？",
+          "options": [
+            "Once the kiln is hot.",
+            "Before moving the bowl.",
+            "After selling it.",
+            "At the next class."
+          ],
+          "optionsZh": [
+            "窑烧热后。",
+            "移动碗之前。",
+            "出售之后。",
+            "下节课。"
+          ],
+          "answer": 1,
+          "explanation": "末句交代报告时机。",
+          "tag": "listeningChoice"
+        }
+      ]
+    },
+    "sent": {
+      "text": "The marks that the students wrote on the bases stayed with the bowls.",
+      "main": "The marks stayed with the bowls.",
+      "mainZh": "标记一直随碗留着。",
+      "translation": "学生写在碗底的标记一直随碗留着。",
+      "core": [
+        "marks",
+        "stayed",
+        "bowls"
+      ],
+      "keywords": [
+        "标记",
+        "学生",
+        "碗底"
+      ],
+      "structure": "wrote属于that从句，主句谓语是stayed。",
+      "grammar": [
+        "wrote属于that从句，主句谓语是stayed。"
+      ],
+      "examTip": "阅读先用8分钟找出证据中的第三种解释。听力时段内接做2024年6月四级第一套第8—11题，记录说话人改变话题时的线索。https://eol.nju.edu.cn/cet4/papers/202406-1.html 。",
+      "level": "四级长难句",
+      "topic": "陶艺工作室：找出比较中的遗漏条件"
+    },
+    "trans": [
+      {
+        "source": "学生把一个碗放在窗边。",
+        "answer": "The student put a bowl near the window.",
+        "alternative": "The student placed a bowl beside the window.",
+        "acceptedAnswers": [
+          "The student put a bowl near the window.",
+          "The student placed a bowl beside the window."
+        ],
+        "keywords": [
+          "student",
+          "bowl",
+          "window"
+        ],
+        "grammar": "注意过去式put不变形",
+        "chunks": [
+          "a bowl",
+          "the window"
+        ],
+        "level": "四级翻译",
+        "topic": "陶艺工作室：找出比较中的遗漏条件"
+      },
+      {
+        "source": "这些标签很有用。",
+        "answer": "These labels are useful.",
+        "alternative": "The labels are useful.",
+        "acceptedAnswers": [
+          "These labels are useful.",
+          "The labels are useful."
+        ],
+        "keywords": [
+          "labels",
+          "are",
+          "useful"
+        ],
+        "grammar": "形容词前有系动词",
+        "chunks": [
+          "these labels",
+          "are useful"
+        ],
+        "level": "四级翻译",
+        "topic": "陶艺工作室：找出比较中的遗漏条件"
+      }
+    ]
+  },
+  "2026-11-17": {
+    "title": "海岸记录：找出照片之间可比较的尺度",
+    "grammarTip": "核心阅读限时9分钟。听力时段内做2024年6月四级第一套第12—15题，用一个关键词记下每次问答的意图。https://eol.nju.edu.cn/cet4/papers/202406-1.html 。",
+    "words": [
+      {
+        "word": "coastal",
+        "phonetic": "/'kәustәl/",
+        "pos": "adj.",
+        "meaning": "沿海的",
+        "phrase": "a coastal town",
+        "example": "They visited a coastal town.",
+        "exampleZh": "他们参观了一个沿海小镇。"
+      },
+      {
+        "word": "coastline",
+        "phonetic": "/'kәustlain/",
+        "pos": "n.",
+        "meaning": "海岸线",
+        "phrase": "the coastline",
+        "example": "The map shows the coastline.",
+        "exampleZh": "地图标出了海岸线。"
+      },
+      {
+        "word": "bay",
+        "phonetic": "/bei/",
+        "pos": "n.",
+        "meaning": "海湾",
+        "phrase": "the bay",
+        "example": "Small boats cross the bay.",
+        "exampleZh": "小船穿过海湾。"
+      },
+      {
+        "word": "cape",
+        "phonetic": "/keip/",
+        "pos": "n.",
+        "meaning": "海角",
+        "phrase": "the cape",
+        "example": "The path ends at the cape.",
+        "exampleZh": "小路止于海角。"
+      },
+      {
+        "word": "tide",
+        "phonetic": "/taid/",
+        "pos": "n.",
+        "meaning": "潮汐",
+        "phrase": "the rising tide",
+        "example": "Watch the rising tide.",
+        "exampleZh": "观察正在上涨的潮水。"
+      },
+      {
+        "word": "tidal",
+        "phonetic": "/'taidl/",
+        "pos": "adj.",
+        "meaning": "潮汐的",
+        "phrase": "a tidal pool",
+        "example": "We studied a tidal pool.",
+        "exampleZh": "我们研究了一个潮池。"
+      },
+      {
+        "word": "shore",
+        "phonetic": "/ʃɒ:/",
+        "pos": "n.",
+        "meaning": "岸；海滨",
+        "phrase": "the shore",
+        "example": "The boat reached the shore.",
+        "exampleZh": "船到了岸边。"
+      },
+      {
+        "word": "harbour",
+        "phonetic": "/'hɑ:bә/",
+        "pos": "n.",
+        "meaning": "港口",
+        "phrase": "the harbour entrance",
+        "example": "Lights mark the harbour entrance.",
+        "exampleZh": "灯光标示港口入口。"
+      },
+      {
+        "word": "pier",
+        "phonetic": "/piә/",
+        "pos": "n.",
+        "meaning": "码头；栈桥",
+        "phrase": "the old pier",
+        "example": "They met on the old pier.",
+        "exampleZh": "他们在旧栈桥上见面。"
+      },
+      {
+        "word": "dock",
+        "phonetic": "/dɒk/",
+        "pos": "n.; v.",
+        "meaning": "船坞；停靠",
+        "phrase": "the dock",
+        "example": "A ferry waited at the dock.",
+        "exampleZh": "一艘渡船在码头等候。"
+      },
+      {
+        "word": "sail",
+        "phonetic": "/seil/",
+        "pos": "n.; v.",
+        "meaning": "帆；航行",
+        "phrase": "a white sail",
+        "example": "We could see a white sail.",
+        "exampleZh": "我们能看见一面白帆。"
+      },
+      {
+        "word": "sailor",
+        "phonetic": "/'seilә/",
+        "pos": "n.",
+        "meaning": "水手",
+        "phrase": "experienced sailor",
+        "example": "An experienced sailor checked the rope.",
+        "exampleZh": "一位经验丰富的水手检查了绳子。"
+      }
+    ],
+    "additionalWords": [
+      {
+        "word": "anchor",
+        "phonetic": "/'æŋkә/",
+        "pos": "n.; v.",
+        "meaning": "锚；抛锚",
+        "phrase": "the anchor",
+        "example": "They dropped the anchor.",
+        "exampleZh": "他们抛下了锚。"
+      },
+      {
+        "word": "float",
+        "phonetic": "/flәut/",
+        "pos": "v.",
+        "meaning": "漂浮",
+        "phrase": "float on water",
+        "example": "Dry leaves float on water.",
+        "exampleZh": "干树叶漂浮在水面上。"
+      },
+      {
+        "word": "drift",
+        "phonetic": "/drift/",
+        "pos": "v.; n.",
+        "meaning": "漂移；漂流",
+        "phrase": "drift away",
+        "example": "The boat began to drift away.",
+        "exampleZh": "船开始漂走。"
+      },
+      {
+        "word": "shallow",
+        "phonetic": "/'ʃælәu/",
+        "pos": "adj.",
+        "meaning": "浅的",
+        "phrase": "shallow water",
+        "example": "Small fish hid in shallow water.",
+        "exampleZh": "小鱼藏在浅水中。"
+      },
+      {
+        "word": "depth",
+        "phonetic": "/depθ/",
+        "pos": "n.",
+        "meaning": "深度",
+        "phrase": "the water depth",
+        "example": "The pole marks the water depth.",
+        "exampleZh": "这根杆标示水深。"
+      },
+      {
+        "word": "inlet",
+        "phonetic": "/'inlet/",
+        "pos": "n.",
+        "meaning": "小海湾；入口",
+        "phrase": "a narrow inlet",
+        "example": "We mapped a narrow inlet.",
+        "exampleZh": "我们绘制了一处狭窄小海湾的地图。"
+      },
+      {
+        "word": "cliff",
+        "phonetic": "/klif/",
+        "pos": "n.",
+        "meaning": "悬崖",
+        "phrase": "the cliff top",
+        "example": "The path follows the cliff top.",
+        "exampleZh": "这条小路沿崖顶延伸。"
+      },
+      {
+        "word": "reef",
+        "phonetic": "/ri:f/",
+        "pos": "n.",
+        "meaning": "礁；礁石",
+        "phrase": "the reef",
+        "example": "Waves broke over the reef.",
+        "exampleZh": "浪在礁石上碎开。"
+      },
+      {
+        "word": "wave",
+        "phonetic": "/weiv/",
+        "pos": "n.; v.",
+        "meaning": "波浪；挥手",
+        "phrase": "small wave",
+        "example": "A small wave moved the stick.",
+        "exampleZh": "一道小浪推动了木棍。"
+      },
+      {
+        "word": "compass",
+        "phonetic": "/'kʌmpәs/",
+        "pos": "n.",
+        "meaning": "指南针",
+        "phrase": "her compass",
+        "example": "She checked her compass.",
+        "exampleZh": "她看了看自己的指南针。"
+      }
+    ],
+    "grammar": [
+      {
+        "prompt": "The rock near the boats ___ higher at low tide.",
+        "promptZh": "退潮时船旁的礁石显得更高。",
+        "options": [
+          "have looked",
+          "looks",
+          "look",
+          "looking"
+        ],
+        "optionsZh": [
+          "复数完成式",
+          "看起来（三单）",
+          "原形",
+          "分词"
+        ],
+        "answer": 1,
+        "explanation": "主语rock为单数。",
+        "tag": "grammar"
+      },
+      {
+        "prompt": "The notes ___ on the back were hard to read.",
+        "promptZh": "写在背面的记录不易读。",
+        "options": [
+          "write",
+          "writes",
+          "written",
+          "wrote"
+        ],
+        "optionsZh": [
+          "原形",
+          "三单",
+          "被写下的",
+          "过去式"
+        ],
+        "answer": 2,
+        "explanation": "过去分词短语修饰notes。",
+        "tag": "grammar"
+      },
+      {
+        "prompt": "The closer the camera is, the ___ the rock appears.",
+        "promptZh": "相机越近，礁石看上去越大。",
+        "options": [
+          "large",
+          "largest",
+          "largely",
+          "larger"
+        ],
+        "optionsZh": [
+          "大",
+          "最大",
+          "大体上",
+          "更大"
+        ],
+        "answer": 3,
+        "explanation": "the加比较级形成关联比较。",
+        "tag": "grammar"
+      },
+      {
+        "prompt": "They asked why the water ___ so low the day before.",
+        "promptZh": "他们问前一天水位为什么那么低。",
+        "options": [
+          "had been",
+          "is being",
+          "will be",
+          "being"
+        ],
+        "optionsZh": [
+          "曾经是",
+          "正在",
+          "将是",
+          "分词"
+        ],
+        "answer": 0,
+        "explanation": "先于过去提问的状态用过去完成时。",
+        "tag": "grammar"
+      },
+      {
+        "prompt": "This picture is different ___ the first one.",
+        "promptZh": "这张照片与第一张不同。",
+        "options": [
+          "at",
+          "from",
+          "over",
+          "by"
+        ],
+        "optionsZh": [
+          "在",
+          "与……不同",
+          "越过",
+          "通过"
+        ],
+        "answer": 1,
+        "explanation": "different from是常见搭配。",
+        "tag": "grammar"
+      },
+      {
+        "prompt": "The old photographs are still ___.",
+        "promptZh": "旧照片仍然可见。",
+        "options": [
+          "visibility",
+          "vision",
+          "visible",
+          "visibly"
+        ],
+        "optionsZh": [
+          "能见度",
+          "视力",
+          "可见的",
+          "明显地"
+        ],
+        "answer": 2,
+        "explanation": "are后用形容词作表语。",
+        "tag": "grammar"
+      }
+    ],
+    "reading": {
+      "title": "A Rock That Seemed to Grow",
+      "titleZh": "看似变大的礁石",
+      "level": "四级原创限时阅读",
+      "topic": "海岸记录：找出照片之间可比较的尺度",
+      "passage": "In a collection of photographs of a small bay, one rock appeared to grow taller as the year went on. A visitor thought the shore was changing. Before accepting that explanation, the students who kept the collection looked at the notes on the backs of the pictures. The dates were clear, but no one had written down the state of the tide.\n\nThe rock might have looked taller simply because more of it was above the water. There was another difficulty. In some pictures the photographer had stood on the pier. In others she had taken a few steps towards the rock. Even a familiar object could fill more space in a photograph when the camera was closer.\n\nThe students chose a fixed spot on the upper path. From there they could include a marked pole beside the rock in each picture. They also recorded the water level at the time of each visit. The new series would help later visitors compare like with like. The older pictures stayed on display, with a short note explaining the limits of the comparison.",
+      "passageZh": "在一组小海湾的照片中，随着一年过去，有块礁石看起来变高了。一位访客认为海岸正在变化。保管照片的学生没有马上接受这个解释，而是翻看照片背面的注记。日期清楚，但没人记录潮汐情况。\n\n礁石显得更高，可能只是因为更多部分露出水面。还有一个难题。有些照片是在栈桥上拍的，有些则是拍摄者朝礁石走近几步才拍的。即便是熟悉的物体，相机靠近时也会在画面中占据更大的空间。\n\n学生们在高处的小路上选定一个固定位置。从那里拍，每张都能把礁石旁带刻度的杆子拍进来。他们也记录每次到访时的水位。新系列能帮助后人比较条件相近的照片。旧照片仍在展出，旁边加了一条简短说明，解释这种比较的局限。",
+      "questions": [
+        {
+          "prompt": "Which detail was absent from the old notes?",
+          "promptZh": "旧注记缺什么？",
+          "options": [
+            "The shape of the bay on every map.",
+            "The state of the tide.",
+            "The dates.",
+            "The photographer's pictures."
+          ],
+          "optionsZh": [
+            "每张地图的海湾形状。",
+            "潮汐情况。",
+            "日期。",
+            "照片本身。"
+          ],
+          "answer": 1,
+          "explanation": "第一段用but指出漏记的信息。",
+          "tag": "reading"
+        },
+        {
+          "prompt": "How could a lower tide change the picture?",
+          "promptZh": "退潮可能怎样改变画面？",
+          "options": [
+            "The pier would grow.",
+            "The rock would change colour permanently.",
+            "More rock would be visible.",
+            "The camera would move itself."
+          ],
+          "optionsZh": [
+            "栈桥会变长。",
+            "石头会永久变色。",
+            "露出的石头更多。",
+            "相机会自行移动。"
+          ],
+          "answer": 2,
+          "explanation": "水面下降时更多礁石露出。",
+          "tag": "reading"
+        },
+        {
+          "prompt": "Why choose a fixed spot?",
+          "promptZh": "为何选定机位？",
+          "options": [
+            "To hide the pole.",
+            "To ensure the tide stays high.",
+            "To shorten the rock.",
+            "To make the viewing distance consistent."
+          ],
+          "optionsZh": [
+            "挡住杆子。",
+            "保证涨潮。",
+            "让石头变矮。",
+            "使拍摄距离一致。"
+          ],
+          "answer": 3,
+          "explanation": "第二段指出机位变化会改变物体在画面里的大小。",
+          "tag": "reading"
+        },
+        {
+          "prompt": "What happened to the old photographs?",
+          "promptZh": "旧照片怎样处理？",
+          "options": [
+            "They remained on display with a note.",
+            "They were replaced with drawings.",
+            "They were sold.",
+            "Their dates were erased."
+          ],
+          "optionsZh": [
+            "继续展出并加注说明。",
+            "换成了绘图。",
+            "售出了。",
+            "日期擦掉了。"
+          ],
+          "answer": 0,
+          "explanation": "结尾同时提到保留和注明局限。",
+          "tag": "reading"
+        }
+      ]
+    },
+    "listening": {
+      "title": "Photographs from the Upper Path",
+      "level": "四级原创短篇 · 浏览器合成朗读",
+      "topic": "海岸记录：找出照片之间可比较的尺度",
+      "passage": "Meet the guide on the upper path at half past nine. You can see the marked pole from the wooden bench. Please stand beside the bench for your first photograph. Keep both the pole and the rock in the picture. Write the time under the photograph when you get back. If the pole is hidden by fog, record that instead. We will compare the records indoors after the walk.",
+      "passageZh": "九点半在高处的小路上和向导会合。从木长椅处能看见那根带刻度的杆。请站在长椅旁拍第一张照片。要把杆子和礁石都拍进画面。回来后在照片下方写上时间。如果雾遮住了杆子，就把这个情况记下来。步行结束后，我们会在室内比较记录。",
+      "questions": [
+        {
+          "prompt": "Where should the photographer stand?",
+          "promptZh": "拍照时站在哪里？",
+          "options": [
+            "Inside the hall.",
+            "Beside the wooden bench.",
+            "On the rock.",
+            "Below the pier."
+          ],
+          "optionsZh": [
+            "大厅里。",
+            "木长椅旁。",
+            "礁石上。",
+            "栈桥下。"
+          ],
+          "answer": 1,
+          "explanation": "第三句明确了机位。",
+          "tag": "listeningChoice"
+        },
+        {
+          "prompt": "What should be recorded if the pole cannot be seen?",
+          "promptZh": "杆子看不见时记什么？",
+          "options": [
+            "The guide's height.",
+            "A different date.",
+            "That fog hid it.",
+            "A guessed water level."
+          ],
+          "optionsZh": [
+            "向导身高。",
+            "另一个日期。",
+            "杆子被雾遮住。",
+            "猜测的水位。"
+          ],
+          "answer": 2,
+          "explanation": "instead提示改为记录实际情况。",
+          "tag": "listeningChoice"
+        }
+      ]
+    },
+    "sent": {
+      "text": "The pole that appears beside the rock gives visitors a scale.",
+      "main": "The pole gives visitors a scale.",
+      "mainZh": "杆子给参观者提供了参照尺度。",
+      "translation": "出现在礁石旁的杆子给参观者提供了参照尺度。",
+      "core": [
+        "pole",
+        "gives",
+        "scale"
+      ],
+      "keywords": [
+        "杆子",
+        "礁石",
+        "尺度"
+      ],
+      "structure": "appears属于定语从句，gives是主句谓语。",
+      "grammar": [
+        "appears属于定语从句，gives是主句谓语。"
+      ],
+      "examTip": "核心阅读限时9分钟。听力时段内做2024年6月四级第一套第12—15题，用一个关键词记下每次问答的意图。https://eol.nju.edu.cn/cet4/papers/202406-1.html 。",
+      "level": "四级长难句",
+      "topic": "海岸记录：找出照片之间可比较的尺度"
+    },
+    "trans": [
+      {
+        "source": "这张照片记录了退潮时的水位。",
+        "answer": "This photograph shows the water level at low tide.",
+        "alternative": "This photo records the water level at low tide.",
+        "acceptedAnswers": [
+          "This photograph shows the water level at low tide.",
+          "This photo records the water level at low tide."
+        ],
+        "keywords": [
+          "water level",
+          "low tide"
+        ],
+        "grammar": "用at low tide描述潮汐时刻",
+        "chunks": [
+          "the water level",
+          "at low tide"
+        ],
+        "level": "四级翻译",
+        "topic": "海岸记录：找出照片之间可比较的尺度"
+      },
+      {
+        "source": "我们站在同一个地方拍照。",
+        "answer": "We stood in the same place to take photographs.",
+        "alternative": "We stood in the same spot to take photos.",
+        "acceptedAnswers": [
+          "We stood in the same place to take photographs.",
+          "We stood in the same spot to take photos."
+        ],
+        "keywords": [
+          "stood",
+          "same",
+          "take"
+        ],
+        "grammar": "不定式表目的",
+        "chunks": [
+          "the same place",
+          "to take photographs"
+        ],
+        "level": "四级翻译",
+        "topic": "海岸记录：找出照片之间可比较的尺度"
+      }
+    ]
+  },
+  "2026-11-18": {
+    "title": "校刊编辑：辨认更正说明的对象与范围",
+    "grammarTip": "阅读先限时9分钟，每道题标出一句依据。听力时段内做2024年6月四级第一套第16—18题，再用一句话概括短文目的。原套 https://eol.nju.edu.cn/cet4/papers/202406-1.html 。",
+    "words": [
+      {
+        "word": "printing",
+        "phonetic": "/'printiŋ/",
+        "pos": "n.",
+        "meaning": "印刷",
+        "phrase": "printing costs",
+        "example": "The club shares printing costs.",
+        "exampleZh": "社团分摊印刷费。"
+      },
+      {
+        "word": "printer",
+        "phonetic": "/'printә/",
+        "pos": "n.",
+        "meaning": "打印机；印刷商",
+        "phrase": "the printer",
+        "example": "Send one copy to the printer.",
+        "exampleZh": "送一份给印刷商。"
+      },
+      {
+        "word": "editorial",
+        "phonetic": "/.edi'tɒ:riәl/",
+        "pos": "adj.; n.",
+        "meaning": "编辑的；社论",
+        "phrase": "editorial team",
+        "example": "The editorial team met on Friday.",
+        "exampleZh": "编辑团队周五开会了。"
+      },
+      {
+        "word": "margin",
+        "phonetic": "/'mɑ:dʒin/",
+        "pos": "n.",
+        "meaning": "页边空白；余地",
+        "phrase": "the margin",
+        "example": "Write a note in the margin.",
+        "exampleZh": "在页边空白处写个批注。"
+      },
+      {
+        "word": "manuscript",
+        "phonetic": "/'mænjuskript/",
+        "pos": "n.",
+        "meaning": "手稿；原稿",
+        "phrase": "the original manuscript",
+        "example": "She returned the original manuscript.",
+        "exampleZh": "她归还了原稿。"
+      },
+      {
+        "word": "proofread",
+        "phonetic": "/ˈpruːfriːd/",
+        "pos": "v.",
+        "meaning": "校对",
+        "phrase": "proofread the article",
+        "example": "Please proofread the article.",
+        "exampleZh": "请校对这篇文章。"
+      },
+      {
+        "word": "proofreader",
+        "phonetic": "/ˈpruːfriːdə/",
+        "pos": "n.",
+        "meaning": "校对员",
+        "phrase": "first proofreader",
+        "example": "Our first proofreader noticed a missing line.",
+        "exampleZh": "第一位校对员发现少了一行。"
+      },
+      {
+        "word": "ink",
+        "phonetic": "/iŋk/",
+        "pos": "n.",
+        "meaning": "墨水；油墨",
+        "phrase": "blue ink",
+        "example": "The heading uses blue ink.",
+        "exampleZh": "标题使用蓝色油墨。"
+      },
+      {
+        "word": "typeface",
+        "phonetic": "/ˈtaɪpfeɪs/",
+        "pos": "n.",
+        "meaning": "字体",
+        "phrase": "a clear typeface",
+        "example": "Choose a clear typeface.",
+        "exampleZh": "选择一种清晰的字体。"
+      },
+      {
+        "word": "font",
+        "phonetic": "/fɒnt/",
+        "pos": "n.",
+        "meaning": "字体；字型",
+        "phrase": "a larger font",
+        "example": "Use a larger font for the date.",
+        "exampleZh": "日期使用大一点的字体。"
+      },
+      {
+        "word": "printout",
+        "phonetic": "/ˈprɪntaʊt/",
+        "pos": "n.",
+        "meaning": "打印件",
+        "phrase": "a paper printout",
+        "example": "Bring a paper printout.",
+        "exampleZh": "带一份纸质打印件来。"
+      },
+      {
+        "word": "booklet",
+        "phonetic": "/'buklit/",
+        "pos": "n.",
+        "meaning": "小册子",
+        "phrase": "a small booklet",
+        "example": "The guide is a small booklet.",
+        "exampleZh": "这份指南是一本小册子。"
+      }
+    ],
+    "additionalWords": [
+      {
+        "word": "leaflet",
+        "phonetic": "/'li:flit/",
+        "pos": "n.",
+        "meaning": "传单",
+        "phrase": "a free leaflet",
+        "example": "Pick up a free leaflet.",
+        "exampleZh": "拿一张免费传单。"
+      },
+      {
+        "word": "brochure",
+        "phonetic": "/'brәuʃә/",
+        "pos": "n.",
+        "meaning": "宣传册",
+        "phrase": "a travel brochure",
+        "example": "They designed a travel brochure.",
+        "exampleZh": "他们设计了一本旅游宣传册。"
+      },
+      {
+        "word": "bind",
+        "phonetic": "/baind/",
+        "pos": "v.",
+        "meaning": "装订；捆扎",
+        "phrase": "bind the pages",
+        "example": "We bind the pages by hand.",
+        "exampleZh": "我们手工装订书页。"
+      },
+      {
+        "word": "spine",
+        "phonetic": "/spain/",
+        "pos": "n.",
+        "meaning": "书脊；脊柱",
+        "phrase": "the spine",
+        "example": "The title appears on the spine.",
+        "exampleZh": "标题印在书脊上。"
+      },
+      {
+        "word": "index",
+        "phonetic": "/'indeks/",
+        "pos": "n.",
+        "meaning": "索引",
+        "phrase": "the index",
+        "example": "Find the name in the index.",
+        "exampleZh": "在索引中查找姓名。"
+      },
+      {
+        "word": "alphabetical",
+        "phonetic": "/.ælfә'betikәl/",
+        "pos": "adj.",
+        "meaning": "按字母顺序的",
+        "phrase": "alphabetical order",
+        "example": "Arrange the list in alphabetical order.",
+        "exampleZh": "按字母顺序排这份名单。"
+      },
+      {
+        "word": "layout",
+        "phonetic": "/'leiaut/",
+        "pos": "n.",
+        "meaning": "版面；布局",
+        "phrase": "the page layout",
+        "example": "The editor changed the page layout.",
+        "exampleZh": "编辑调整了页面布局。"
+      },
+      {
+        "word": "draft",
+        "phonetic": "/dræft. drɑ:ft/",
+        "pos": "n.; v.",
+        "meaning": "草稿；起草",
+        "phrase": "the first draft",
+        "example": "Keep the first draft.",
+        "exampleZh": "保留初稿。"
+      },
+      {
+        "word": "correction",
+        "phonetic": "/kә'rekʃәn/",
+        "pos": "n.",
+        "meaning": "改正；订正",
+        "phrase": "a correction",
+        "example": "We printed a correction.",
+        "exampleZh": "我们刊登了一条更正。"
+      },
+      {
+        "word": "heading",
+        "phonetic": "/'hediŋ/",
+        "pos": "n.",
+        "meaning": "标题",
+        "phrase": "the section heading",
+        "example": "Read the section heading.",
+        "exampleZh": "阅读小节标题。"
+      }
+    ],
+    "grammar": [
+      {
+        "prompt": "The notice that lists the talks ___ a new date.",
+        "promptZh": "列出讲座的通知有一个新日期。",
+        "options": [
+          "having",
+          "to have",
+          "has",
+          "have"
+        ],
+        "optionsZh": [
+          "分词",
+          "不定式",
+          "单数谓语",
+          "复数谓语"
+        ],
+        "answer": 2,
+        "explanation": "主句主语notice为单数。",
+        "tag": "grammar"
+      },
+      {
+        "prompt": "The editor checked the date ___ the organiser's message.",
+        "promptZh": "编辑对照主办方的信息核查了日期。",
+        "options": [
+          "among",
+          "towards",
+          "under",
+          "against"
+        ],
+        "optionsZh": [
+          "在……之间",
+          "向",
+          "在……下",
+          "对照"
+        ],
+        "answer": 3,
+        "explanation": "check against表示对照核实。",
+        "tag": "grammar"
+      },
+      {
+        "prompt": "By noon, three people had ___ the office.",
+        "promptZh": "到中午已有三人给办公室打电话。",
+        "options": [
+          "called",
+          "call",
+          "calling",
+          "calls"
+        ],
+        "optionsZh": [
+          "过去分词",
+          "原形",
+          "动名词",
+          "三单"
+        ],
+        "answer": 0,
+        "explanation": "had后接过去分词。",
+        "tag": "grammar"
+      },
+      {
+        "prompt": "Please send the copy ___ includes the note.",
+        "promptZh": "请寄送包含说明的那一版。",
+        "options": [
+          "whose",
+          "that",
+          "where",
+          "when"
+        ],
+        "optionsZh": [
+          "谁的",
+          "关系代词",
+          "在何处",
+          "何时"
+        ],
+        "answer": 1,
+        "explanation": "先行词copy指物，从句缺主语。",
+        "tag": "grammar"
+      },
+      {
+        "prompt": "Readers need information that is ___ to check.",
+        "promptZh": "读者需要容易核实的信息。",
+        "options": [
+          "ease",
+          "easing",
+          "easy",
+          "easily"
+        ],
+        "optionsZh": [
+          "轻松",
+          "缓解中",
+          "容易的",
+          "容易地"
+        ],
+        "answer": 2,
+        "explanation": "is后用形容词easy。",
+        "tag": "grammar"
+      },
+      {
+        "prompt": "I ___ the correction will help.",
+        "promptZh": "我认为这条更正会有帮助。",
+        "options": [
+          "thing",
+          "thinks",
+          "thinking",
+          "think"
+        ],
+        "optionsZh": [
+          "事物",
+          "三单",
+          "分词",
+          "认为"
+        ],
+        "answer": 3,
+        "explanation": "主语I后需谓语think，注意和thing的拼写区别。",
+        "tag": "grammar"
+      }
+    ],
+    "reading": {
+      "title": "A Correction with Two Dates",
+      "titleZh": "写着两个日期的更正",
+      "level": "四级原创限时阅读",
+      "topic": "校刊编辑：辨认更正说明的对象与范围",
+      "passage": "A college magazine printed an invitation to a talk on Tuesday, the twelfth. The day of the week was correct, but the date was not. On Monday morning the editor changed the number on the magazine website. By the afternoon, three readers had called to ask whether the talk itself had been moved.\n\nThe editor had thought that replacing the wrong number would be enough. On a screen it was easy to forget the paper copies already on desks across the college. A reader who had seen both versions could find two dates but no reason to trust one more than the other.\n\nThe team added a short note above the invitation. It identified the number in the printed issue, gave the correct date, and said that the time and place were unchanged. Students who had picked up the paper copy could now recognise the error. For the next issue, a second editor would check invitations against the organisers' messages before printing. That extra check would cost a few minutes. Answering the same question all afternoon had cost much more.",
+      "passageZh": "一份校园杂志刊登了一则讲座邀请，写的是星期二、十二号。星期几是对的，但日期错了。周一上午，编辑修改了杂志网站上的数字。到下午，已有三位读者打电话询问讲座本身是否改期。\n\n编辑原以为替换错误的数字就够了。盯着屏幕很容易忘记，纸本早已放在学校各处的桌子上。同时见过两个版本的读者看到了两个日期，却不知道为什么某个日期更可信。\n\n团队在邀请上方加了一条说明，指出纸本里写的数字，给出正确日期，并说明时间和地点照旧。拿到纸本的学生现在能够辨认出错误。下一期印刷前，另一名编辑将对照主办方的信息核查邀请。额外检查只花几分钟，而一整个下午反复回答同一个问题花去了更多时间。",
+      "questions": [
+        {
+          "prompt": "What was incorrect in the first invitation?",
+          "promptZh": "最早的邀请哪里错了？",
+          "options": [
+            "The room.",
+            "The speaker's name.",
+            "The number for the date.",
+            "The day of the week."
+          ],
+          "optionsZh": [
+            "房间。",
+            "讲者姓名。",
+            "日期数字。",
+            "星期几。"
+          ],
+          "answer": 2,
+          "explanation": "第一段明确区分星期与日期数字。",
+          "tag": "reading"
+        },
+        {
+          "prompt": "Why did the web edit confuse some readers?",
+          "promptZh": "为何网页修改使部分读者困惑？",
+          "options": [
+            "The website was closed.",
+            "The talk had two speakers.",
+            "The time moved forward.",
+            "Printed copies still gave the other date."
+          ],
+          "optionsZh": [
+            "网站关闭。",
+            "有两名讲者。",
+            "时间提前。",
+            "纸本仍写着另一个日期。"
+          ],
+          "answer": 3,
+          "explanation": "读者看到了两个版本，却找不到解释。",
+          "tag": "reading"
+        },
+        {
+          "prompt": "What did the added note make clear?",
+          "promptZh": "新增说明澄清了什么？",
+          "options": [
+            "The time and place stayed the same.",
+            "Every talk was cancelled.",
+            "Paper copies were for sale.",
+            "Readers needed tickets."
+          ],
+          "optionsZh": [
+            "时间地点照旧。",
+            "所有讲座取消。",
+            "纸本出售。",
+            "需要票。"
+          ],
+          "answer": 0,
+          "explanation": "第三段明确说两项信息未变。",
+          "tag": "reading"
+        },
+        {
+          "prompt": "Why involve a second editor?",
+          "promptZh": "为何安排另一名编辑？",
+          "options": [
+            "To choose the room.",
+            "To compare invitations with the original messages.",
+            "To answer more calls after printing.",
+            "To remove dates from talks."
+          ],
+          "optionsZh": [
+            "选择教室。",
+            "将邀请与主办方信息核对。",
+            "印后多接电话。",
+            "删除日期。"
+          ],
+          "answer": 1,
+          "explanation": "下一期新增的是印前核查步骤。",
+          "tag": "reading"
+        }
+      ]
+    },
+    "listening": {
+      "title": "The Last Copy Before Printing",
+      "level": "四级原创短篇 · 浏览器合成朗读",
+      "topic": "校刊编辑：辨认更正说明的对象与范围",
+      "passage": "The print shop needs our final file before eleven. Please check the room number against the message from the organiser. The poster in the hall was printed last month. It still has the number of the smaller room. Once the check is complete, put your initials beside the heading. Send the editor one file with all the changes included. Separate messages make it harder to identify the final version.",
+      "passageZh": "印刷店需要我们在十一点前提交定稿。请对照主办方的信息核对房间号。大厅里的海报是上个月印的。上面仍然是那间小教室的号码。核查完毕后请在标题旁签上姓名首字母。请把包含全部改动的一个文件发给编辑。分开发消息会更难确认最终版本。",
+      "questions": [
+        {
+          "prompt": "Which source should be used for the room number?",
+          "promptZh": "该用什么来源核对房间号？",
+          "options": [
+            "Last year's booklet.",
+            "A reader's guess.",
+            "The organiser's message.",
+            "The old poster."
+          ],
+          "optionsZh": [
+            "去年的手册。",
+            "读者的猜测。",
+            "主办方的信息。",
+            "旧海报。"
+          ],
+          "answer": 2,
+          "explanation": "第二句给出应核对的来源。",
+          "tag": "listeningChoice"
+        },
+        {
+          "prompt": "What should the editor receive?",
+          "promptZh": "编辑应收到什么？",
+          "options": [
+            "A separate message per change.",
+            "Only a paper copy.",
+            "The smaller room's key.",
+            "One file containing all changes."
+          ],
+          "optionsZh": [
+            "每项改动一条消息。",
+            "仅纸本。",
+            "小教室钥匙。",
+            "包含全部改动的一个文件。"
+          ],
+          "answer": 3,
+          "explanation": "末两句说明文件数量及原因。",
+          "tag": "listeningChoice"
+        }
+      ]
+    },
+    "sent": {
+      "text": "The note that appeared above the invitation told readers which date to trust.",
+      "main": "The note told readers which date to trust.",
+      "mainZh": "说明告诉读者哪个日期可信。",
+      "translation": "出现在邀请上方的说明告诉读者哪个日期可信。",
+      "core": [
+        "note",
+        "told",
+        "readers"
+      ],
+      "keywords": [
+        "说明",
+        "邀请",
+        "日期"
+      ],
+      "structure": "appeared属于that从句，told是主句谓语。",
+      "grammar": [
+        "appeared属于that从句，told是主句谓语。"
+      ],
+      "examTip": "阅读先限时9分钟，每道题标出一句依据。听力时段内做2024年6月四级第一套第16—18题，再用一句话概括短文目的。原套 https://eol.nju.edu.cn/cet4/papers/202406-1.html 。",
+      "level": "四级长难句",
+      "topic": "校刊编辑：辨认更正说明的对象与范围"
+    },
+    "trans": [
+      {
+        "source": "编辑在印刷前核实了日期。",
+        "answer": "The editor checked the date before printing.",
+        "alternative": "The editor verified the date before printing.",
+        "acceptedAnswers": [
+          "The editor checked the date before printing.",
+          "The editor verified the date before printing."
+        ],
+        "keywords": [
+          "editor",
+          "date",
+          "printing"
+        ],
+        "grammar": "before后用动名词",
+        "chunks": [
+          "the editor",
+          "before printing"
+        ],
+        "level": "四级翻译",
+        "topic": "校刊编辑：辨认更正说明的对象与范围"
+      },
+      {
+        "source": "纸本上的日期是错的。",
+        "answer": "The date in the printed copy was wrong.",
+        "alternative": "The date on the printed copy was incorrect.",
+        "acceptedAnswers": [
+          "The date in the printed copy was wrong.",
+          "The date on the printed copy was incorrect."
+        ],
+        "keywords": [
+          "date",
+          "printed copy",
+          "was"
+        ],
+        "grammar": "wrong前加系动词",
+        "chunks": [
+          "the printed copy",
+          "was wrong"
+        ],
+        "level": "四级翻译",
+        "topic": "校刊编辑：辨认更正说明的对象与范围"
+      }
+    ]
+  },
+  "2026-11-19": {
+    "title": "周复盘：排队时间和真正得到服务的人数",
+    "grammarTip": "周复盘默写40词。阅读限时9分钟，核对排队记录的分母。在同一套真题复查11月17日第12—15题的错因。https://eol.nju.edu.cn/cet4/papers/202406-1.html",
+    "words": [],
+    "additionalWords": [],
+    "grammar": [
+      {
+        "prompt": "The desk that serves online customers ___ at four.",
+        "promptZh": "负责接待线上顾客的柜台四点关闭。",
+        "options": [
+          "close",
+          "closing",
+          "to close",
+          "closes"
+        ],
+        "optionsZh": [
+          "关闭（原形）",
+          "分词",
+          "不定式",
+          "关闭（三单）"
+        ],
+        "answer": 3,
+        "explanation": "desk是主句的单数主语，serves在定语从句中。",
+        "tag": "grammar"
+      },
+      {
+        "prompt": "Both counts ___ useful when demand changes.",
+        "promptZh": "需求变化时两项统计都有用。",
+        "options": [
+          "are",
+          "is",
+          "being",
+          "be"
+        ],
+        "optionsZh": [
+          "是（复数）",
+          "是（单数）",
+          "正在",
+          "原形"
+        ],
+        "answer": 0,
+        "explanation": "形容词useful前需要与counts一致的系动词。",
+        "tag": "grammar"
+      },
+      {
+        "prompt": "The books ___ online were ready for collection.",
+        "promptZh": "网上订购的书已经可以领取。",
+        "options": [
+          "ordering",
+          "ordered",
+          "order",
+          "orders"
+        ],
+        "optionsZh": [
+          "正在订购的",
+          "被订购的",
+          "订购",
+          "三单"
+        ],
+        "answer": 1,
+        "explanation": "books和order之间是被动关系。",
+        "tag": "grammar"
+      },
+      {
+        "prompt": "Mia checks the figures ___.",
+        "promptZh": "米娅每天核对数字。",
+        "options": [
+          "each days",
+          "on everyday",
+          "every day",
+          "everyday"
+        ],
+        "optionsZh": [
+          "数不一致",
+          "搭配错误",
+          "每天",
+          "日常的"
+        ],
+        "answer": 2,
+        "explanation": "作时间状语，用两个词。",
+        "tag": "grammar"
+      },
+      {
+        "prompt": "Which spelling completes We hope to ___ the service?",
+        "promptZh": "哪一个拼写可补全“我们希望改善服务”？",
+        "options": [
+          "imporve",
+          "improove",
+          "improves",
+          "improve"
+        ],
+        "optionsZh": [
+          "拼写错误",
+          "拼写错误",
+          "三单",
+          "改善"
+        ],
+        "answer": 3,
+        "explanation": "to后用原形，注意pr的顺序。",
+        "tag": "grammar"
+      },
+      {
+        "prompt": "I ___ the queue is shorter today.",
+        "promptZh": "我认为今天队伍短些。",
+        "options": [
+          "think",
+          "thing",
+          "thoughts",
+          "thinking"
+        ],
+        "optionsZh": [
+          "认为",
+          "事物",
+          "想法（复数）",
+          "分词"
+        ],
+        "answer": 0,
+        "explanation": "宾语从句前要有谓语动词think。",
+        "tag": "grammar"
+      }
+    ],
+    "reading": {
+      "title": "Who Left the Queue?",
+      "titleZh": "谁离开了队伍？",
+      "level": "四级原创限时阅读",
+      "topic": "周复盘：排队时间和真正得到服务的人数",
+      "passage": "On Monday a college shop opened a second desk to collect books ordered online. The average wait reported by customers fell from twelve minutes to seven. On the strength of that figure the manager planned to keep the extra desk open every afternoon.\n\nA student who had helped at the door noticed something odd. On Monday several people looked at the queue and left without collecting a book. Since the shop asked customers about their wait only when they received their books, those people had never appeared in the report. The shorter wait was real for the customers who answered, but the report said little about people who went away.\n\nFor the next week the student counted arrivals at both doors. Staff also recorded how many books were collected each hour. They put the two figures next to the waiting times and noted when a class had just ended. Only then could the manager tell whether a shorter wait went together with serving more people on similarly busy afternoons.",
+      "passageZh": "周一，一家校园商店为领取网订图书增开了柜台。顾客报告的平均等待时间从十二分钟降到了七分钟。经理根据这个数字，打算每天下午都开放新柜台。\n\n一名在门口帮忙的学生发现了奇怪的地方。周一有几个人看了看队伍，没取书就走了。店员只在顾客拿到书时才询问等待时间，所以这些人根本没有出现在报告里。对于回答问题的人来说，等待时间确实缩短了，但报告几乎没反映离开的人的情况。\n\n在随后一周，学生在两个门口统计来客。店员也记下每小时取走多少本书。他们把两组数字和等待时间放在一起，并标注刚刚下课的时段。经理这才能判断，在同样繁忙的下午，等待时间缩短是否也意味着更多人得到了服务。",
+      "questions": [
+        {
+          "prompt": "Why did the manager favour the extra desk?",
+          "promptZh": "经理为什么支持增开的柜台？",
+          "options": [
+            "Staff sold cheaper books.",
+            "Classes ended earlier.",
+            "Both doors were closed.",
+            "Customers reported shorter waits."
+          ],
+          "optionsZh": [
+            "书降价了。",
+            "下课提前了。",
+            "两个门都关了。",
+            "顾客报告等待时间缩短。"
+          ],
+          "answer": 3,
+          "explanation": "第一段给出经理决策所依赖的数字。",
+          "tag": "reading"
+        },
+        {
+          "prompt": "Which group was missing from the report?",
+          "promptZh": "哪群人没进入报告？",
+          "options": [
+            "Visitors who left before collection.",
+            "Customers collecting books.",
+            "Customers who waited seven minutes.",
+            "Staff answering at the counter."
+          ],
+          "optionsZh": [
+            "没领书就离开的访客。",
+            "取到书的顾客。",
+            "等七分钟的顾客。",
+            "在柜台答复的店员。"
+          ],
+          "answer": 0,
+          "explanation": "调查发生在领书时，离开的人没有机会作答。",
+          "tag": "reading"
+        },
+        {
+          "prompt": "What was the purpose of noting class times?",
+          "promptZh": "为什么标注下课时间？",
+          "options": [
+            "To change book prices.",
+            "To compare periods with similar demand.",
+            "To shorten lectures.",
+            "To identify individual students."
+          ],
+          "optionsZh": [
+            "为了更改书价。",
+            "便于比较需求相近的时段。",
+            "为了缩短讲课时间。",
+            "为了识别学生个人。"
+          ],
+          "answer": 1,
+          "explanation": "刚下课可能带来客流高峰，是比较条件之一。",
+          "tag": "reading"
+        },
+        {
+          "prompt": "Which claim does the initial report support?",
+          "promptZh": "最初的报告支持哪项判断？",
+          "options": [
+            "Nobody left the shop.",
+            "Every visitor collected a book.",
+            "People who answered waited less on average.",
+            "Everyone found the shop faster."
+          ],
+          "optionsZh": [
+            "无人离店。",
+            "每人都取到了书。",
+            "受访者的平均等待时间缩短了。",
+            "所有人都觉得更快。"
+          ],
+          "answer": 2,
+          "explanation": "只能对受访群体作出结论。",
+          "tag": "reading"
+        }
+      ]
+    },
+    "listening": {
+      "title": "Counting at Both Doors",
+      "level": "四级原创短篇 · 浏览器合成朗读",
+      "topic": "周复盘：排队时间和真正得到服务的人数",
+      "passage": "This afternoon, please count visitors at the side door. Ben will stand at the main entrance with another sheet. Make one mark whenever someone comes in to collect a book. If someone leaves empty-handed, use the column on the right. Do not erase the mark you made when that person arrived. At four, bring both sheets to the desk for comparison.",
+      "passageZh": "今天下午请在侧门统计来客人数。本将在正门拿着另一张记录表。每当有人进来取书，就画一道记号。若有人空手离开，就记在右栏。不要擦掉那个人进来时画的记号。四点把两张表拿到柜台比较。",
+      "questions": [
+        {
+          "prompt": "Where will Ben count arrivals?",
+          "promptZh": "本在哪里统计来客？",
+          "options": [
+            "At the side door.",
+            "In the classroom.",
+            "On the stairs.",
+            "At the main entrance."
+          ],
+          "optionsZh": [
+            "在侧门。",
+            "在教室。",
+            "在楼梯上。",
+            "在正门。"
+          ],
+          "answer": 3,
+          "explanation": "第二句指定了本的位置。",
+          "tag": "listeningChoice"
+        },
+        {
+          "prompt": "How should an empty-handed departure be recorded?",
+          "promptZh": "空手离店应如何记录？",
+          "options": [
+            "Add a mark on the right and keep the arrival mark.",
+            "Erase the first mark.",
+            "Start a new sheet.",
+            "Count a book sale."
+          ],
+          "optionsZh": [
+            "在右栏另记并保留到达记号。",
+            "擦掉到达记号。",
+            "换新表。",
+            "记作售出一本书。"
+          ],
+          "answer": 0,
+          "explanation": "两条记录回答不同的问题，都要保留。",
+          "tag": "listeningChoice"
+        }
+      ]
+    },
+    "sent": {
+      "text": "The people who left before collection were missing from the survey.",
+      "main": "The people were missing from the survey.",
+      "mainZh": "这些人没有出现在调查中。",
+      "translation": "取书前离开的人没有出现在调查中。",
+      "core": [
+        "people",
+        "were missing",
+        "survey"
+      ],
+      "keywords": [
+        "人们",
+        "缺失",
+        "调查"
+      ],
+      "structure": "who left before collection修饰people，主句由were与missing构成。",
+      "grammar": [
+        "who left before collection修饰people，主句由were与missing构成。"
+      ],
+      "examTip": "周复盘默写40词。阅读限时9分钟，核对排队记录的分母。在同一套真题复查11月17日第12—15题的错因。https://eol.nju.edu.cn/cet4/papers/202406-1.html",
+      "level": "四级长难句",
+      "topic": "周复盘：排队时间和真正得到服务的人数"
+    },
+    "trans": [
+      {
+        "source": "那位在门口帮忙的学生注意到了变化。",
+        "answer": "The student who helped at the door noticed a change.",
+        "alternative": "The student who was helping at the door noticed a change.",
+        "acceptedAnswers": [
+          "The student who helped at the door noticed a change.",
+          "The student who was helping at the door noticed a change."
+        ],
+        "keywords": [
+          "student",
+          "door",
+          "noticed"
+        ],
+        "grammar": "用who引导定语从句",
+        "chunks": [
+          "at the door",
+          "noticed a change"
+        ],
+        "level": "四级翻译",
+        "topic": "周复盘：排队时间和真正得到服务的人数"
+      },
+      {
+        "source": "如果我们只数取到书的人，结果就不完整。",
+        "answer": "If we count only the people who collect books, the result is incomplete.",
+        "alternative": "The result is incomplete if we only count people who collect books.",
+        "acceptedAnswers": [
+          "If we count only the people who collect books, the result is incomplete.",
+          "The result is incomplete if we only count people who collect books."
+        ],
+        "keywords": [
+          "count",
+          "books",
+          "incomplete"
+        ],
+        "grammar": "形容词incomplete前需要系动词",
+        "chunks": [
+          "collect books",
+          "the result is incomplete"
+        ],
+        "level": "四级翻译",
+        "topic": "周复盘：排队时间和真正得到服务的人数"
+      }
+    ]
+  },
+  "2026-11-20": {
+    "title": "夜空观察：区分没有看见与没有发生",
+    "grammarTip": "限时9分钟阅读，圈出作者保留结论的词。在2024年6月第一套真题中复查听力第22—25题的转折和解释。https://eol.nju.edu.cn/cet4/papers/202406-1.html",
+    "words": [
+      {
+        "word": "dusk",
+        "phonetic": "/dʌsk/",
+        "pos": "n.",
+        "meaning": "黄昏",
+        "phrase": "at dusk",
+        "example": "We arrived at dusk.",
+        "exampleZh": "我们黄昏到达。"
+      },
+      {
+        "word": "dawn",
+        "phonetic": "/dɒ:n/",
+        "pos": "n.",
+        "meaning": "黎明",
+        "phrase": "at dawn",
+        "example": "The sky changed at dawn.",
+        "exampleZh": "黎明时天空变了颜色。"
+      },
+      {
+        "word": "sunset",
+        "phonetic": "/'sʌnset/",
+        "pos": "n.",
+        "meaning": "日落",
+        "phrase": "before sunset",
+        "example": "We began before sunset.",
+        "exampleZh": "我们在日落前开始。"
+      },
+      {
+        "word": "sunrise",
+        "phonetic": "/'sʌnraiz/",
+        "pos": "n.",
+        "meaning": "日出",
+        "phrase": "until sunrise",
+        "example": "They waited until sunrise.",
+        "exampleZh": "他们等到了日出。"
+      },
+      {
+        "word": "starlight",
+        "phonetic": "/ˈstɑːlaɪt/",
+        "pos": "n.",
+        "meaning": "星光",
+        "phrase": "in the starlight",
+        "example": "The path was dim in the starlight.",
+        "exampleZh": "星光下的小路很暗。"
+      },
+      {
+        "word": "moonlight",
+        "phonetic": "/'mu:nlait/",
+        "pos": "n.",
+        "meaning": "月光",
+        "phrase": "by moonlight",
+        "example": "We could see by moonlight.",
+        "exampleZh": "借着月光我们看得见。"
+      },
+      {
+        "word": "clockwise",
+        "phonetic": "/'klɒkwaiz/",
+        "pos": "adv.",
+        "meaning": "顺时针方向地",
+        "phrase": "turn clockwise",
+        "example": "Please turn clockwise.",
+        "exampleZh": "请顺时针转动。"
+      },
+      {
+        "word": "anticlockwise",
+        "phonetic": "/ˌæntiˈklɒkwaɪz/",
+        "pos": "adv.",
+        "meaning": "逆时针方向地",
+        "phrase": "turns anticlockwise",
+        "example": "The ring turns anticlockwise.",
+        "exampleZh": "这个环逆时针转动。"
+      },
+      {
+        "word": "horizontal",
+        "phonetic": "/.hɒri'zɒntәl/",
+        "pos": "adj.",
+        "meaning": "水平的",
+        "phrase": "a horizontal line",
+        "example": "Draw a horizontal line.",
+        "exampleZh": "画一条水平线。"
+      },
+      {
+        "word": "vertical",
+        "phonetic": "/'vә:tikl/",
+        "pos": "adj.",
+        "meaning": "垂直的",
+        "phrase": "a vertical line",
+        "example": "Add a vertical line.",
+        "exampleZh": "添一条垂直线。"
+      },
+      {
+        "word": "circular",
+        "phonetic": "/'sә:kjulә/",
+        "pos": "adj.",
+        "meaning": "圆形的",
+        "phrase": "a circular space",
+        "example": "Leave a circular space.",
+        "exampleZh": "留出一个圆形空位。"
+      },
+      {
+        "word": "radius",
+        "phonetic": "/'reidiәs/",
+        "pos": "n.",
+        "meaning": "半径",
+        "phrase": "measured the radius",
+        "example": "We measured the radius.",
+        "exampleZh": "我们测量了半径。"
+      }
+    ],
+    "additionalWords": [
+      {
+        "word": "tripod",
+        "phonetic": "/ˈtraɪpɒd/",
+        "pos": "n.",
+        "meaning": "三脚架",
+        "phrase": "on a tripod",
+        "example": "Mount the camera on a tripod.",
+        "exampleZh": "把相机装在三脚架上。"
+      },
+      {
+        "word": "eyepiece",
+        "phonetic": "/ˈaɪpiːs/",
+        "pos": "n.",
+        "meaning": "目镜",
+        "phrase": "through the eyepiece",
+        "example": "Look through the eyepiece.",
+        "exampleZh": "通过目镜观察。"
+      },
+      {
+        "word": "binoculars",
+        "phonetic": "/bi'nɒkjulәs/",
+        "pos": "n.",
+        "meaning": "双筒望远镜",
+        "phrase": "a pair of binoculars",
+        "example": "I borrowed a pair of binoculars.",
+        "exampleZh": "我借了一副双筒望远镜。"
+      },
+      {
+        "word": "magnify",
+        "phonetic": "/'mægnifai/",
+        "pos": "v.",
+        "meaning": "放大",
+        "phrase": "magnify the image",
+        "example": "These lenses magnify the image.",
+        "exampleZh": "这些透镜能放大图像。"
+      },
+      {
+        "word": "observer",
+        "phonetic": "/әb'zә:vә/",
+        "pos": "n.",
+        "meaning": "观察者",
+        "phrase": "a second observer",
+        "example": "Ask a second observer.",
+        "exampleZh": "请另一名观察者看看。"
+      },
+      {
+        "word": "diagram",
+        "phonetic": "/'daiәɡræm/",
+        "pos": "n.",
+        "meaning": "示意图",
+        "phrase": "drew a diagram",
+        "example": "We drew a diagram.",
+        "exampleZh": "我们画了一张示意图。"
+      },
+      {
+        "word": "faint",
+        "phonetic": "/feint/",
+        "pos": "adj.",
+        "meaning": "微弱的",
+        "phrase": "a faint light",
+        "example": "We noticed a faint light.",
+        "exampleZh": "我们注意到一束微弱的光。"
+      },
+      {
+        "word": "crescent",
+        "phonetic": "/ˈkresənt/",
+        "pos": "n.",
+        "meaning": "月牙形；新月",
+        "phrase": "a thin crescent",
+        "example": "She drew a thin crescent.",
+        "exampleZh": "她画了一弯细细的新月。"
+      },
+      {
+        "word": "twilight",
+        "phonetic": "/'twailait/",
+        "pos": "n.",
+        "meaning": "暮光；朦胧的光线",
+        "phrase": "in the twilight",
+        "example": "Stars appeared in the twilight.",
+        "exampleZh": "星星在暮光中出现。"
+      },
+      {
+        "word": "crater",
+        "phonetic": "/'kreitә/",
+        "pos": "n.",
+        "meaning": "环形山；坑",
+        "phrase": "a lunar crater",
+        "example": "The shadow outlined a lunar crater.",
+        "exampleZh": "阴影勾出了月球上一座环形山的轮廓。"
+      }
+    ],
+    "grammar": [
+      {
+        "prompt": "The chart that the students use ___ two new columns.",
+        "promptZh": "学生使用的表格有两个新栏。",
+        "options": [
+          "has",
+          "have",
+          "having",
+          "to have"
+        ],
+        "optionsZh": [
+          "有（三单）",
+          "有（原形）",
+          "分词",
+          "不定式"
+        ],
+        "answer": 0,
+        "explanation": "chart是主句主语，use属于从句。",
+        "tag": "grammar"
+      },
+      {
+        "prompt": "The sky ___ dark enough to see stars yesterday.",
+        "promptZh": "昨天天空暗得足以看见星星。",
+        "options": [
+          "being",
+          "was",
+          "were",
+          "has"
+        ],
+        "optionsZh": [
+          "分词",
+          "是（单数过去）",
+          "是（复数过去）",
+          "有"
+        ],
+        "answer": 1,
+        "explanation": "sky为单数，yesterday要求过去时。",
+        "tag": "grammar"
+      },
+      {
+        "prompt": "We stayed inside because it ___ heavily at the time.",
+        "promptZh": "当时雨下得很大，我们待在屋里。",
+        "options": [
+          "rains",
+          "is raining",
+          "was raining",
+          "has rain"
+        ],
+        "optionsZh": [
+          "一般现在时",
+          "现在进行时",
+          "正在下雨",
+          "搭配错误"
+        ],
+        "answer": 2,
+        "explanation": "at the time与过去主句相配。",
+        "tag": "grammar"
+      },
+      {
+        "prompt": "Leave the box empty unless you ___ the moon yourself.",
+        "promptZh": "除非你亲自见到月亮，否则将框留空。",
+        "options": [
+          "will see",
+          "sawing",
+          "seeing",
+          "see"
+        ],
+        "optionsZh": [
+          "将看见",
+          "锯切",
+          "分词",
+          "看见"
+        ],
+        "answer": 3,
+        "explanation": "条件从句用一般现在时表示将来。",
+        "tag": "grammar"
+      },
+      {
+        "prompt": "There is no drawing, ___ does not prove that nobody looked.",
+        "promptZh": "没有图，但这不能证明无人观察。",
+        "options": [
+          "which",
+          "who",
+          "where",
+          "whose"
+        ],
+        "optionsZh": [
+          "这件事",
+          "谁",
+          "哪里",
+          "谁的"
+        ],
+        "answer": 0,
+        "explanation": "which可指代前面整件事。",
+        "tag": "grammar"
+      },
+      {
+        "prompt": "An ___ object can still block our view of the sky.",
+        "promptZh": "一件日常物品仍可能挡住我们看天空的视线。",
+        "options": [
+          "each days",
+          "everyday",
+          "every day",
+          "every days"
+        ],
+        "optionsZh": [
+          "错误搭配",
+          "日常的",
+          "每天",
+          "错误搭配"
+        ],
+        "answer": 1,
+        "explanation": "名词object前需要形容词。",
+        "tag": "grammar"
+      }
+    ],
+    "reading": {
+      "title": "A Blank Is Part of the Record",
+      "titleZh": "留白也是观察记录",
+      "level": "四级原创限时阅读",
+      "topic": "夜空观察：区分没有看见与没有发生",
+      "passage": "A class kept a diary of the moon for a month. Every evening the students looked west from the same window at eight. They drew what they could see in small circles on a chart. When they finished, one row of empty circles seemed to suggest that the moon had disappeared for several nights.\n\nThe teacher asked the students to look at their notes before offering an explanation. During two of those evenings the sky had been covered by cloud. On another night the moon had already gone behind a building. One student had forgotten to look at all. A single empty circle therefore stood for three quite different things.\n\nThe class designed a new chart with a space for weather and another for the direction of the view. Each observer could now mark a missed visit separately. The new chart could not bring back information they had never collected. It did, however, make it easier for another class to decide which drawings could fairly be compared.",
+      "passageZh": "一个班连续一个月记月亮日记。学生每天晚上八点从同一扇窗向西望，把看到的景象画在表上的小圆圈内。结束时，一排空圈看起来似乎说明月亮连续好几晚消失了。\n\n老师请大家先看笔记再作解释。其中两晚云层遮住了天空。另一个晚上，月亮已经转到楼后。还有一名学生压根忘了观察。一个空圈因此代表了三种截然不同的情况。\n\n全班设计了新表格，分别留出填写天气和视线方向的位置。现在每名观察者还能单独标明漏做的一次观察。新表格无法找回从未收集的信息，却能让另一个班更容易判断哪些图可以公平比较。",
+      "questions": [
+        {
+          "prompt": "What stayed the same during the month?",
+          "promptZh": "这一个月中哪项保持一致？",
+          "options": [
+            "The observation window and planned time.",
+            "The shape of the moon.",
+            "The weather.",
+            "The number of missed visits."
+          ],
+          "optionsZh": [
+            "观察的窗口与预定时间。",
+            "月亮的形状。",
+            "天气。",
+            "漏做次数。"
+          ],
+          "answer": 0,
+          "explanation": "第一段说明固定机位和时间。",
+          "tag": "reading"
+        },
+        {
+          "prompt": "Why was one circle blank even though someone looked?",
+          "promptZh": "为什么有人实际观察过仍留下空圈？",
+          "options": [
+            "The teacher removed the drawing.",
+            "A building blocked the moon.",
+            "The window broke.",
+            "The chart was full."
+          ],
+          "optionsZh": [
+            "老师擦掉了图。",
+            "楼挡住了月亮。",
+            "窗户坏了。",
+            "表格满了。"
+          ],
+          "answer": 1,
+          "explanation": "第二段列举了遮挡的实际情况。",
+          "tag": "reading"
+        },
+        {
+          "prompt": "What can the new chart do?",
+          "promptZh": "新表格能起什么作用？",
+          "options": [
+            "Change the weather.",
+            "Keep the moon in one place.",
+            "Distinguish a missed visit from a blocked view.",
+            "Recover every missing drawing."
+          ],
+          "optionsZh": [
+            "改变天气。",
+            "让月亮原地不动。",
+            "区分漏做与视线被挡。",
+            "找回每幅缺图。"
+          ],
+          "answer": 2,
+          "explanation": "可单独标记缺席，天气和方向也有记录。",
+          "tag": "reading"
+        },
+        {
+          "prompt": "Which statement best captures the lesson?",
+          "promptZh": "哪句话最能概括文章？",
+          "options": [
+            "Every blank means a cloudy night.",
+            "Drawings are less useful than numbers.",
+            "A month is always too short.",
+            "An empty entry needs context before it can support a conclusion."
+          ],
+          "optionsZh": [
+            "每个空格都表示多云。",
+            "画图不如数字有用。",
+            "一个月总是太短。",
+            "解释空记录需要了解背景。"
+          ],
+          "answer": 3,
+          "explanation": "三种原因均会产生空白，不能只凭空白推断。",
+          "tag": "reading"
+        }
+      ]
+    },
+    "listening": {
+      "title": "What Goes in the Cloud Column?",
+      "level": "四级原创短篇 · 浏览器合成朗读",
+      "topic": "夜空观察：区分没有看见与没有发生",
+      "passage": "Tonight we will use the new chart for the first time. Write the time before you start looking through the window. If clouds hide the moon, leave the drawing space empty. Then put a tick in the weather column beside it. If you miss the whole visit, write absent beside your name. Please return your sheet on Monday, even if every circle is empty.",
+      "passageZh": "今晚我们首次使用新表格。先写下时间，再从窗户观察。如果云遮住月亮，就把绘图区留空。然后在旁边的天气栏打钩。如果整次都没参加，就在名字旁写缺席。请在周一交表，即使每个圆圈都是空的。",
+      "questions": [
+        {
+          "prompt": "What should an observer do on a cloudy night if the moon is hidden?",
+          "promptZh": "云遮月时观察者应怎样记录？",
+          "options": [
+            "Leave the drawing blank and mark the weather.",
+            "Draw a full moon.",
+            "Mark absent.",
+            "Wait until Monday."
+          ],
+          "optionsZh": [
+            "绘图区留白并标注天气。",
+            "画满月。",
+            "记为缺席。",
+            "等到周一。"
+          ],
+          "answer": 0,
+          "explanation": "听清if后的条件与随后两步。",
+          "tag": "listeningChoice"
+        },
+        {
+          "prompt": "When is the sheet due?",
+          "promptZh": "何时交表？",
+          "options": [
+            "Only after a clear night.",
+            "On Monday.",
+            "At midnight tonight.",
+            "Next Friday."
+          ],
+          "optionsZh": [
+            "只在晴夜后。",
+            "周一。",
+            "今晚午夜。",
+            "下周五。"
+          ],
+          "answer": 1,
+          "explanation": "最后一句给出交表时间。",
+          "tag": "listeningChoice"
+        }
+      ]
+    },
+    "sent": {
+      "text": "The dates that have empty circles need a second note.",
+      "main": "The dates need a second note.",
+      "mainZh": "这些日期需要第二条注记。",
+      "translation": "带有空圈的日期需要第二条注记。",
+      "core": [
+        "dates",
+        "need",
+        "note"
+      ],
+      "keywords": [
+        "日期",
+        "需要",
+        "注记"
+      ],
+      "structure": "have属于that引出的定语从句，复数主语dates和主句谓语need呼应。",
+      "grammar": [
+        "have属于that引出的定语从句，复数主语dates和主句谓语need呼应。"
+      ],
+      "examTip": "限时9分钟阅读，圈出作者保留结论的词。在2024年6月第一套真题中复查听力第22—25题的转折和解释。https://eol.nju.edu.cn/cet4/papers/202406-1.html",
+      "level": "四级长难句",
+      "topic": "夜空观察：区分没有看见与没有发生"
+    },
+    "trans": [
+      {
+        "source": "有云时，我们在表格上标明天气。",
+        "answer": "When it is cloudy, we mark the weather on the chart.",
+        "alternative": "We mark the weather on the chart when it is cloudy.",
+        "acceptedAnswers": [
+          "When it is cloudy, we mark the weather on the chart.",
+          "We mark the weather on the chart when it is cloudy."
+        ],
+        "keywords": [
+          "cloudy",
+          "weather",
+          "chart"
+        ],
+        "grammar": "cloudy前使用is",
+        "chunks": [
+          "when it is cloudy",
+          "on the chart"
+        ],
+        "level": "四级翻译",
+        "topic": "夜空观察：区分没有看见与没有发生"
+      },
+      {
+        "source": "没有画图并不总是意味着没有人观察。",
+        "answer": "A missing drawing does not always mean that nobody looked.",
+        "alternative": "An empty drawing space does not always mean that no one looked.",
+        "acceptedAnswers": [
+          "A missing drawing does not always mean that nobody looked.",
+          "An empty drawing space does not always mean that no one looked."
+        ],
+        "keywords": [
+          "drawing",
+          "mean",
+          "looked"
+        ],
+        "grammar": "主语单数，否定用does not",
+        "chunks": [
+          "does not always mean",
+          "nobody looked"
+        ],
+        "level": "四级翻译",
+        "topic": "夜空观察：区分没有看见与没有发生"
+      }
+    ]
+  },
+  "2026-11-21": {
+    "title": "剧场安排：座位空着是否表示无人需要",
+    "grammarTip": "补备课程。2024年6月第一套听力第1—7题复盘，比较首次选项和原文证据。https://eol.nju.edu.cn/cet4/papers/202406-1.html",
+    "words": [
+      {
+        "word": "prose",
+        "phonetic": "/prәuz/",
+        "pos": "n.",
+        "meaning": "散文",
+        "phrase": "clear prose",
+        "example": "She prefers clear prose.",
+        "exampleZh": "她喜欢清楚的散文。"
+      },
+      {
+        "word": "aisle",
+        "phonetic": "/ail/",
+        "pos": "n.",
+        "meaning": "过道",
+        "phrase": "the aisle",
+        "example": "Keep the aisle clear.",
+        "exampleZh": "保持过道畅通。"
+      },
+      {
+        "word": "row",
+        "phonetic": "/rәu. rau/",
+        "pos": "n.",
+        "meaning": "一排",
+        "phrase": "the front row",
+        "example": "Sit in the front row.",
+        "exampleZh": "坐在前排。"
+      },
+      {
+        "word": "matinee",
+        "phonetic": "/ˈmætɪneɪ/",
+        "pos": "n.",
+        "meaning": "午后场演出",
+        "phrase": "a matinee",
+        "example": "They booked a matinee.",
+        "exampleZh": "他们订了午后场。"
+      },
+      {
+        "word": "mask",
+        "phonetic": "/mæsk/",
+        "pos": "n.",
+        "meaning": "面具",
+        "phrase": "a mask",
+        "example": "The actor wore a mask.",
+        "exampleZh": "演员戴面具。"
+      },
+      {
+        "word": "clap",
+        "phonetic": "/klæp/",
+        "pos": "v.",
+        "meaning": "鼓掌",
+        "phrase": "clap loudly",
+        "example": "The children clap loudly.",
+        "exampleZh": "孩子们大声鼓掌。"
+      },
+      {
+        "word": "encore",
+        "phonetic": "/ˈɒŋkɔː/",
+        "pos": "n.",
+        "meaning": "加演",
+        "phrase": "an encore",
+        "example": "The audience requested an encore.",
+        "exampleZh": "观众要求加演。"
+      },
+      {
+        "word": "performer",
+        "phonetic": "/pә'fɒ:mә/",
+        "pos": "n.",
+        "meaning": "表演者",
+        "phrase": "young performer",
+        "example": "Each young performer took a bow.",
+        "exampleZh": "每位年轻表演者鞠躬。"
+      },
+      {
+        "word": "casting",
+        "phonetic": "/'kɑ:stiŋ/",
+        "pos": "n.",
+        "meaning": "角色挑选",
+        "phrase": "the casting",
+        "example": "She helped with the casting.",
+        "exampleZh": "她帮助选角。"
+      },
+      {
+        "word": "expression",
+        "phonetic": "/ik'spreʃәn/",
+        "pos": "n.",
+        "meaning": "表情；表达",
+        "phrase": "facial expression",
+        "example": "His facial expression changed.",
+        "exampleZh": "他的面部表情变了。"
+      },
+      {
+        "word": "tone",
+        "phonetic": "/tәun/",
+        "pos": "n.",
+        "meaning": "语气；音调",
+        "phrase": "her tone",
+        "example": "Notice her tone.",
+        "exampleZh": "留意她的语气。"
+      },
+      {
+        "word": "accent",
+        "phonetic": "/'æksәnt/",
+        "pos": "n.",
+        "meaning": "口音",
+        "phrase": "a regional accent",
+        "example": "He has a regional accent.",
+        "exampleZh": "他有地方口音。"
+      }
+    ],
+    "additionalWords": [
+      {
+        "word": "articulate",
+        "phonetic": "/ɑ:'tikjulit/",
+        "pos": "v.",
+        "meaning": "清楚表达",
+        "phrase": "articulate your ideas",
+        "example": "Learn to articulate your ideas.",
+        "exampleZh": "学习清楚表达想法。"
+      },
+      {
+        "word": "whisper",
+        "phonetic": "/'hwispә/",
+        "pos": "v.",
+        "meaning": "低声说",
+        "phrase": "whisper quietly",
+        "example": "Please whisper quietly.",
+        "exampleZh": "请轻声说。"
+      },
+      {
+        "word": "mutter",
+        "phonetic": "/'mʌtә/",
+        "pos": "v.",
+        "meaning": "低声嘟囔",
+        "phrase": "mutter a reply",
+        "example": "He began to mutter a reply.",
+        "exampleZh": "他开始低声嘟囔回应。"
+      },
+      {
+        "word": "mumble",
+        "phonetic": "/'mʌmbl/",
+        "pos": "v.",
+        "meaning": "含糊地说",
+        "phrase": "mumble your lines",
+        "example": "Try not to mumble your lines.",
+        "exampleZh": "尽量别含糊念台词。"
+      },
+      {
+        "word": "shout",
+        "phonetic": "/ʃaut/",
+        "pos": "v.",
+        "meaning": "大声喊",
+        "phrase": "shout across the room",
+        "example": "She had to shout across the room.",
+        "exampleZh": "她得朝房间那边喊。"
+      },
+      {
+        "word": "yell",
+        "phonetic": "/jel/",
+        "pos": "v.",
+        "meaning": "叫喊",
+        "phrase": "yell at people",
+        "example": "Do not yell at people.",
+        "exampleZh": "别冲人叫喊。"
+      },
+      {
+        "word": "sigh",
+        "phonetic": "/sai/",
+        "pos": "v.",
+        "meaning": "叹气",
+        "phrase": "sigh with relief",
+        "example": "He began to sigh with relief.",
+        "exampleZh": "他开始松口气。"
+      },
+      {
+        "word": "nod",
+        "phonetic": "/nɒd/",
+        "pos": "n.; v.",
+        "meaning": "点头",
+        "phrase": "gave a nod",
+        "example": "She gave a nod.",
+        "exampleZh": "她点了点头。"
+      },
+      {
+        "word": "shrug",
+        "phonetic": "/ʃrʌg/",
+        "pos": "v.",
+        "meaning": "耸肩",
+        "phrase": "shrugged his shoulders",
+        "example": "He shrugged his shoulders.",
+        "exampleZh": "他耸耸肩。"
+      },
+      {
+        "word": "wink",
+        "phonetic": "/wiŋk/",
+        "pos": "n.; v.",
+        "meaning": "眨一只眼",
+        "phrase": "gave a wink",
+        "example": "She gave a wink.",
+        "exampleZh": "她眨了下眼。"
+      }
+    ],
+    "grammar": [
+      {
+        "prompt": "The seats that the theatre reserves ___ near the door.",
+        "promptZh": "剧场预留的座位在门边。",
+        "options": [
+          "being",
+          "are",
+          "is",
+          "has"
+        ],
+        "optionsZh": [
+          "分词",
+          "是复数",
+          "是单数",
+          "有"
+        ],
+        "answer": 1,
+        "explanation": "主语seats复数。",
+        "tag": "grammar"
+      },
+      {
+        "prompt": "The organiser ___ the seats were wasted at first.",
+        "promptZh": "组织者起初认为座位浪费了。",
+        "options": [
+          "thinking",
+          "thinks",
+          "thought",
+          "thing"
+        ],
+        "optionsZh": [
+          "分词",
+          "现在三单",
+          "认为过去式",
+          "东西"
+        ],
+        "answer": 2,
+        "explanation": "at first和过去叙事对应。",
+        "tag": "grammar"
+      },
+      {
+        "prompt": "The website made the seats ___ unavailable.",
+        "promptZh": "网站使座位看起来不可选。",
+        "options": [
+          "to look",
+          "looked",
+          "looks",
+          "look"
+        ],
+        "optionsZh": [
+          "不定式",
+          "过去式",
+          "三单",
+          "看起来"
+        ],
+        "answer": 3,
+        "explanation": "make加宾语加动词原形。",
+        "tag": "grammar"
+      },
+      {
+        "prompt": "Visitors could call ___ a suitable seat.",
+        "promptZh": "观众可打电话订合适座位。",
+        "options": [
+          "to book",
+          "booking",
+          "booked",
+          "books"
+        ],
+        "optionsZh": [
+          "预订",
+          "动名词",
+          "过去式",
+          "三单"
+        ],
+        "answer": 0,
+        "explanation": "不定式表示目的。",
+        "tag": "grammar"
+      },
+      {
+        "prompt": "There were more people ___ those seats the next evening.",
+        "promptZh": "次日晚有更多人使用这些座位。",
+        "options": [
+          "to using",
+          "using",
+          "used",
+          "uses"
+        ],
+        "optionsZh": [
+          "错误形式",
+          "正在使用",
+          "被使用",
+          "三单"
+        ],
+        "answer": 1,
+        "explanation": "people与use为主动关系。",
+        "tag": "grammar"
+      },
+      {
+        "prompt": "The arrangement was ___ after staff explained it.",
+        "promptZh": "工作人员解释后安排更清楚。",
+        "options": [
+          "clearness",
+          "clear of",
+          "clearer",
+          "clearly"
+        ],
+        "optionsZh": [
+          "清楚",
+          "没有……",
+          "更清楚",
+          "清楚地"
+        ],
+        "answer": 2,
+        "explanation": "系动词后用形容词比较级。",
+        "tag": "grammar"
+      }
+    ],
+    "reading": {
+      "title": "The Seats Near the Door",
+      "titleZh": "门边的座位",
+      "level": "四级原创限时阅读",
+      "topic": "剧场安排：座位空着是否表示无人需要",
+      "passage": "A small theatre reserved the seats nearest the door for visitors who might need to leave during a performance. At the first evening show, most of these seats remained empty. An organiser suggested selling them at the usual price, arguing that the space was being wasted.\n\nBefore changing the arrangement, the theatre asked visitors how they had booked. Several people said the website showed the reserved seats as unavailable. They had assumed that someone else had already bought them. A parent who needed a seat near the exit had therefore decided not to attend.\n\nFor the next show, the theatre added a short explanation and a telephone number beside the seating plan. Staff could help visitors choose a suitable seat without asking them to explain personal matters in public. More of the reserved seats were used that evening.\n\nThe organiser now saw the empty seats differently. Their earlier condition had not measured demand alone. It had also reflected how the booking system presented the arrangement. The theatre kept the seats and continued checking whether people could find and book them.",
+      "passageZh": "一家小剧场把门边座位留给演出中可能需要离场的观众。首次晚场时，这些座位多数空着。组织者建议按普通票价出售，认为空间浪费了。\n\n调整前，剧场询问观众如何订票。几人说网站把预留座位显示为不可选，他们以为早被别人买了。一位需要靠近出口座位的家长因此决定不来。\n\n下一场，剧场在座位图旁加了简要说明和电话。工作人员能帮助观众选合适座位，不必让他们当众说明私事。那晚更多预留座位被使用。\n\n组织者对空座位有了新理解。此前的空置不仅反映需求，也反映订票系统如何呈现安排。剧场保留这些座位，继续检查人们能否找到并预订。",
+      "questions": [
+        {
+          "prompt": "Why were seats reserved near the door?",
+          "promptZh": "为什么预留门边座位？",
+          "options": [
+            "They had no view.",
+            "Some visitors might need to leave during the show.",
+            "They were broken.",
+            "Only actors could sit there."
+          ],
+          "optionsZh": [
+            "看不见。",
+            "有些人可能中途离场。",
+            "座位坏了。",
+            "仅演员能坐。"
+          ],
+          "answer": 1,
+          "explanation": "第一句说明用途。",
+          "tag": "reading"
+        },
+        {
+          "prompt": "What did unavailable mean to several visitors?",
+          "promptZh": "部分观众怎样理解不可选？",
+          "options": [
+            "The show was outside.",
+            "The seats would move.",
+            "The seats had already been bought.",
+            "The seats were free."
+          ],
+          "optionsZh": [
+            "演出在户外。",
+            "座位会移动。",
+            "座位已经售出。",
+            "座位免费。"
+          ],
+          "answer": 2,
+          "explanation": "第二段描述误解。",
+          "tag": "reading"
+        },
+        {
+          "prompt": "What did the theatre add?",
+          "promptZh": "剧场增加了什么？",
+          "options": [
+            "A new stage.",
+            "A compulsory public interview.",
+            "A second building.",
+            "An explanation and telephone number."
+          ],
+          "optionsZh": [
+            "新舞台。",
+            "强制公开访谈。",
+            "另一栋楼。",
+            "说明和电话。"
+          ],
+          "answer": 3,
+          "explanation": "第三段具体措施。",
+          "tag": "reading"
+        },
+        {
+          "prompt": "What lesson did the organiser learn?",
+          "promptZh": "组织者学到什么？",
+          "options": [
+            "Empty seats can reflect booking information as well as demand.",
+            "Reserved seats are always wasteful.",
+            "No one needs an exit.",
+            "Every ticket should cost more."
+          ],
+          "optionsZh": [
+            "空座也可能反映订票信息问题。",
+            "预留总浪费。",
+            "没人需要出口。",
+            "所有票都涨价。"
+          ],
+          "answer": 0,
+          "explanation": "末段总结两种影响。",
+          "tag": "reading"
+        }
+      ]
+    },
+    "listening": {
+      "title": "Holding Seats until the Interval",
+      "level": "四级原创短篇 · 浏览器合成朗读",
+      "topic": "剧场安排：座位空着是否表示无人需要",
+      "passage": "Please keep the two seats beside the door available until the interval. A visitor has called to say her train is delayed. If she arrives during the first scene, guide her to those seats quietly. Do not ask other visitors to move while the actors are speaking. The seating plan at the desk shows the reserved places. Ask me before offering those seats to anyone else.",
+      "passageZh": "请把门边两个座位留到中场。一名观众来电说火车晚点。若第一场中到达，请安静引她入座。演员说话时不要让别的观众换座。服务台座位图标出了预留位置。给其他人这些座位前请先问我。",
+      "questions": [
+        {
+          "prompt": "Why is a visitor expected late?",
+          "promptZh": "观众为什么迟到？",
+          "options": [
+            "She changed theatres.",
+            "Her train is delayed.",
+            "She lost the script.",
+            "The show starts tomorrow."
+          ],
+          "optionsZh": [
+            "换剧场。",
+            "火车晚点。",
+            "丢了剧本。",
+            "明天才开演。"
+          ],
+          "answer": 1,
+          "explanation": "第二句解释原因。",
+          "tag": "listeningChoice"
+        },
+        {
+          "prompt": "What should staff do before offering the seats to others?",
+          "promptZh": "把座位给别人前做什么？",
+          "options": [
+            "Move all visitors.",
+            "Destroy the plan.",
+            "Ask the speaker.",
+            "Interrupt the actors."
+          ],
+          "optionsZh": [
+            "移动所有观众。",
+            "毁掉座位图。",
+            "询问说话者。",
+            "打断演员。"
+          ],
+          "answer": 2,
+          "explanation": "末句要求先询问。",
+          "tag": "listeningChoice"
+        }
+      ]
+    },
+    "sent": {
+      "text": "The visitors who need a seat near the exit can call the theatre.",
+      "main": "The visitors can call the theatre.",
+      "mainZh": "观众可以给剧场打电话。",
+      "translation": "需要靠近出口座位的观众可以给剧场打电话。",
+      "core": [
+        "visitors",
+        "can call",
+        "theatre"
+      ],
+      "keywords": [
+        "观众",
+        "可致电",
+        "剧场"
+      ],
+      "structure": "need在定语从句里，can call是主句谓语。",
+      "grammar": [
+        "need在定语从句里，can call是主句谓语。"
+      ],
+      "examTip": "补备课程。2024年6月第一套听力第1—7题复盘，比较首次选项和原文证据。https://eol.nju.edu.cn/cet4/papers/202406-1.html",
+      "level": "四级长难句",
+      "topic": "剧场安排：座位空着是否表示无人需要"
+    },
+    "trans": [
+      {
+        "source": "网站上的说明帮助观众找到合适座位。",
+        "answer": "The explanation on the website helps visitors find suitable seats.",
+        "alternative": "The website explanation helps visitors choose suitable seats.",
+        "acceptedAnswers": [
+          "The explanation on the website helps visitors find suitable seats.",
+          "The website explanation helps visitors choose suitable seats."
+        ],
+        "keywords": [
+          "explanation",
+          "visitors",
+          "seats"
+        ],
+        "grammar": "单数主语配helps",
+        "chunks": [
+          "on the website",
+          "suitable seats"
+        ],
+        "level": "四级翻译",
+        "topic": "剧场安排：座位空着是否表示无人需要"
+      },
+      {
+        "source": "空座位并不总是说明没有需求。",
+        "answer": "Empty seats do not always mean that there is no demand.",
+        "alternative": "Empty seats do not necessarily mean a lack of demand.",
+        "acceptedAnswers": [
+          "Empty seats do not always mean that there is no demand.",
+          "Empty seats do not necessarily mean a lack of demand."
+        ],
+        "keywords": [
+          "empty seats",
+          "mean",
+          "demand"
+        ],
+        "grammar": "do not always部分否定",
+        "chunks": [
+          "empty seats",
+          "no demand"
+        ],
+        "level": "四级翻译",
+        "topic": "剧场安排：座位空着是否表示无人需要"
+      }
+    ]
+  },
+  "2026-11-22": {
+    "title": "实验说明：读者看懂才算写清楚",
+    "grammarTip": "阅读限时9分钟。真题采用2024年6月四级第一套，听力第1—7题限时完成并定位错因；周末写作时段用30分钟写120—180词，回应该套关于大学图书馆向公众开放的题目。https://eol.nju.edu.cn/cet4/papers/202406-1.html",
+    "words": [
+      {
+        "word": "alphabet",
+        "phonetic": "/'ælfәbit/",
+        "pos": "n.",
+        "meaning": "字母表",
+        "phrase": "the alphabet",
+        "example": "Children learn the alphabet.",
+        "exampleZh": "孩子们学习字母表。"
+      },
+      {
+        "word": "alphabetic",
+        "phonetic": "/.ælfә'betik/",
+        "pos": "adj.",
+        "meaning": "按字母顺序的",
+        "phrase": "alphabetic order",
+        "example": "Names are in alphabetic order.",
+        "exampleZh": "姓名按字母顺序排列。"
+      },
+      {
+        "word": "punctuation",
+        "phonetic": "/.pʌŋktʃu'eiʃәn/",
+        "pos": "n.",
+        "meaning": "标点符号",
+        "phrase": "the punctuation",
+        "example": "Check the punctuation.",
+        "exampleZh": "检查标点符号。"
+      },
+      {
+        "word": "comma",
+        "phonetic": "/'kɒmә/",
+        "pos": "n.",
+        "meaning": "逗号",
+        "phrase": "a comma",
+        "example": "Add a comma here.",
+        "exampleZh": "在这里加一个逗号。"
+      },
+      {
+        "word": "colon",
+        "phonetic": "/'kәulәn/",
+        "pos": "n.",
+        "meaning": "冒号",
+        "phrase": "a colon",
+        "example": "Use a colon before the list.",
+        "exampleZh": "列表前用冒号。"
+      },
+      {
+        "word": "dash",
+        "phonetic": "/dæʃ/",
+        "pos": "n.",
+        "meaning": "破折号",
+        "phrase": "a dash",
+        "example": "She inserted a dash.",
+        "exampleZh": "她加了一个破折号。"
+      },
+      {
+        "word": "hyphen",
+        "phonetic": "/ˈhaɪfən/",
+        "pos": "n.",
+        "meaning": "连字符",
+        "phrase": "a hyphen",
+        "example": "The word needs a hyphen.",
+        "exampleZh": "这个词需要连字符。"
+      },
+      {
+        "word": "apostrophe",
+        "phonetic": "/əˈpɒstrəfi/",
+        "pos": "n.",
+        "meaning": "撇号；所有格符号",
+        "phrase": "the apostrophe",
+        "example": "Check the apostrophe in this name.",
+        "exampleZh": "核对这个名字中的撇号。"
+      },
+      {
+        "word": "italic",
+        "phonetic": "/ɪˈtælɪk/",
+        "pos": "adj.",
+        "meaning": "斜体的",
+        "phrase": "italic type",
+        "example": "The title is in italic type.",
+        "exampleZh": "标题是斜体。"
+      },
+      {
+        "word": "bold",
+        "phonetic": "/bәuld/",
+        "pos": "adj.",
+        "meaning": "粗体的；大胆的",
+        "phrase": "bold letters",
+        "example": "Use bold letters for the warning.",
+        "exampleZh": "警告使用粗体字。"
+      },
+      {
+        "word": "lowercase",
+        "phonetic": "/ˌləʊəˈkeɪs/",
+        "pos": "adj.",
+        "meaning": "小写的",
+        "phrase": "lowercase letters",
+        "example": "Enter lowercase letters.",
+        "exampleZh": "输入小写字母。"
+      },
+      {
+        "word": "uppercase",
+        "phonetic": "/ˌʌpəˈkeɪs/",
+        "pos": "adj.",
+        "meaning": "大写的",
+        "phrase": "uppercase letters",
+        "example": "Use uppercase letters for the initials.",
+        "exampleZh": "首字母使用大写。"
+      }
+    ],
+    "additionalWords": [
+      {
+        "word": "indent",
+        "phonetic": "/ɪnˈdent/",
+        "pos": "v.",
+        "meaning": "将行首缩进",
+        "phrase": "indent the paragraph",
+        "example": "Please indent the paragraph.",
+        "exampleZh": "请将段首缩进。"
+      },
+      {
+        "word": "footnote",
+        "phonetic": "/'futnәut/",
+        "pos": "n.",
+        "meaning": "脚注",
+        "phrase": "a footnote",
+        "example": "The source is in a footnote.",
+        "exampleZh": "来源在脚注中。"
+      },
+      {
+        "word": "appendix",
+        "phonetic": "/ә'pendiks/",
+        "pos": "n.",
+        "meaning": "附录",
+        "phrase": "the appendix",
+        "example": "See the appendix for details.",
+        "exampleZh": "详情见附录。"
+      },
+      {
+        "word": "preface",
+        "phonetic": "/'prefis/",
+        "pos": "n.",
+        "meaning": "前言",
+        "phrase": "the preface",
+        "example": "Read the preface first.",
+        "exampleZh": "先读前言。"
+      },
+      {
+        "word": "edit",
+        "phonetic": "/'edit/",
+        "pos": "v.",
+        "meaning": "编辑；修改",
+        "phrase": "edit the label",
+        "example": "We need to edit the label.",
+        "exampleZh": "我们需要修改标签。"
+      },
+      {
+        "word": "clarity",
+        "phonetic": "/'klærәti/",
+        "pos": "n.",
+        "meaning": "清晰",
+        "phrase": "the clarity",
+        "example": "Test the clarity of the instructions.",
+        "exampleZh": "测试说明的清晰度。"
+      },
+      {
+        "word": "concise",
+        "phonetic": "/kәn'sais/",
+        "pos": "adj.",
+        "meaning": "简明的",
+        "phrase": "a concise summary",
+        "example": "Write a concise summary.",
+        "exampleZh": "写简明的摘要。"
+      },
+      {
+        "word": "precise",
+        "phonetic": "/pri'sais/",
+        "pos": "adj.",
+        "meaning": "准确的",
+        "phrase": "precise instructions",
+        "example": "Give precise instructions.",
+        "exampleZh": "给出准确的指令。"
+      },
+      {
+        "word": "precision",
+        "phonetic": "/pri'siʒәn/",
+        "pos": "n.",
+        "meaning": "精确",
+        "phrase": "precision in wording",
+        "example": "We value precision in wording.",
+        "exampleZh": "我们重视措辞精确。"
+      },
+      {
+        "word": "ambiguous",
+        "phonetic": "/æm'bigjuәs/",
+        "pos": "adj.",
+        "meaning": "有歧义的",
+        "phrase": "rather ambiguous",
+        "example": "The label was rather ambiguous.",
+        "exampleZh": "标签很有歧义。"
+      }
+    ],
+    "grammar": [
+      {
+        "prompt": "The label that the visitors read ___ two steps.",
+        "promptZh": "参观者阅读的标签包含两步。",
+        "options": [
+          "containing",
+          "to contain",
+          "contains",
+          "contain"
+        ],
+        "optionsZh": [
+          "分词",
+          "不定式",
+          "包含（三单）",
+          "包含原形"
+        ],
+        "answer": 2,
+        "explanation": "主语label单数，read在定语从句中。",
+        "tag": "grammar"
+      },
+      {
+        "prompt": "The instructions ___ clear after the revision.",
+        "promptZh": "修改后说明很清楚。",
+        "options": [
+          "is",
+          "has",
+          "being",
+          "are"
+        ],
+        "optionsZh": [
+          "是（单数）",
+          "有",
+          "分词",
+          "是（复数）"
+        ],
+        "answer": 3,
+        "explanation": "clear前需要系动词，主语复数。",
+        "tag": "grammar"
+      },
+      {
+        "prompt": "We asked them ___ the button first.",
+        "promptZh": "我们请他们先按按钮。",
+        "options": [
+          "to press",
+          "press",
+          "pressed",
+          "presses"
+        ],
+        "optionsZh": [
+          "去按",
+          "按原形",
+          "过去式",
+          "三单"
+        ],
+        "answer": 0,
+        "explanation": "ask someone to do。",
+        "tag": "grammar"
+      },
+      {
+        "prompt": "The larger label was easier ___ from a distance.",
+        "promptZh": "大标签更容易从远处读。",
+        "options": [
+          "readed",
+          "to read",
+          "reading",
+          "reads"
+        ],
+        "optionsZh": [
+          "拼写错误",
+          "阅读",
+          "正在读",
+          "三单"
+        ],
+        "answer": 1,
+        "explanation": "形容词后用不定式描述易做的动作。",
+        "tag": "grammar"
+      },
+      {
+        "prompt": "They read the second sentence as a choice ___ a next step.",
+        "promptZh": "他们把第二句当作选择而非下一步。",
+        "options": [
+          "as soon as",
+          "in order to",
+          "rather than",
+          "because of"
+        ],
+        "optionsZh": [
+          "一……就",
+          "为了",
+          "而不是",
+          "因为"
+        ],
+        "answer": 2,
+        "explanation": "前后是两个名词短语的对照。",
+        "tag": "grammar"
+      },
+      {
+        "prompt": "A label can ___ when readers explain what they understood.",
+        "promptZh": "读者解释理解内容可以帮助改进标签。",
+        "options": [
+          "imporve",
+          "improves",
+          "improving",
+          "improve"
+        ],
+        "optionsZh": [
+          "拼写错误",
+          "三单",
+          "分词",
+          "改进"
+        ],
+        "answer": 3,
+        "explanation": "can后用原形，注意improve拼写。",
+        "tag": "grammar"
+      }
+    ],
+    "reading": {
+      "title": "The Instruction Nobody Followed",
+      "titleZh": "没人照做的说明",
+      "level": "四级原创限时阅读",
+      "topic": "实验说明：读者看懂才算写清楚",
+      "passage": "Students preparing a science exhibition placed a short instruction beside each model. At one table, visitors had to press a blue button before turning a handle. Most visitors turned the handle first, although the instruction described the correct order. The team initially blamed the small print.\n\nThey produced a larger label and watched another ten visitors. Eight still used the handle first. A student then asked visitors to explain what they thought the label meant. Several had read the second sentence as a choice rather than the next step. Making the words larger had made that misunderstanding easier to see.\n\nThe team replaced the paragraph with two numbered actions. They asked people who had not seen the model before to try again, without receiving spoken advice. Most followed the intended order. The students kept a record of both the wording and the test conditions. They could now explain why the latest version worked better for these visitors. They also knew that a clear instruction should be tested with its readers, even when its writer feels certain that it is simple.",
+      "passageZh": "学生为科学展览在每个模型旁放了简短说明。有张桌子要求参观者先按蓝按钮再转手柄。尽管说明写了正确顺序，多数人还是先转手柄。团队起初怪字太小。\n\n他们把标签放大，观察了另外十人，仍有八人先转手柄。一名学生于是请参观者解释他们如何理解标签。有几人把第二句理解成另一种选择，而非下一步骤。字体变大让误解更容易被发现。\n\n团队把整段说明换成编号的两个动作。他们请从没见过模型的人重试，也不给口头提示。多数人按预期顺序操作了。学生记录了措辞与测试条件，现在能够解释新版为什么对这些参观者更有效。他们也明白，即使作者觉得说明很简单，也应该让读者试用。",
+      "questions": [
+        {
+          "prompt": "What did the team first suspect?",
+          "promptZh": "团队起初怀疑什么？",
+          "options": [
+            "The exhibition was closed.",
+            "Visitors wanted fewer models.",
+            "The print was too small.",
+            "The button was broken."
+          ],
+          "optionsZh": [
+            "展览关闭了。",
+            "参观者想少些模型。",
+            "字太小。",
+            "按钮坏了。"
+          ],
+          "answer": 2,
+          "explanation": "第一段最后说明最初解释。",
+          "tag": "reading"
+        },
+        {
+          "prompt": "What did the second test show?",
+          "promptZh": "第二次测试说明什么？",
+          "options": [
+            "Nobody read the label.",
+            "All ten visitors succeeded.",
+            "The handle changed colour.",
+            "Larger print alone did not solve the problem."
+          ],
+          "optionsZh": [
+            "没人读标签。",
+            "十人全成功。",
+            "手柄变了颜色。",
+            "仅放大字体未解决问题。"
+          ],
+          "answer": 3,
+          "explanation": "八人仍先转手柄。",
+          "tag": "reading"
+        },
+        {
+          "prompt": "Why use people unfamiliar with the model?",
+          "promptZh": "为什么请不熟悉模型的人试用？",
+          "options": [
+            "To test the instruction without previous experience.",
+            "To prevent them asking questions forever.",
+            "To replace the staff.",
+            "To reduce the exhibition size."
+          ],
+          "optionsZh": [
+            "排除先前经验对理解的帮助。",
+            "永远禁止提问。",
+            "替换工作人员。",
+            "缩小展览。"
+          ],
+          "answer": 0,
+          "explanation": "新访客主要依靠说明操作。",
+          "tag": "reading"
+        },
+        {
+          "prompt": "Which conclusion is best supported?",
+          "promptZh": "哪项结论最有依据？",
+          "options": [
+            "Large print is never useful.",
+            "The numbered version helped most people in this test.",
+            "All instructions need blue ink.",
+            "Every visitor understood every model."
+          ],
+          "optionsZh": [
+            "大字从来没用。",
+            "编号版帮助了这次测试的多数人。",
+            "所有说明都要蓝墨水。",
+            "每人都理解所有模型。"
+          ],
+          "answer": 1,
+          "explanation": "限定于本次测试，避免过度概括。",
+          "tag": "reading"
+        }
+      ]
+    },
+    "listening": {
+      "title": "Before You Change the Label",
+      "level": "四级原创短篇 · 浏览器合成朗读",
+      "topic": "实验说明：读者看懂才算写清楚",
+      "passage": "Please photograph the current label before you take it down. Write the version number on the back of the new one. For the first test, ask visitors to work without spoken advice. You may help them after you have recorded their first attempt. Keep the old label in the folder beside the model. We need both versions to explain what changed at tomorrow's meeting.",
+      "passageZh": "拆下现有标签之前请先拍照。在新标签背面写上版本号。首次测试请参观者在没有口头提示时操作。记下第一次尝试后可以提供帮助。把旧标签留在模型旁的文件夹里。明天开会需要两个版本来解释改了什么。",
+      "questions": [
+        {
+          "prompt": "What should be done before removing the label?",
+          "promptZh": "拆标签前做什么？",
+          "options": [
+            "Close the room.",
+            "Erase its number.",
+            "Take a photograph.",
+            "Call every visitor."
+          ],
+          "optionsZh": [
+            "关房间。",
+            "擦掉编号。",
+            "拍照。",
+            "给所有人打电话。"
+          ],
+          "answer": 2,
+          "explanation": "第一句指定先拍照。",
+          "tag": "listeningChoice"
+        },
+        {
+          "prompt": "When may helpers give advice?",
+          "promptZh": "何时能提示？",
+          "options": [
+            "Before visitors read.",
+            "Only next month.",
+            "Never.",
+            "After recording the first attempt."
+          ],
+          "optionsZh": [
+            "读之前。",
+            "下月才行。",
+            "永远不能。",
+            "记录首次尝试后。"
+          ],
+          "answer": 3,
+          "explanation": "after引出允许帮助的时间。",
+          "tag": "listeningChoice"
+        }
+      ]
+    },
+    "sent": {
+      "text": "The label that the team tested helped visitors follow the correct order.",
+      "main": "The label helped visitors follow the correct order.",
+      "mainZh": "标签帮助参观者按正确顺序操作。",
+      "translation": "团队测试的标签帮助参观者按正确顺序操作。",
+      "core": [
+        "label",
+        "helped",
+        "visitors"
+      ],
+      "keywords": [
+        "标签",
+        "帮助",
+        "参观者"
+      ],
+      "structure": "tested是that从句内的谓语，helped是主句谓语。",
+      "grammar": [
+        "tested是that从句内的谓语，helped是主句谓语。"
+      ],
+      "examTip": "阅读限时9分钟。真题采用2024年6月四级第一套，听力第1—7题限时完成并定位错因；周末写作时段用30分钟写120—180词，回应该套关于大学图书馆向公众开放的题目。https://eol.nju.edu.cn/cet4/papers/202406-1.html",
+      "level": "四级长难句",
+      "topic": "实验说明：读者看懂才算写清楚"
+    },
+    "trans": [
+      {
+        "source": "说明清楚时，参观者更容易独立操作。",
+        "answer": "When the instructions are clear, visitors can work independently more easily.",
+        "alternative": "Visitors can work on their own more easily when the instructions are clear.",
+        "acceptedAnswers": [
+          "When the instructions are clear, visitors can work independently more easily.",
+          "Visitors can work on their own more easily when the instructions are clear."
+        ],
+        "keywords": [
+          "instructions",
+          "clear",
+          "independently"
+        ],
+        "grammar": "形容词clear前用are",
+        "chunks": [
+          "when the instructions are clear",
+          "work independently"
+        ],
+        "level": "四级翻译",
+        "topic": "实验说明：读者看懂才算写清楚"
+      },
+      {
+        "source": "我们保留了旧标签，以便比较两个版本。",
+        "answer": "We kept the old label so that we could compare the two versions.",
+        "alternative": "We kept the old label to compare the two versions.",
+        "acceptedAnswers": [
+          "We kept the old label so that we could compare the two versions.",
+          "We kept the old label to compare the two versions."
+        ],
+        "keywords": [
+          "kept",
+          "label",
+          "compare"
+        ],
+        "grammar": "so that引出目的",
+        "chunks": [
+          "the old label",
+          "the two versions"
+        ],
+        "level": "四级翻译",
+        "topic": "实验说明：读者看懂才算写清楚"
+      }
+    ]
+  },
+  "2026-11-23": {
+    "title": "故事改编：谁在说话改变了我们知道什么",
+    "grammarTip": "阅读限时9分钟。接续2024年6月四级第一套听力第8—15题，先完成后精听。https://eol.nju.edu.cn/cet4/papers/202406-1.html",
+    "words": [
+      {
+        "word": "novelist",
+        "phonetic": "/'nɒvәlist/",
+        "pos": "n.",
+        "meaning": "小说家",
+        "phrase": "a novelist",
+        "example": "She became a novelist.",
+        "exampleZh": "她成为小说家。"
+      },
+      {
+        "word": "biography",
+        "phonetic": "/bai'ɒgrәfi/",
+        "pos": "n.",
+        "meaning": "传记",
+        "phrase": "a biography",
+        "example": "I read a biography.",
+        "exampleZh": "我读了一本传记。"
+      },
+      {
+        "word": "autobiography",
+        "phonetic": "/.ɒ:tәubai'ɒgrәfi/",
+        "pos": "n.",
+        "meaning": "自传",
+        "phrase": "an autobiography",
+        "example": "He published an autobiography.",
+        "exampleZh": "他出版自传。"
+      },
+      {
+        "word": "narrator",
+        "phonetic": "/nəˈreɪtə/",
+        "pos": "n.",
+        "meaning": "叙述者",
+        "phrase": "the narrator",
+        "example": "Listen to the narrator.",
+        "exampleZh": "听叙述者讲述。"
+      },
+      {
+        "word": "narration",
+        "phonetic": "/nә'reiʃәn/",
+        "pos": "n.",
+        "meaning": "叙述",
+        "phrase": "clear narration",
+        "example": "The film uses clear narration.",
+        "exampleZh": "电影使用清楚的旁白。"
+      },
+      {
+        "word": "setting",
+        "phonetic": "/'setiŋ/",
+        "pos": "n.",
+        "meaning": "故事背景",
+        "phrase": "the setting",
+        "example": "Describe the setting.",
+        "exampleZh": "描述背景。"
+      },
+      {
+        "word": "climax",
+        "phonetic": "/'klaimæks/",
+        "pos": "n.",
+        "meaning": "高潮",
+        "phrase": "the climax",
+        "example": "The argument is the climax.",
+        "exampleZh": "争论是高潮。"
+      },
+      {
+        "word": "monologue",
+        "phonetic": "/ˈmɒnəlɒɡ/",
+        "pos": "n.",
+        "meaning": "独白",
+        "phrase": "a monologue",
+        "example": "She delivers a monologue.",
+        "exampleZh": "她表演独白。"
+      },
+      {
+        "word": "tragic",
+        "phonetic": "/'trædʒik/",
+        "pos": "adj.",
+        "meaning": "悲惨的",
+        "phrase": "a tragic ending",
+        "example": "It has a tragic ending.",
+        "exampleZh": "它有悲惨结局。"
+      },
+      {
+        "word": "comic",
+        "phonetic": "/'kɒmik/",
+        "pos": "adj.",
+        "meaning": "喜剧的；滑稽的",
+        "phrase": "a comic role",
+        "example": "He plays a comic role.",
+        "exampleZh": "他扮演喜剧角色。"
+      },
+      {
+        "word": "humour",
+        "phonetic": "/'hju:mә/",
+        "pos": "n.",
+        "meaning": "幽默",
+        "phrase": "gentle humour",
+        "example": "The story has gentle humour.",
+        "exampleZh": "故事有温和的幽默。"
+      },
+      {
+        "word": "humorous",
+        "phonetic": "/'hju:mәrәs/",
+        "pos": "adj.",
+        "meaning": "幽默的",
+        "phrase": "a humorous scene",
+        "example": "She wrote a humorous scene.",
+        "exampleZh": "她写了幽默的一场。"
+      }
+    ],
+    "additionalWords": [
+      {
+        "word": "irony",
+        "phonetic": "/'aiәrәni/",
+        "pos": "n.",
+        "meaning": "反讽",
+        "phrase": "the irony",
+        "example": "He missed the irony.",
+        "exampleZh": "他没听出反讽。"
+      },
+      {
+        "word": "ironic",
+        "phonetic": "/aiә'rɔnik/",
+        "pos": "adj.",
+        "meaning": "讽刺的",
+        "phrase": "an ironic remark",
+        "example": "She made an ironic remark.",
+        "exampleZh": "她说了句讽刺话。"
+      },
+      {
+        "word": "metaphor",
+        "phonetic": "/'metәfә/",
+        "pos": "n.",
+        "meaning": "隐喻",
+        "phrase": "the metaphor",
+        "example": "Explain the metaphor.",
+        "exampleZh": "解释隐喻。"
+      },
+      {
+        "word": "simile",
+        "phonetic": "/ˈsɪməli/",
+        "pos": "n.",
+        "meaning": "明喻",
+        "phrase": "a simile",
+        "example": "Find a simile in the poem.",
+        "exampleZh": "找出诗中的明喻。"
+      },
+      {
+        "word": "literal",
+        "phonetic": "/'litәrәl/",
+        "pos": "adj.",
+        "meaning": "字面的",
+        "phrase": "the literal meaning",
+        "example": "Consider the literal meaning.",
+        "exampleZh": "考虑字面义。"
+      },
+      {
+        "word": "figurative",
+        "phonetic": "/ˈfɪɡərətɪv/",
+        "pos": "adj.",
+        "meaning": "比喻的",
+        "phrase": "a figurative meaning",
+        "example": "It has a figurative meaning.",
+        "exampleZh": "它有比喻义。"
+      },
+      {
+        "word": "descriptive",
+        "phonetic": "/di'skriptiv/",
+        "pos": "adj.",
+        "meaning": "描写性的",
+        "phrase": "the descriptive passage",
+        "example": "Read the descriptive passage.",
+        "exampleZh": "读描写段落。"
+      },
+      {
+        "word": "verse",
+        "phonetic": "/vә:s/",
+        "pos": "n.",
+        "meaning": "诗行；韵文",
+        "phrase": "short verse",
+        "example": "She writes short verse.",
+        "exampleZh": "她写短诗。"
+      },
+      {
+        "word": "rhyme",
+        "phonetic": "/raim/",
+        "pos": "n.; v.",
+        "meaning": "押韵；韵",
+        "phrase": "rhyme together",
+        "example": "The lines rhyme together.",
+        "exampleZh": "这些诗行押韵。"
+      },
+      {
+        "word": "stanza",
+        "phonetic": "/ˈstænzə/",
+        "pos": "n.",
+        "meaning": "诗节",
+        "phrase": "the first stanza",
+        "example": "Read the first stanza.",
+        "exampleZh": "读第一节诗。"
+      }
+    ],
+    "grammar": [
+      {
+        "prompt": "The narrator who explains the silence ___ absent from the performance.",
+        "promptZh": "解释沉默的叙述者没出现在演出中。",
+        "options": [
+          "are",
+          "have",
+          "being",
+          "is"
+        ],
+        "optionsZh": [
+          "是复数",
+          "有",
+          "分词",
+          "是"
+        ],
+        "answer": 3,
+        "explanation": "narrator单数，主句用is。",
+        "tag": "grammar"
+      },
+      {
+        "prompt": "She remained ___ throughout the scene.",
+        "promptZh": "这一场中她一直很安静。",
+        "options": [
+          "quiet",
+          "quietly",
+          "quietness",
+          "quieter than"
+        ],
+        "optionsZh": [
+          "安静的",
+          "安静地",
+          "安静",
+          "比……安静"
+        ],
+        "answer": 0,
+        "explanation": "remain作系动词后接形容词。",
+        "tag": "grammar"
+      },
+      {
+        "prompt": "The message appeared before she ___ speaking.",
+        "promptZh": "消息在她停止说话前出现。",
+        "options": [
+          "stopping",
+          "stopped",
+          "stop",
+          "stops"
+        ],
+        "optionsZh": [
+          "分词",
+          "停止过去式",
+          "原形",
+          "三单"
+        ],
+        "answer": 1,
+        "explanation": "主句过去时，before从句也描述过去。",
+        "tag": "grammar"
+      },
+      {
+        "prompt": "The actor suggested ___ a line.",
+        "promptZh": "演员建议加一句台词。",
+        "options": [
+          "adds",
+          "added",
+          "adding",
+          "to add"
+        ],
+        "optionsZh": [
+          "三单",
+          "过去式",
+          "添加动名词",
+          "不定式"
+        ],
+        "answer": 2,
+        "explanation": "suggest后接动名词。",
+        "tag": "grammar"
+      },
+      {
+        "prompt": "The group discussed how information ___ the audience.",
+        "promptZh": "小组讨论信息怎样到达观众。",
+        "options": [
+          "reach",
+          "reaching",
+          "to reaching",
+          "reached"
+        ],
+        "optionsZh": [
+          "原形",
+          "分词",
+          "错误形式",
+          "到达过去式"
+        ],
+        "answer": 3,
+        "explanation": "宾语从句需要完整谓语。",
+        "tag": "grammar"
+      },
+      {
+        "prompt": "They listened carefully ___ they could compare interpretations.",
+        "promptZh": "他们认真听以便比较理解。",
+        "options": [
+          "so that",
+          "although",
+          "unless",
+          "despite"
+        ],
+        "optionsZh": [
+          "以便",
+          "尽管",
+          "除非",
+          "尽管介词"
+        ],
+        "answer": 0,
+        "explanation": "so that引出目的从句。",
+        "tag": "grammar"
+      }
+    ],
+    "reading": {
+      "title": "The Same Event, Two Voices",
+      "titleZh": "同一事件，两种讲述",
+      "level": "四级原创限时阅读",
+      "topic": "故事改编：谁在说话改变了我们知道什么",
+      "passage": "A reading group turned a short story into a performance. In the story a student misses the last bus and waits outside a closed shop. The narrator explains that she is worried about a friend, but the other characters never hear her thoughts. When the group read the story aloud, listeners understood her silence.\n\nFor the performance, the group removed the narrator and kept only the conversation. Some viewers thought the student was angry with the shopkeeper. One actor suggested adding a sentence in which she explained her worry. Another argued that such a direct explanation would change the character, who usually avoided speaking about her feelings.\n\nThey tried a third solution. A short message from the friend appeared on a screen before the student stopped speaking. Viewers could now understand the silence without hearing a new speech. The group had not changed the main event, but it had changed how information reached the audience. Its final discussion concerned which details an adaptation must preserve and which techniques may need to change.",
+      "passageZh": "一个读书小组把短篇小说改成演出。故事中一名学生错过末班车，等在关门的商店外。叙述者解释她正在担心朋友，但其他人物听不见她的想法。朗读时，听众理解她为何沉默。\n\n演出中，小组删掉叙述者，只保留对话。一些观众以为学生在生店主的气。一名演员建议加一句话，让她解释担忧。另一名成员认为，这样直接说出来会改变这个平时不愿谈感受的人物。\n\n他们试了第三种办法。在学生停止说话前，屏幕上显示朋友发来的短消息。观众不必听到新增台词就能理解沉默。小组没改主要事件，却改变了信息传达给观众的方式。最后他们讨论改编必须保留哪些细节，以及哪些手段可能需要调整。",
+      "questions": [
+        {
+          "prompt": "What could readers learn from the narrator?",
+          "promptZh": "读者能从叙述者处知道什么？",
+          "options": [
+            "The next bus fare.",
+            "The shopkeeper's secret plan.",
+            "The end of every friendship.",
+            "Why the student was worried."
+          ],
+          "optionsZh": [
+            "下一班车费。",
+            "店主秘密计划。",
+            "所有友谊的结局。",
+            "学生担忧的原因。"
+          ],
+          "answer": 3,
+          "explanation": "第一段说明叙述者揭示内心。",
+          "tag": "reading"
+        },
+        {
+          "prompt": "Why did some viewers misunderstand the silence?",
+          "promptZh": "部分观众为何误解沉默？",
+          "options": [
+            "They lacked information supplied by the narrator.",
+            "They had read a longer story.",
+            "They arrived after the show.",
+            "The shop was open."
+          ],
+          "optionsZh": [
+            "缺少叙述者原来提供的信息。",
+            "读了更长的故事。",
+            "演出后才到。",
+            "商店开着。"
+          ],
+          "answer": 0,
+          "explanation": "删除叙述者导致信息缺失。",
+          "tag": "reading"
+        },
+        {
+          "prompt": "Why did one member object to the added sentence?",
+          "promptZh": "一名成员为何反对新增台词？",
+          "options": [
+            "It was printed on a screen.",
+            "It might change the student's personality.",
+            "It was too quiet.",
+            "It mentioned a bus."
+          ],
+          "optionsZh": [
+            "它印在屏幕上。",
+            "可能改变人物性格。",
+            "声音太小。",
+            "提了公交车。"
+          ],
+          "answer": 1,
+          "explanation": "人物一贯回避直接表达感受。",
+          "tag": "reading"
+        },
+        {
+          "prompt": "What did the final solution change?",
+          "promptZh": "最后的办法改变了什么？",
+          "options": [
+            "Where the shop stood.",
+            "The main event.",
+            "The way viewers received information.",
+            "Who missed the bus."
+          ],
+          "optionsZh": [
+            "商店的位置。",
+            "主要事件。",
+            "观众获得信息的方式。",
+            "错过车的人。"
+          ],
+          "answer": 2,
+          "explanation": "结尾明确比较事件与传达手段。",
+          "tag": "reading"
+        }
+      ]
+    },
+    "listening": {
+      "title": "Recording the Ending",
+      "level": "四级原创短篇 · 浏览器合成朗读",
+      "topic": "故事改编：谁在说话改变了我们知道什么",
+      "passage": "We will record the final scene after lunch tomorrow. Bring the version that includes the message on the screen. Please leave the narrator's lines out of this recording. After the first attempt, we will ask two listeners what they understood. Do not explain the character's feelings before they answer. We want to find out what the scene communicates by itself.",
+      "passageZh": "明天午饭后我们录最后一场。带上包含屏幕消息的版本。这次录制请略去叙述者台词。第一次录完后请两名听众说说理解了什么。他们回答前不要解释人物感受。我们想了解这一场本身传达了什么。",
+      "questions": [
+        {
+          "prompt": "Which version should participants bring?",
+          "promptZh": "参加者带哪个版本？",
+          "options": [
+            "The first draft only.",
+            "The narrator's biography.",
+            "A different story.",
+            "The one with the screen message."
+          ],
+          "optionsZh": [
+            "仅初稿。",
+            "叙述者传记。",
+            "别的故事。",
+            "含屏幕消息版。"
+          ],
+          "answer": 3,
+          "explanation": "第二句指定版本。",
+          "tag": "listeningChoice"
+        },
+        {
+          "prompt": "Why withhold explanations at first?",
+          "promptZh": "起初为什么不解释？",
+          "options": [
+            "To learn what listeners understand independently.",
+            "To make recording impossible.",
+            "To save the screen.",
+            "To cancel the scene."
+          ],
+          "optionsZh": [
+            "了解听众独立理解的内容。",
+            "让录制无法进行。",
+            "保护屏幕。",
+            "取消场景。"
+          ],
+          "answer": 0,
+          "explanation": "最后一句说明测试目的。",
+          "tag": "listeningChoice"
+        }
+      ]
+    },
+    "sent": {
+      "text": "The message that appeared on the screen explained the student's silence.",
+      "main": "The message explained the student's silence.",
+      "mainZh": "消息解释了学生的沉默。",
+      "translation": "出现在屏幕上的消息解释了学生的沉默。",
+      "core": [
+        "message",
+        "explained",
+        "silence"
+      ],
+      "keywords": [
+        "消息",
+        "解释",
+        "沉默"
+      ],
+      "structure": "appeared在定语从句中，explained是主句谓语。",
+      "grammar": [
+        "appeared在定语从句中，explained是主句谓语。"
+      ],
+      "examTip": "阅读限时9分钟。接续2024年6月四级第一套听力第8—15题，先完成后精听。https://eol.nju.edu.cn/cet4/papers/202406-1.html",
+      "level": "四级长难句",
+      "topic": "故事改编：谁在说话改变了我们知道什么"
+    },
+    "trans": [
+      {
+        "source": "我们改变了讲故事的方式。",
+        "answer": "We changed the way we told the story.",
+        "alternative": "We changed how we told the story.",
+        "acceptedAnswers": [
+          "We changed the way we told the story.",
+          "We changed how we told the story."
+        ],
+        "keywords": [
+          "changed",
+          "way",
+          "story"
+        ],
+        "grammar": "the way后接从句",
+        "chunks": [
+          "the way",
+          "told the story"
+        ],
+        "level": "四级翻译",
+        "topic": "故事改编：谁在说话改变了我们知道什么"
+      },
+      {
+        "source": "观众需要知道她为什么担心。",
+        "answer": "The audience needs to know why she is worried.",
+        "alternative": "Viewers need to know why she is worried.",
+        "acceptedAnswers": [
+          "The audience needs to know why she is worried.",
+          "Viewers need to know why she is worried."
+        ],
+        "keywords": [
+          "audience",
+          "know",
+          "worried"
+        ],
+        "grammar": "why后用陈述语序",
+        "chunks": [
+          "needs to know",
+          "why she is worried"
+        ],
+        "level": "四级翻译",
+        "topic": "故事改编：谁在说话改变了我们知道什么"
+      }
+    ]
+  },
+  "2026-11-24": {
+    "title": "动作示范：从不同方向看同一个步骤",
+    "grammarTip": "阅读限时9分钟。接续2024年6月四级第一套听力第16—25题，订正时记录转折词和问题所问对象。https://eol.nju.edu.cn/cet4/papers/202406-1.html",
+    "words": [
+      {
+        "word": "eyebrow",
+        "phonetic": "/'aibrau/",
+        "pos": "n.",
+        "meaning": "眉毛",
+        "phrase": "one eyebrow",
+        "example": "He raised one eyebrow.",
+        "exampleZh": "他扬起一边眉毛。"
+      },
+      {
+        "word": "cheek",
+        "phonetic": "/tʃi:k/",
+        "pos": "n.",
+        "meaning": "面颊",
+        "phrase": "left cheek",
+        "example": "Her left cheek was red.",
+        "exampleZh": "她左脸颊红了。"
+      },
+      {
+        "word": "chin",
+        "phonetic": "/tʃin/",
+        "pos": "n.",
+        "meaning": "下巴",
+        "phrase": "your chin",
+        "example": "Lift your chin slightly.",
+        "exampleZh": "稍抬下巴。"
+      },
+      {
+        "word": "forehead",
+        "phonetic": "/'fɒ:rid/",
+        "pos": "n.",
+        "meaning": "额头",
+        "phrase": "her forehead",
+        "example": "She touched her forehead.",
+        "exampleZh": "她摸额头。"
+      },
+      {
+        "word": "beard",
+        "phonetic": "/biәd/",
+        "pos": "n.",
+        "meaning": "胡须",
+        "phrase": "a short beard",
+        "example": "He has a short beard.",
+        "exampleZh": "他留短胡须。"
+      },
+      {
+        "word": "moustache",
+        "phonetic": "/məˈstɑːʃ/",
+        "pos": "n.",
+        "meaning": "上唇的胡子",
+        "phrase": "a moustache",
+        "example": "He grew a moustache.",
+        "exampleZh": "他留了小胡子。"
+      },
+      {
+        "word": "wrist",
+        "phonetic": "/rist/",
+        "pos": "n.",
+        "meaning": "手腕",
+        "phrase": "your wrist",
+        "example": "Keep your wrist relaxed.",
+        "exampleZh": "手腕放松。"
+      },
+      {
+        "word": "ankle",
+        "phonetic": "/'æŋkl/",
+        "pos": "n.",
+        "meaning": "脚踝",
+        "phrase": "her ankle",
+        "example": "She moved her ankle.",
+        "exampleZh": "她动脚踝。"
+      },
+      {
+        "word": "elbow",
+        "phonetic": "/'elbәu/",
+        "pos": "n.",
+        "meaning": "肘",
+        "phrase": "your elbow",
+        "example": "Bend your elbow.",
+        "exampleZh": "弯曲肘部。"
+      },
+      {
+        "word": "palm",
+        "phonetic": "/pɑ:m/",
+        "pos": "n.",
+        "meaning": "手掌",
+        "phrase": "your palm",
+        "example": "Open your palm.",
+        "exampleZh": "张开手掌。"
+      },
+      {
+        "word": "heel",
+        "phonetic": "/hi:l/",
+        "pos": "n.",
+        "meaning": "脚后跟",
+        "phrase": "your heel",
+        "example": "Lift your heel.",
+        "exampleZh": "抬起脚跟。"
+      },
+      {
+        "word": "thumb",
+        "phonetic": "/θʌm/",
+        "pos": "n.",
+        "meaning": "拇指",
+        "phrase": "your thumb",
+        "example": "Use your thumb.",
+        "exampleZh": "用拇指。"
+      }
+    ],
+    "additionalWords": [
+      {
+        "word": "fist",
+        "phonetic": "/fist/",
+        "pos": "n.",
+        "meaning": "拳头",
+        "phrase": "his fist",
+        "example": "He closed his fist.",
+        "exampleZh": "他握拳。"
+      },
+      {
+        "word": "waist",
+        "phonetic": "/weist/",
+        "pos": "n.",
+        "meaning": "腰",
+        "phrase": "her waist",
+        "example": "The belt fits her waist.",
+        "exampleZh": "腰带合她的腰。"
+      },
+      {
+        "word": "limb",
+        "phonetic": "/lim/",
+        "pos": "n.",
+        "meaning": "肢体",
+        "phrase": "each limb",
+        "example": "Move each limb slowly.",
+        "exampleZh": "慢慢移动每个肢体。"
+      },
+      {
+        "word": "chest",
+        "phonetic": "/tʃest/",
+        "pos": "n.",
+        "meaning": "胸部",
+        "phrase": "his chest",
+        "example": "He held the book against his chest.",
+        "exampleZh": "他把书抱在胸前。"
+      },
+      {
+        "word": "backbone",
+        "phonetic": "/'bækbәun/",
+        "pos": "n.",
+        "meaning": "脊柱",
+        "phrase": "the backbone",
+        "example": "The model shows the backbone.",
+        "exampleZh": "模型展示脊柱。"
+      },
+      {
+        "word": "skull",
+        "phonetic": "/skʌl/",
+        "pos": "n.",
+        "meaning": "颅骨",
+        "phrase": "the skull",
+        "example": "They studied the skull.",
+        "exampleZh": "他们研究颅骨。"
+      },
+      {
+        "word": "rib",
+        "phonetic": "/rib/",
+        "pos": "n.",
+        "meaning": "肋骨",
+        "phrase": "a missing rib",
+        "example": "The model has a missing rib.",
+        "exampleZh": "模型缺一根肋骨。"
+      },
+      {
+        "word": "tendon",
+        "phonetic": "/ˈtendən/",
+        "pos": "n.",
+        "meaning": "腱",
+        "phrase": "strong tendon",
+        "example": "A strong tendon connects the muscle.",
+        "exampleZh": "一条强韧的腱连接肌肉。"
+      },
+      {
+        "word": "skeleton",
+        "phonetic": "/'skelәtn/",
+        "pos": "n.",
+        "meaning": "骨骼",
+        "phrase": "the skeleton",
+        "example": "We examined the skeleton.",
+        "exampleZh": "我们查看骨骼。"
+      },
+      {
+        "word": "posture",
+        "phonetic": "/'pɒstʃә/",
+        "pos": "n.",
+        "meaning": "姿势",
+        "phrase": "your posture",
+        "example": "Check your posture.",
+        "exampleZh": "检查姿势。"
+      }
+    ],
+    "grammar": [
+      {
+        "prompt": "The teacher who leads the group ___ beside us.",
+        "promptZh": "带领小组的老师站在我们旁边。",
+        "options": [
+          "stands",
+          "stand",
+          "standing",
+          "have stood"
+        ],
+        "optionsZh": [
+          "站（三单）",
+          "原形",
+          "分词",
+          "复数完成式"
+        ],
+        "answer": 0,
+        "explanation": "teacher单数，主句谓语stands。",
+        "tag": "grammar"
+      },
+      {
+        "prompt": "Both arms ___ relaxed.",
+        "promptZh": "双臂放松。",
+        "options": [
+          "being",
+          "are",
+          "is",
+          "has"
+        ],
+        "optionsZh": [
+          "分词",
+          "是复数",
+          "是单数",
+          "有"
+        ],
+        "answer": 1,
+        "explanation": "relaxed前系动词与arms一致。",
+        "tag": "grammar"
+      },
+      {
+        "prompt": "Watch carefully before ___ the turn.",
+        "promptZh": "转身前仔细看。",
+        "options": [
+          "made",
+          "makes",
+          "making",
+          "make"
+        ],
+        "optionsZh": [
+          "过去式",
+          "三单",
+          "做动名词",
+          "原形"
+        ],
+        "answer": 2,
+        "explanation": "before作介词后接动名词。",
+        "tag": "grammar"
+      },
+      {
+        "prompt": "She asked us which direction we ___.",
+        "promptZh": "她问我们面向哪个方向。",
+        "options": [
+          "was facing",
+          "facing",
+          "to face",
+          "were facing"
+        ],
+        "optionsZh": [
+          "单数进行式",
+          "分词",
+          "不定式",
+          "当时正面向"
+        ],
+        "answer": 3,
+        "explanation": "宾语从句有复数主语和谓语。",
+        "tag": "grammar"
+      },
+      {
+        "prompt": "The movements became ___ after practice.",
+        "promptZh": "练习后动作变得熟悉。",
+        "options": [
+          "familiar",
+          "familiarly",
+          "familiarity",
+          "familiarize"
+        ],
+        "optionsZh": [
+          "熟悉的",
+          "熟悉地",
+          "熟悉程度",
+          "使熟悉"
+        ],
+        "answer": 0,
+        "explanation": "become后接形容词。",
+        "tag": "grammar"
+      },
+      {
+        "prompt": "They practise these steps ___.",
+        "promptZh": "他们每天练这些步子。",
+        "options": [
+          "at everyday",
+          "every day",
+          "everyday",
+          "each days"
+        ],
+        "optionsZh": [
+          "错误形式",
+          "每天",
+          "日常的",
+          "错误形式"
+        ],
+        "answer": 1,
+        "explanation": "时间状语用every day。",
+        "tag": "grammar"
+      }
+    ],
+    "reading": {
+      "title": "A Mirror Was Not Enough",
+      "titleZh": "镜子还不够",
+      "level": "四级原创限时阅读",
+      "topic": "动作示范：从不同方向看同一个步骤",
+      "passage": "In a beginners' dance class, the teacher stood facing the students and showed a short sequence. She lifted her right hand, turned, and stepped sideways. Several students moved in the opposite direction. The teacher repeated the sequence more slowly, but the same confusion remained.\n\nA student explained that when she copied the hand nearest her left side, she was copying the teacher's right hand. The view made an apparently simple instruction difficult. The class had a large mirror, yet looking from the teacher to the reflection added another change of direction.\n\nThe teacher stood beside the students, facing the same wall. She named each direction before demonstrating it and asked the class to practise the first two movements alone. Once those movements were familiar, she added the turn. Students who had struggled began to follow the whole sequence.\n\nThe teacher kept the mirror for later practice, when students could use it to check their positions. She had learned that a useful tool may become a distraction if it is introduced before learners know what to look for.",
+      "passageZh": "初学舞蹈班里，老师面向学生演示一小段动作。她举右手、转身、向侧面迈步。几名学生向反方向移动。老师放慢速度重来，但困惑依旧。\n\n一名学生解释，她模仿靠近自己左侧的手时，其实模仿的是老师的右手。观察方向使看似简单的指令变难。教室有大镜子，可视线在老师和镜像间转换又增加了方向变化。\n\n老师站到学生旁边，朝向同一面墙。她先说方向再示范，让全班单练前两个动作。熟悉后再加入转身。原先跟不上的学生开始能跟完整段。\n\n老师把镜子留给之后练习，学生到时可借它检查位置。她发现，学习者还不知道看什么时就引入工具，有用的工具也可能使人分心。",
+      "questions": [
+        {
+          "prompt": "What happened when the teacher slowed down?",
+          "promptZh": "放慢后怎样？",
+          "options": [
+            "Confusion remained.",
+            "Everyone left.",
+            "The mirror broke.",
+            "Students changed rooms."
+          ],
+          "optionsZh": [
+            "困惑仍在。",
+            "所有人离开。",
+            "镜子碎了。",
+            "学生换房间。"
+          ],
+          "answer": 0,
+          "explanation": "第一段说明问题仍在。",
+          "tag": "reading"
+        },
+        {
+          "prompt": "What caused the student's difficulty?",
+          "promptZh": "学生难点是什么？",
+          "options": [
+            "The music volume.",
+            "Different viewing directions.",
+            "A missing shoe.",
+            "The length of the class."
+          ],
+          "optionsZh": [
+            "音乐音量。",
+            "观察方向不同。",
+            "丢了鞋。",
+            "课时长度。"
+          ],
+          "answer": 1,
+          "explanation": "第二段解释左右映射问题。",
+          "tag": "reading"
+        },
+        {
+          "prompt": "How did the teacher change the lesson?",
+          "promptZh": "老师怎样调整？",
+          "options": [
+            "She used only faster music.",
+            "She stopped naming directions.",
+            "She faced the same way and separated the movements.",
+            "She removed all practice."
+          ],
+          "optionsZh": [
+            "只用更快音乐。",
+            "不说方向。",
+            "同向示范并拆分动作。",
+            "取消所有练习。"
+          ],
+          "answer": 2,
+          "explanation": "第三段有具体步骤。",
+          "tag": "reading"
+        },
+        {
+          "prompt": "When would the mirror be used?",
+          "promptZh": "何时使用镜子？",
+          "options": [
+            "Only before class.",
+            "Never again.",
+            "Only during exams.",
+            "Later, to check positions."
+          ],
+          "optionsZh": [
+            "仅上课前。",
+            "再也不用。",
+            "只在考试。",
+            "稍后用来检查位置。"
+          ],
+          "answer": 3,
+          "explanation": "末段交代保留镜子的用途。",
+          "tag": "reading"
+        }
+      ]
+    },
+    "listening": {
+      "title": "Where to Stand for the Demonstration",
+      "level": "四级原创短篇 · 浏览器合成朗读",
+      "topic": "动作示范：从不同方向看同一个步骤",
+      "passage": "For this demonstration, stand beside me and face the window. Leave enough space to extend both arms without touching anyone. First watch my right hand, and then copy the movement. We will practise the first two steps before adding the turn. If you lose the sequence, wait for the next beginning. We will use the mirror only after everyone knows the directions.",
+      "passageZh": "这次示范请站我旁边，朝向窗户。留出足够空间展开双臂而不碰到人。先看我的右手，再模仿动作。加入转身前先练前两步。如果跟丢顺序，就等下一次开始。大家都熟悉方向后再用镜子。",
+      "questions": [
+        {
+          "prompt": "Which way should students face?",
+          "promptZh": "学生朝哪边？",
+          "options": [
+            "The window.",
+            "The door.",
+            "The back wall.",
+            "Each other."
+          ],
+          "optionsZh": [
+            "窗户。",
+            "门。",
+            "后墙。",
+            "彼此。"
+          ],
+          "answer": 0,
+          "explanation": "首句指定方向。",
+          "tag": "listeningChoice"
+        },
+        {
+          "prompt": "When is the turn introduced?",
+          "promptZh": "何时加入转身？",
+          "options": [
+            "Only next year.",
+            "After practising the first two steps.",
+            "Before any demonstration.",
+            "After leaving the room."
+          ],
+          "optionsZh": [
+            "仅明年。",
+            "练完前两步后。",
+            "示范前。",
+            "离开房间后。"
+          ],
+          "answer": 1,
+          "explanation": "第四句用before给出顺序。",
+          "tag": "listeningChoice"
+        }
+      ]
+    },
+    "sent": {
+      "text": "The mirror that stands near the door helps students check their positions.",
+      "main": "The mirror helps students check their positions.",
+      "mainZh": "镜子帮助学生检查位置。",
+      "translation": "门边的镜子帮助学生检查位置。",
+      "core": [
+        "mirror",
+        "helps",
+        "students"
+      ],
+      "keywords": [
+        "镜子",
+        "帮助",
+        "学生"
+      ],
+      "structure": "stands在定语从句内，helps是主句谓语。",
+      "grammar": [
+        "stands在定语从句内，helps是主句谓语。"
+      ],
+      "examTip": "阅读限时9分钟。接续2024年6月四级第一套听力第16—25题，订正时记录转折词和问题所问对象。https://eol.nju.edu.cn/cet4/papers/202406-1.html",
+      "level": "四级长难句",
+      "topic": "动作示范：从不同方向看同一个步骤"
+    },
+    "trans": [
+      {
+        "source": "老师和我们朝着同一方向。",
+        "answer": "The teacher faces the same direction as we do.",
+        "alternative": "The teacher is facing the same direction as us.",
+        "acceptedAnswers": [
+          "The teacher faces the same direction as we do.",
+          "The teacher is facing the same direction as us."
+        ],
+        "keywords": [
+          "teacher",
+          "same",
+          "direction"
+        ],
+        "grammar": "the same ... as",
+        "chunks": [
+          "the same direction",
+          "as we do"
+        ],
+        "level": "四级翻译",
+        "topic": "动作示范：从不同方向看同一个步骤"
+      },
+      {
+        "source": "熟悉前两步之后，我们再加入转身。",
+        "answer": "After we become familiar with the first two steps, we add the turn.",
+        "alternative": "We add the turn after learning the first two steps.",
+        "acceptedAnswers": [
+          "After we become familiar with the first two steps, we add the turn.",
+          "We add the turn after learning the first two steps."
+        ],
+        "keywords": [
+          "familiar",
+          "steps",
+          "turn"
+        ],
+        "grammar": "after引出先做的动作",
+        "chunks": [
+          "the first two steps",
+          "add the turn"
+        ],
+        "level": "四级翻译",
+        "topic": "动作示范：从不同方向看同一个步骤"
+      }
+    ]
+  },
+  "2026-11-25": {
+    "title": "数据判断：平均数背后是谁的变化",
+    "grammarTip": "阅读限时9分钟。2024年6月四级第一套阅读选词填空26—35题限时7分钟；长篇匹配36—45题限时12分钟，时间计入阅读模块。https://eol.nju.edu.cn/cet4/papers/202406-1.html",
+    "words": [
+      {
+        "word": "ambiguity",
+        "phonetic": "/.æmbi'gju:iti/",
+        "pos": "n.",
+        "meaning": "歧义",
+        "phrase": "the ambiguity",
+        "example": "Remove the ambiguity.",
+        "exampleZh": "消除歧义。"
+      },
+      {
+        "word": "obvious",
+        "phonetic": "/'ɒbviәs/",
+        "pos": "adj.",
+        "meaning": "明显的",
+        "phrase": "quite obvious",
+        "example": "The difference was quite obvious.",
+        "exampleZh": "差异很明显。"
+      },
+      {
+        "word": "explicit",
+        "phonetic": "/ik'splisit/",
+        "pos": "adj.",
+        "meaning": "明确的",
+        "phrase": "explicit instructions",
+        "example": "Give explicit instructions.",
+        "exampleZh": "给明确指令。"
+      },
+      {
+        "word": "implicit",
+        "phonetic": "/im'plisit/",
+        "pos": "adj.",
+        "meaning": "含蓄的；隐含的",
+        "phrase": "the implicit assumption",
+        "example": "We questioned the implicit assumption.",
+        "exampleZh": "我们质疑隐含假设。"
+      },
+      {
+        "word": "irrelevant",
+        "phonetic": "/i'relәvәnt/",
+        "pos": "adj.",
+        "meaning": "无关的",
+        "phrase": "irrelevant to the question",
+        "example": "That detail is irrelevant to the question.",
+        "exampleZh": "细节与问题无关。"
+      },
+      {
+        "word": "coherent",
+        "phonetic": "/kәu'hiәrәnt/",
+        "pos": "adj.",
+        "meaning": "连贯的",
+        "phrase": "a coherent paragraph",
+        "example": "Write a coherent paragraph.",
+        "exampleZh": "写连贯的段落。"
+      },
+      {
+        "word": "coherence",
+        "phonetic": "/kәu'hiәrәns/",
+        "pos": "n.",
+        "meaning": "连贯性",
+        "phrase": "the coherence",
+        "example": "Check the coherence of the report.",
+        "exampleZh": "检查报告连贯性。"
+      },
+      {
+        "word": "premise",
+        "phonetic": "/'premis/",
+        "pos": "n.",
+        "meaning": "前提",
+        "phrase": "the basic premise",
+        "example": "They examined the basic premise.",
+        "exampleZh": "他们检查基本前提。"
+      },
+      {
+        "word": "assumption",
+        "phonetic": "/ә'sʌmpʃәn/",
+        "pos": "n.",
+        "meaning": "假设",
+        "phrase": "the assumption",
+        "example": "Test the assumption.",
+        "exampleZh": "检验假设。"
+      },
+      {
+        "word": "deduce",
+        "phonetic": "/di'dju:s/",
+        "pos": "v.",
+        "meaning": "推断",
+        "phrase": "deduce the cause",
+        "example": "We can deduce the cause.",
+        "exampleZh": "我们能推断原因。"
+      },
+      {
+        "word": "deduction",
+        "phonetic": "/di'dʌkʃәn/",
+        "pos": "n.",
+        "meaning": "推论",
+        "phrase": "your deduction",
+        "example": "Explain your deduction.",
+        "exampleZh": "解释你的推论。"
+      },
+      {
+        "word": "inductive",
+        "phonetic": "/ɪnˈdʌktɪv/",
+        "pos": "adj.",
+        "meaning": "归纳的",
+        "phrase": "inductive reasoning",
+        "example": "They used inductive reasoning.",
+        "exampleZh": "他们使用归纳推理。"
+      }
+    ],
+    "additionalWords": [
+      {
+        "word": "distinction",
+        "phonetic": "/dis'tiŋkʃәn/",
+        "pos": "n.",
+        "meaning": "区别",
+        "phrase": "a clear distinction",
+        "example": "Make a clear distinction.",
+        "exampleZh": "作明确区分。"
+      },
+      {
+        "word": "identical",
+        "phonetic": "/ai'dentikәl/",
+        "pos": "adj.",
+        "meaning": "完全相同的",
+        "phrase": "almost identical",
+        "example": "The forms are almost identical.",
+        "exampleZh": "表格几乎完全一样。"
+      },
+      {
+        "word": "equivalent",
+        "phonetic": "/i'kwivәlәnt/",
+        "pos": "adj.",
+        "meaning": "等同的",
+        "phrase": "equivalent measures",
+        "example": "These are equivalent measures.",
+        "exampleZh": "这些是等同的测量。"
+      },
+      {
+        "word": "comparable",
+        "phonetic": "/'kɒmpәrәbl/",
+        "pos": "adj.",
+        "meaning": "可比较的",
+        "phrase": "comparable groups",
+        "example": "Choose comparable groups.",
+        "exampleZh": "选择可比较的组。"
+      },
+      {
+        "word": "disproportionate",
+        "phonetic": "/.disprә'pɒ:ʃәnit/",
+        "pos": "adj.",
+        "meaning": "不成比例的",
+        "phrase": "disproportionate harm",
+        "example": "The delay caused disproportionate harm.",
+        "exampleZh": "拖延造成不成比例的损害。"
+      },
+      {
+        "word": "ratio",
+        "phonetic": "/'reiʃәu/",
+        "pos": "n.",
+        "meaning": "比率",
+        "phrase": "the ratio",
+        "example": "Calculate the ratio.",
+        "exampleZh": "计算比率。"
+      },
+      {
+        "word": "fraction",
+        "phonetic": "/'frækʃәn/",
+        "pos": "n.",
+        "meaning": "分数；一部分",
+        "phrase": "a small fraction",
+        "example": "Only a small fraction replied.",
+        "exampleZh": "仅小部分回复。"
+      },
+      {
+        "word": "decimal",
+        "phonetic": "/'desimәl/",
+        "pos": "n.; adj.",
+        "meaning": "小数；十进制的",
+        "phrase": "a decimal number",
+        "example": "Write a decimal number.",
+        "exampleZh": "写一个小数。"
+      },
+      {
+        "word": "numerator",
+        "phonetic": "/ˈnjuːməreɪtə/",
+        "pos": "n.",
+        "meaning": "分子",
+        "phrase": "the numerator",
+        "example": "Check the numerator.",
+        "exampleZh": "检查分子。"
+      },
+      {
+        "word": "denominator",
+        "phonetic": "/dɪˈnɒmɪneɪtə/",
+        "pos": "n.",
+        "meaning": "分母",
+        "phrase": "the denominator",
+        "example": "Keep the denominator unchanged.",
+        "exampleZh": "保持分母不变。"
+      }
+    ],
+    "grammar": [
+      {
+        "prompt": "The figure that appears on the poster ___ an average.",
+        "promptZh": "海报上的数字是平均值。",
+        "options": [
+          "being",
+          "is",
+          "are",
+          "have"
+        ],
+        "optionsZh": [
+          "分词",
+          "是单数",
+          "是复数",
+          "有"
+        ],
+        "answer": 1,
+        "explanation": "figure单数，appears在定语从句中。",
+        "tag": "grammar"
+      },
+      {
+        "prompt": "Some students ___ still waiting.",
+        "promptZh": "有些学生仍在等。",
+        "options": [
+          "has",
+          "be",
+          "are",
+          "is"
+        ],
+        "optionsZh": [
+          "有",
+          "原形",
+          "是复数",
+          "是单数"
+        ],
+        "answer": 2,
+        "explanation": "复数主语搭配are waiting。",
+        "tag": "grammar"
+      },
+      {
+        "prompt": "The report would be clearer if it ___ the groups separately.",
+        "promptZh": "分组展示会更清楚。",
+        "options": [
+          "shows",
+          "showing",
+          "to show",
+          "showed"
+        ],
+        "optionsZh": [
+          "三单",
+          "分词",
+          "不定式",
+          "展示过去式"
+        ],
+        "answer": 3,
+        "explanation": "与would呼应的假设条件用过去式。",
+        "tag": "grammar"
+      },
+      {
+        "prompt": "The representative asked staff ___ unfinished bookings.",
+        "promptZh": "代表请员工纳入未完成预约。",
+        "options": [
+          "to include",
+          "include",
+          "included",
+          "includes"
+        ],
+        "optionsZh": [
+          "纳入",
+          "原形",
+          "过去式",
+          "三单"
+        ],
+        "answer": 0,
+        "explanation": "ask someone to do。",
+        "tag": "grammar"
+      },
+      {
+        "prompt": "We need to know how long students ___.",
+        "promptZh": "我们要知道学生已经等了多久。",
+        "options": [
+          "to waiting",
+          "have waited",
+          "has waited",
+          "waiting"
+        ],
+        "optionsZh": [
+          "错误形式",
+          "已等待",
+          "单数形式",
+          "分词"
+        ],
+        "answer": 1,
+        "explanation": "复数主语用have waited。",
+        "tag": "grammar"
+      },
+      {
+        "prompt": "A smaller average does not ___ everyone waited less.",
+        "promptZh": "平均更小不表示每人都少等。",
+        "options": [
+          "meaning",
+          "meant",
+          "mean",
+          "means"
+        ],
+        "optionsZh": [
+          "分词",
+          "过去式",
+          "意味着",
+          "三单"
+        ],
+        "answer": 2,
+        "explanation": "does not后用动词原形。",
+        "tag": "grammar"
+      }
+    ],
+    "reading": {
+      "title": "The Average That Hid a Long Wait",
+      "titleZh": "被平均数藏起来的漫长等待",
+      "level": "四级原创限时阅读",
+      "topic": "数据判断：平均数背后是谁的变化",
+      "passage": "A student office announced that its new booking system had reduced the average wait for an appointment. The figure fell from six days to four. The office displayed it on a poster, and most visitors took it as evidence that the service had improved for everyone.\n\nWhen a student representative examined the records, she found a different pattern. Many simple requests were now handled within a day. Students who needed a longer meeting, however, were waiting almost two weeks. The new system had made one kind of appointment much quicker while leaving the other kind slow. Putting the two groups together hid that difference.\n\nThe representative did not ask the office to remove the average. She asked it to publish waiting times for each type of appointment alongside the total. Staff also counted how many students were still waiting, since unfinished bookings had been left out of the original calculation. The new report gave visitors a more useful idea of what to expect. It also helped staff decide where extra meeting time would make the greatest difference.",
+      "passageZh": "学生事务办公室宣布，新预约系统把平均等待从六天降到四天。办公室在海报上展示数字，多数访客将其视为服务对所有人都改善的证据。\n\n学生代表查看记录，发现了另一种情况。许多简单事务如今一天内就能处理，但需要长时间面谈的学生几乎要等两周。新系统加快了一类预约，另一类仍很慢。把两组放在一起掩盖了差异。\n\n代表没要求删掉平均数，而是要求在总体数字旁发布各类预约等待时间。工作人员还统计了仍在等的学生，因为最初计算漏掉了未完成的预约。新报告让访客更能判断该等多久，也帮工作人员决定在哪类面谈上增加时间最有用。",
+      "questions": [
+        {
+          "prompt": "What did many visitors assume?",
+          "promptZh": "许多访客作了什么假设？",
+          "options": [
+            "The office charged more.",
+            "Everyone's wait had improved.",
+            "No appointments remained.",
+            "All staff had left."
+          ],
+          "optionsZh": [
+            "收费增加。",
+            "每个人等待都改善。",
+            "无预约待办。",
+            "员工离开了。"
+          ],
+          "answer": 1,
+          "explanation": "海报使人把平均改善推广到每个人。",
+          "tag": "reading"
+        },
+        {
+          "prompt": "Which requests stayed slow?",
+          "promptZh": "哪类仍慢？",
+          "options": [
+            "All one-day requests.",
+            "Cancelled events.",
+            "Requests needing longer meetings.",
+            "Simple requests."
+          ],
+          "optionsZh": [
+            "一天内事务。",
+            "取消的活动。",
+            "需要长面谈的事务。",
+            "简单事务。"
+          ],
+          "answer": 2,
+          "explanation": "第二段直接对比两类。",
+          "tag": "reading"
+        },
+        {
+          "prompt": "What additional group should the report include?",
+          "promptZh": "报告还要纳入哪组？",
+          "options": [
+            "Only students already served.",
+            "Teachers on holiday.",
+            "Visitors to another office.",
+            "Students still waiting."
+          ],
+          "optionsZh": [
+            "仅已服务学生。",
+            "度假的老师。",
+            "别处访客。",
+            "仍在等待的学生。"
+          ],
+          "answer": 3,
+          "explanation": "未完成预约原先被排除。",
+          "tag": "reading"
+        },
+        {
+          "prompt": "What is the main value of the revised report?",
+          "promptZh": "改进报告主要价值是什么？",
+          "options": [
+            "It shows differences useful for expectations and staffing.",
+            "It guarantees same-day service.",
+            "It removes all numbers.",
+            "It makes long meetings unnecessary."
+          ],
+          "optionsZh": [
+            "显示有助预期和人员安排的差异。",
+            "保证当天办。",
+            "去掉所有数字。",
+            "使长面谈不必要。"
+          ],
+          "answer": 0,
+          "explanation": "结尾给出两项用途。",
+          "tag": "reading"
+        }
+      ]
+    },
+    "listening": {
+      "title": "Keep the Whole List",
+      "level": "四级原创短篇 · 浏览器合成朗读",
+      "topic": "数据判断：平均数背后是谁的变化",
+      "passage": "Please keep every booking on the list until Friday afternoon. Use a separate column to show whether the meeting has happened. Do not delete students who are still waiting for an appointment. Mark short requests and longer meetings with different letters. At the meeting, we will compare waiting times within each group. Bring the original list as well as your summary.",
+      "passageZh": "请把每笔预约都保留在名单上到周五下午。另用一栏标明面谈是否已经进行。不要删除仍在等待预约的学生。用不同字母标注短事务和长面谈。开会时比较每组内部的等待时间。摘要和原始名单都带来。",
+      "questions": [
+        {
+          "prompt": "How should completed meetings be marked?",
+          "promptZh": "已完成面谈如何标记？",
+          "options": [
+            "By changing the date.",
+            "In a separate column.",
+            "By removing every name.",
+            "On a different calendar only."
+          ],
+          "optionsZh": [
+            "改日期。",
+            "在单独栏。",
+            "删所有姓名。",
+            "只写另一日历。"
+          ],
+          "answer": 1,
+          "explanation": "第二句明确方法。",
+          "tag": "listeningChoice"
+        },
+        {
+          "prompt": "What should be brought to the meeting?",
+          "promptZh": "开会带什么？",
+          "options": [
+            "Only the longest request.",
+            "No records.",
+            "Both the original list and summary.",
+            "Only the poster."
+          ],
+          "optionsZh": [
+            "仅最长事务。",
+            "不带记录。",
+            "原名单和摘要。",
+            "仅海报。"
+          ],
+          "answer": 2,
+          "explanation": "as well as表示两者都带。",
+          "tag": "listeningChoice"
+        }
+      ]
+    },
+    "sent": {
+      "text": "Students whose requests require longer meetings still face a lengthy wait.",
+      "main": "Students still face a lengthy wait.",
+      "mainZh": "学生仍面临漫长等待。",
+      "translation": "事务需要较长面谈的学生仍面临漫长等待。",
+      "core": [
+        "Students",
+        "face",
+        "wait"
+      ],
+      "keywords": [
+        "学生",
+        "面临",
+        "等待"
+      ],
+      "structure": "whose引导定语从句，require在从句中，face为主句谓语。",
+      "grammar": [
+        "whose引导定语从句，require在从句中，face为主句谓语。"
+      ],
+      "examTip": "阅读限时9分钟。2024年6月四级第一套阅读选词填空26—35题限时7分钟；长篇匹配36—45题限时12分钟，时间计入阅读模块。https://eol.nju.edu.cn/cet4/papers/202406-1.html",
+      "level": "四级长难句",
+      "topic": "数据判断：平均数背后是谁的变化"
+    },
+    "trans": [
+      {
+        "source": "我们应该分别比较两组的等待时间。",
+        "answer": "We should compare the waiting times of the two groups separately.",
+        "alternative": "We should compare each group's waiting time separately.",
+        "acceptedAnswers": [
+          "We should compare the waiting times of the two groups separately.",
+          "We should compare each group's waiting time separately."
+        ],
+        "keywords": [
+          "compare",
+          "waiting times",
+          "separately"
+        ],
+        "grammar": "should后用原形",
+        "chunks": [
+          "the two groups",
+          "separately"
+        ],
+        "level": "四级翻译",
+        "topic": "数据判断：平均数背后是谁的变化"
+      },
+      {
+        "source": "仍在等待的学生也必须计入。",
+        "answer": "Students who are still waiting must also be included.",
+        "alternative": "We must also include students who are still waiting.",
+        "acceptedAnswers": [
+          "Students who are still waiting must also be included.",
+          "We must also include students who are still waiting."
+        ],
+        "keywords": [
+          "students",
+          "waiting",
+          "included"
+        ],
+        "grammar": "must be加过去分词",
+        "chunks": [
+          "still waiting",
+          "must also be included"
+        ],
+        "level": "四级翻译",
+        "topic": "数据判断：平均数背后是谁的变化"
+      }
+    ]
   }
 }
