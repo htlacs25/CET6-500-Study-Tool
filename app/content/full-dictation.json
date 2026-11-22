@@ -2427,5 +2427,35 @@
       "text": "Bring the original list as well as your summary.",
       "zh": "摘要和原始名单都带来。"
     }
+  ],
+  "2026-11-26": [
+    {
+      "text": "Please bring both versions of the museum label to our meeting.",
+      "zh": "请把博物馆说明的两个版本都带到会议上。"
+    },
+    {
+      "text": "Underline statements supported by the note, and circle those based on guesses.",
+      "zh": "给便条支持的说法画下划线，把基于猜测的说法圈出来。"
+    },
+    {
+      "text": "We will discuss the uncertain details before printing anything.",
+      "zh": "我们会先讨论不确定的细节，再打印材料。"
+    },
+    {
+      "text": "The photograph is already clear enough, so leave it unchanged.",
+      "zh": "照片已经足够清晰，因此保持原样。"
+    },
+    {
+      "text": "Send the revised wording to the family for comments by Thursday.",
+      "zh": "请在周四之前把修改后的文字发给那家人征求意见。"
+    },
+    {
+      "text": "Their comments may help, but we still need evidence for each claim.",
+      "zh": "他们的意见可能有帮助，但每项说法仍需要证据。"
+    },
+    {
+      "text": "Keep the original label in our records as well.",
+      "zh": "也请把原说明保存在我们的记录中。"
+    }
   ]
 }

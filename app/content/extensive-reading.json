@@ -6178,5 +6178,79 @@
     "speakingPrompt": "In 30–60 seconds explain the reason for leaving and two signs of the household's sadness.",
     "speakingPromptZh": "用30—60秒说明离开的原因，并举出两个体现家中悲伤气氛的细节。",
     "sourceExcerptSha256": "77f000adbdf3f75d3a2c088d2373d7badae5e72711691c78efa585589c35f26e"
+  },
+  {
+    "date": "2026-11-26",
+    "title": "A Return Home and a New Helper",
+    "titleZh": "回到家与新帮手",
+    "author": "Anna Sewell",
+    "work": "Black Beauty",
+    "chapter": "Part I, Chapter 17 — John Manly's Talk",
+    "sourceUrl": "https://www.gutenberg.org/files/271/271-h/271-h.htm",
+    "sourceType": "public-domain excerpt",
+    "sourceVerifiedOn": "2026-11-15",
+    "rightsNote": "英文为公版名著连续原文。中文翻译、题目、解析及听说任务为配套内容。",
+    "sourceNote": "Original downloaded 2026-11-15 from Project Gutenberg. Continuous excerpt compared with that retained source on 2026-11-23; live site returned HTTP 503.",
+    "category": "公版名著原文",
+    "text": "The rest of our journey was very easy, and a little after sunset we reached the house of my master's friend. We were taken into a clean, snug stable; there was a kind coachman, who made us very comfortable, and who seemed to think a good deal of James when he heard about the fire. “There is one thing quite clear, young man,” he said, “your horses know who they can trust; it is one of the hardest things in the world to get horses out of a stable when there is either fire or flood. I don't know why they won't come out, but they won't—not one in twenty.” We stopped two or three days at this place and then returned home. All went well on the journey; we were glad to be in our own stable again, and John was equally glad to see us. Before he and James left us for the night James said, “I wonder who is coming in my place.” “Little Joe Green at the lodge,” said John. “Little Joe Green! why, he's a child!”",
+    "textZh": "接下来的旅程很顺利，太阳落山后不久，我们就到了主人朋友的家。我们被带进一间干净舒适的马厩；那里有一位和善的马车夫，把我们照料得很舒服。他听说火灾的事后，似乎十分看重詹姆斯。他说：“年轻人，有一点很清楚，你的马知道谁值得信任。遇到火灾或洪水时，把马从马厩里带出来，是世上最困难的事情之一。我不知道它们为什么不肯出来，但它们就是不肯——二十匹里也难有一匹。”我们在那里住了两三天，随后回家。一路顺利，我们很高兴又回到了自己的马厩，约翰见到我们也同样高兴。那天晚上，约翰和詹姆斯离开我们之前，詹姆斯说：“不知道谁会来接替我的位置。”约翰说：“门房那里的小乔·格林。”“小乔·格林！哎呀，他还是个孩子呢！”",
+    "keyPhrases": [
+      {
+        "en": "think a good deal of",
+        "zh": "很看重；很尊重"
+      },
+      {
+        "en": "be glad to see",
+        "zh": "很高兴见到"
+      },
+      {
+        "en": "in my place",
+        "zh": "接替我的位置"
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "What did the coachman believe the horses knew?",
+        "promptZh": "马车夫认为马知道什么？",
+        "options": [
+          "Which road was the shortest.",
+          "Who owned every stable.",
+          "Whom they could trust.",
+          "How to put out every fire."
+        ],
+        "optionsZh": [
+          "哪条路最短。",
+          "谁拥有每间马厩。",
+          "谁值得它们信任。",
+          "如何扑灭每场火灾。"
+        ],
+        "answer": 2,
+        "explanation": "马车夫明确说your horses know who they can trust；后文的困难说明这种信任的价值。",
+        "tag": "extensive"
+      },
+      {
+        "prompt": "How did James react to Joe being named as his replacement?",
+        "promptZh": "听说乔会接替自己，詹姆斯作何反应？",
+        "options": [
+          "He said Joe was already an expert.",
+          "He refused to return home.",
+          "He asked the coachman to leave.",
+          "He was surprised at Joe's young age."
+        ],
+        "optionsZh": [
+          "他说乔已是专家。",
+          "他拒绝回家。",
+          "他要求马车夫离开。",
+          "他惊讶于乔年纪小。"
+        ],
+        "answer": 3,
+        "explanation": "结尾的why, he's a child表达惊讶；节选并未说明他拒绝安排。",
+        "tag": "extensive"
+      }
+    ],
+    "listeningTip": "先盲听抓住叙述者的态度，再带文查词。选三组短句做影子跟读，最后合上原文复述。可调速、暂停、继续或停止合成朗读。",
+    "speakingPrompt": "In 30–60 seconds, explain why the coachman respected James, how the horses felt on returning home, and what surprised James.",
+    "speakingPromptZh": "用30—60秒说明马车夫为何尊重詹姆斯、马回家后的感受，以及什么让詹姆斯惊讶。",
+    "sourceExcerptSha256": "3b0e7e612c3c6f022faafcfc7b7ee4e208b9897c2d900b6afb15b4067dca716b"
   }
 ]

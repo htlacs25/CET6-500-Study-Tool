@@ -35815,5 +35815,326 @@
         "topic": "数据判断：平均数背后是谁的变化"
       }
     ]
+  },
+  "2026-11-26": {
+    "title": "周复盘：文物说明中的事实与推断",
+    "grammarTip": "周复盘不新增课程词：40词，两种默写各20题。核心阅读限时9分钟；接续2024年6月四级第一套仔细阅读第46—50题，限时10分钟，纳入阅读模块。真题来源：https://eol.nju.edu.cn/cet4/papers/202406-1.html 。订正时分别标出原文证据和自己的推断。",
+    "words": [],
+    "additionalWords": [],
+    "grammar": [
+      {
+        "prompt": "The note that lists several journeys ___ useful evidence.",
+        "promptZh": "那张列出几次旅程的便条是有用的证据。",
+        "options": [
+          "being",
+          "have",
+          "is",
+          "are"
+        ],
+        "optionsZh": [
+          "是（分词形式）",
+          "有",
+          "是（单数）",
+          "是（复数）"
+        ],
+        "answer": 2,
+        "explanation": "主语是单数note；lists属于that引导的定语从句，主句仍需is。",
+        "tag": "grammar"
+      },
+      {
+        "prompt": "The details that the guide mentioned ___ uncertain.",
+        "promptZh": "导游提到的那些细节尚不确定。",
+        "options": [
+          "is",
+          "be",
+          "have",
+          "are"
+        ],
+        "optionsZh": [
+          "是（单数）",
+          "是（原形）",
+          "有",
+          "是（复数）"
+        ],
+        "answer": 3,
+        "explanation": "主语details为复数；uncertain是形容词，需要系动词are。",
+        "tag": "grammar"
+      },
+      {
+        "prompt": "Choose the correct sentence.",
+        "promptZh": "选择拼写和语法均正确的句子。",
+        "options": [
+          "I think the label needs more evidence.",
+          "I thing the label needs more evidence.",
+          "I think the label need more evidence.",
+          "I thinking the label needs more evidence."
+        ],
+        "optionsZh": [
+          "我认为说明需要更多证据。",
+          "把think错写为thing的句子。",
+          "主谓不一致的句子。",
+          "主句缺少正确谓语的句子。"
+        ],
+        "answer": 0,
+        "explanation": "think是动词“认为”；thing是名词“事物”。单数label后用needs。",
+        "tag": "grammar"
+      },
+      {
+        "prompt": "We hope to ___ the wording before Thursday.",
+        "promptZh": "我们希望周四之前改进措辞。",
+        "options": [
+          "improving",
+          "improve",
+          "imporve",
+          "improved"
+        ],
+        "optionsZh": [
+          "现在分词或动名词",
+          "改进",
+          "错误拼写",
+          "过去式或过去分词"
+        ],
+        "answer": 1,
+        "explanation": "hope to后接动词原形，注意improve的字母顺序。",
+        "tag": "grammar"
+      },
+      {
+        "prompt": "Volunteers check the display ___.",
+        "promptZh": "志愿者每天检查展览。",
+        "options": [
+          "every days",
+          "each days",
+          "every day",
+          "everyday"
+        ],
+        "optionsZh": [
+          "错误搭配",
+          "错误搭配",
+          "每天",
+          "日常的"
+        ],
+        "answer": 2,
+        "explanation": "every day是表示频率的短语；everyday是形容词，通常用于名词前。",
+        "tag": "grammar"
+      },
+      {
+        "prompt": "The original label should ___ in the records.",
+        "promptZh": "原说明应该保存在记录中。",
+        "options": [
+          "keep",
+          "be keep",
+          "kept",
+          "be kept"
+        ],
+        "optionsZh": [
+          "保存（原形）",
+          "错误被动形式",
+          "单独的过去分词",
+          "被保存"
+        ],
+        "answer": 3,
+        "explanation": "label是被保存的对象；情态动词被动结构为should be kept。",
+        "tag": "grammar"
+      }
+    ],
+    "reading": {
+      "title": "A Label with Room for Doubt",
+      "titleZh": "一张允许存疑的展品说明",
+      "level": "四级原创限时阅读",
+      "topic": "周复盘：文物说明中的事实与推断",
+      "passage": "A small museum received a wooden box from a local family. A note inside named a railway worker and listed several journeys. The first label described the box as a gift that the worker had carried on every trip. It was an attractive story, but a student volunteer asked which parts the museum could actually support.\n\nThe note established a connection with the worker. It did not say who had made the box, whether it was a gift, or how often it had travelled. Scratches on the wood suggested use, but they could not reveal exactly when or where the damage had occurred. A family member remembered seeing the box at home, although she had never heard the railway story.\n\nThe museum kept the worker's name and the recorded journeys on a revised label. It also stated that the box's exact purpose was uncertain. Visitors could compare a photograph of the note with the description and offer further information. Some staff worried that this approach would make the exhibit less interesting. Instead, the questions encouraged visitors to look more closely. Admitting a gap in knowledge gave them a reason to investigate, rather than a finished story to accept.",
+      "passageZh": "一家小博物馆收到当地一个家庭捐赠的木盒。盒内一张便条写着一名铁路工人的姓名，并列出几次旅程。最初的说明称，这个盒子是一件礼物，那位工人每次旅行都会带着它。这是个动人的故事，但一名学生志愿者询问：博物馆究竟能为其中哪些内容提供证据？\n\n便条证明盒子与这位工人有关，却没有说是谁制作了盒子、它是否是礼物，也没有说它旅行过多少次。木头上的划痕表明它曾被使用，却无法揭示损伤究竟发生于何时何地。一位家人记得在家里见过盒子，但从没听过那个铁路故事。\n\n博物馆在修改后的说明中保留了工人的名字和有记录的旅程，也说明盒子的确切用途尚不确定。参观者可以把便条照片和说明进行比较，并提供更多信息。一些员工担心这样会让展品失去趣味。相反，这些疑问鼓励参观者更仔细地观察。承认知识中的空白，给了他们调查的理由，而不是一个只需接受的现成故事。",
+      "questions": [
+        {
+          "prompt": "What did the student volunteer question?",
+          "promptZh": "学生志愿者质疑的是什么？",
+          "options": [
+            "Why the family had moved away.",
+            "How much the museum charged.",
+            "Which claims had supporting evidence.",
+            "Whether the box should be painted."
+          ],
+          "optionsZh": [
+            "这家人为何搬走。",
+            "博物馆收多少钱。",
+            "哪些说法有证据支持。",
+            "是否应给盒子涂漆。"
+          ],
+          "answer": 2,
+          "explanation": "第一段最后一句的关键是which parts和support，质疑的是说明的证据基础。",
+          "tag": "reading"
+        },
+        {
+          "prompt": "What could the scratches show?",
+          "promptZh": "划痕能够说明什么？",
+          "options": [
+            "The exact date of each journey.",
+            "The identity of its maker.",
+            "That it was a birthday gift.",
+            "The box had been used."
+          ],
+          "optionsZh": [
+            "每次旅行的准确日期。",
+            "制作者的身份。",
+            "它是生日礼物。",
+            "盒子曾被使用。"
+          ],
+          "answer": 3,
+          "explanation": "第二段区分了可以合理推断的使用痕迹与无法确定的时间地点。",
+          "tag": "reading"
+        },
+        {
+          "prompt": "Why was a photograph of the note displayed?",
+          "promptZh": "为什么要展示便条照片？",
+          "options": [
+            "To let visitors examine evidence and contribute information.",
+            "To replace the worker's name.",
+            "To prove that all earlier claims were true.",
+            "To show the box had never travelled."
+          ],
+          "optionsZh": [
+            "让参观者查看证据并补充信息。",
+            "代替工人的名字。",
+            "证明原先说法全都正确。",
+            "证明盒子从未旅行。"
+          ],
+          "answer": 0,
+          "explanation": "第三段明确写出compare与offer further information两个目的。",
+          "tag": "reading"
+        },
+        {
+          "prompt": "What is the main lesson of the passage?",
+          "promptZh": "本文主要说明什么？",
+          "options": [
+            "Physical objects never provide useful evidence.",
+            "Openly stating uncertainty can encourage investigation.",
+            "An interesting label needs a complete invented story.",
+            "Family memories always settle historical questions."
+          ],
+          "optionsZh": [
+            "实物从不提供有用证据。",
+            "公开说明不确定之处能鼓励探究。",
+            "有趣的说明需要一个完整的虚构故事。",
+            "家庭记忆总能解决历史问题。"
+          ],
+          "answer": 1,
+          "explanation": "末两句点明承认知识空白的积极作用；其他选项都将原意绝对化或反转。",
+          "tag": "reading"
+        }
+      ]
+    },
+    "listening": {
+      "title": "Check the Two Versions",
+      "level": "四级原创短篇 · 浏览器合成朗读",
+      "topic": "周复盘：文物说明中的事实与推断",
+      "passage": "Please bring both versions of the museum label to our meeting. Underline statements supported by the note, and circle those based on guesses. We will discuss the uncertain details before printing anything. The photograph is already clear enough, so leave it unchanged. Send the revised wording to the family for comments by Thursday. Their comments may help, but we still need evidence for each claim. Keep the original label in our records as well.",
+      "passageZh": "请把博物馆说明的两个版本都带到会议上。给便条支持的说法画下划线，把基于猜测的说法圈出来。我们会先讨论不确定的细节，再打印材料。照片已经足够清晰，因此保持原样。请在周四之前把修改后的文字发给那家人征求意见。他们的意见可能有帮助，但每项说法仍需要证据。也请把原说明保存在我们的记录中。",
+      "questions": [
+        {
+          "prompt": "How should guesses be marked?",
+          "promptZh": "应如何标记猜测性说法？",
+          "options": [
+            "By deleting both versions.",
+            "By changing the photograph.",
+            "By circling them.",
+            "By underlining them."
+          ],
+          "optionsZh": [
+            "删除两个版本。",
+            "修改照片。",
+            "把它们圈出来。",
+            "给它们画下划线。"
+          ],
+          "answer": 2,
+          "explanation": "第二段将underline对应证据支持的说法，将circle对应猜测，注意区分。",
+          "tag": "listeningChoice"
+        },
+        {
+          "prompt": "What should happen before the new label is printed?",
+          "promptZh": "打印新说明之前应做什么？",
+          "options": [
+            "Replace the clear photograph.",
+            "Throw away the original label.",
+            "Treat every family comment as proven.",
+            "Discuss the uncertain details."
+          ],
+          "optionsZh": [
+            "替换清晰的照片。",
+            "扔掉原说明。",
+            "将家人的每条意见视为已证实。",
+            "讨论不确定的细节。"
+          ],
+          "answer": 3,
+          "explanation": "第三段直接给出先后顺序；家人的意见也需要证据核实。",
+          "tag": "listeningChoice"
+        }
+      ]
+    },
+    "sent": {
+      "text": "The label that the volunteer questioned was revised after the staff examined the note.",
+      "main": "The label was revised.",
+      "mainZh": "说明被修改了。",
+      "translation": "员工查看便条后，志愿者质疑的那张说明被修改了。",
+      "core": [
+        "label",
+        "was revised"
+      ],
+      "keywords": [
+        "说明",
+        "被修改"
+      ],
+      "structure": "that the volunteer questioned是修饰label的定语从句；after引导时间状语从句。questioned和examined均非主句谓语，主句谓语为was revised。",
+      "grammar": [
+        "that the volunteer questioned是修饰label的定语从句；after引导时间状语从句。questioned和examined均非主句谓语，主句谓语为was revised。"
+      ],
+      "examTip": "周复盘不新增课程词：40词，两种默写各20题。核心阅读限时9分钟；接续2024年6月四级第一套仔细阅读第46—50题，限时10分钟，纳入阅读模块。真题来源：https://eol.nju.edu.cn/cet4/papers/202406-1.html 。订正时分别标出原文证据和自己的推断。",
+      "level": "四级长难句",
+      "topic": "周复盘：文物说明中的事实与推断"
+    },
+    "trans": [
+      {
+        "source": "我们每天检查说明，以便改进措辞。",
+        "answer": "We check the label every day to improve its wording.",
+        "alternative": "Every day, we check the label in order to improve its wording.",
+        "acceptedAnswers": [
+          "We check the label every day to improve its wording.",
+          "Every day, we check the label in order to improve its wording."
+        ],
+        "keywords": [
+          "check",
+          "every day",
+          "improve"
+        ],
+        "grammar": "every day作时间状语；to improve表示目的。",
+        "chunks": [
+          "check the label",
+          "every day",
+          "improve its wording"
+        ],
+        "level": "四级翻译",
+        "topic": "周复盘：文物说明中的事实与推断"
+      },
+      {
+        "source": "没有证据支持的细节仍然不确定。",
+        "answer": "Details that are not supported by evidence remain uncertain.",
+        "alternative": "Details without supporting evidence are still uncertain.",
+        "acceptedAnswers": [
+          "Details that are not supported by evidence remain uncertain.",
+          "Details without supporting evidence are still uncertain."
+        ],
+        "keywords": [
+          "details",
+          "evidence",
+          "uncertain"
+        ],
+        "grammar": "复数主语details；uncertain前需要remain或are。",
+        "chunks": [
+          "supported by evidence",
+          "remain uncertain"
+        ],
+        "level": "四级翻译",
+        "topic": "周复盘：文物说明中的事实与推断"
+      }
+    ]
   }
 }
