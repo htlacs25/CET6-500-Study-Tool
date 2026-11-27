@@ -2457,5 +2457,109 @@
       "text": "Keep the original label in our records as well.",
       "zh": "也请把原说明保存在我们的记录中。"
     }
+  ],
+  "2026-11-27": [
+    {
+      "text": "The exhibition will still take place this Saturday.",
+      "zh": "展览仍将在本周六举行。"
+    },
+    {
+      "text": "Please order only fifty posters in the first batch.",
+      "zh": "第一批请只订五十张海报。"
+    },
+    {
+      "text": "Pay the printer on Tuesday and keep the receipt.",
+      "zh": "周二向印刷商付款，并保留收据。"
+    },
+    {
+      "text": "The room payment can wait until Monday after the exhibition.",
+      "zh": "场地费可以等到展览后的周一支付。"
+    },
+    {
+      "text": "Record ticket reservations separately from payments already received.",
+      "zh": "将门票预订单独记录，与已收款项分开。"
+    },
+    {
+      "text": "Tell me on Thursday whether we can afford another batch.",
+      "zh": "周四告诉我，我们是否有钱再印一批。"
+    }
+  ],
+  "2026-11-28": [
+    {
+      "text": "Please check the shared storeroom before placing another camera order.",
+      "zh": "再次订购相机前，请先查看共用储物间。"
+    },
+    {
+      "text": "The delivery photograph shows the side entrance, not our main desk.",
+      "zh": "配送照片显示的是侧门，而非我们的主服务台。"
+    },
+    {
+      "text": "Ask the other department whether anyone moved the box indoors.",
+      "zh": "询问另一个系，是否有人把箱子搬进室内。"
+    },
+    {
+      "text": "If you find it, record the name of the person holding it.",
+      "zh": "如果找到了，记下保管箱子的人名。"
+    },
+    {
+      "text": "For future orders, give the courier the staffed desk's telephone number.",
+      "zh": "今后订货时，给快递员有人值守的服务台电话。"
+    },
+    {
+      "text": "Keep the original tracking record even after the camera is found.",
+      "zh": "即使找到相机，也保留原始物流记录。"
+    }
+  ],
+  "2026-11-29": [
+    {
+      "text": "A visitor will need the side entrance for tonight's meeting.",
+      "zh": "今晚的会议有位访客需要使用侧门。"
+    },
+    {
+      "text": "Please meet her there at six fifteen and record her arrival.",
+      "zh": "请六点十五分在那里接她，并登记到达。"
+    },
+    {
+      "text": "The main desk will keep the full attendance list.",
+      "zh": "主服务台保存完整出席名单。"
+    },
+    {
+      "text": "Use the same departure check when she leaves the building.",
+      "zh": "她离开时使用相同的离场核查。"
+    },
+    {
+      "text": "If the meeting runs late, tell the colleague closing the centre.",
+      "zh": "如果会议延时，请告知负责关闭中心的同事。"
+    },
+    {
+      "text": "Do not leave the side door open without a staff member present.",
+      "zh": "没有工作人员在场时，不要让侧门敞开。"
+    }
+  ],
+  "2026-11-30": [
+    {
+      "text": "Please visit the study room before we publish the closure notice.",
+      "zh": "发布关闭消息前，请先去自习室查看。"
+    },
+    {
+      "text": "Photograph the whole page, including the line at the bottom.",
+      "zh": "拍下整张告示，包括最底下那一行。"
+    },
+    {
+      "text": "Check the reopening date with the staff member responsible for repairs.",
+      "zh": "向负责维修的工作人员核实重新开放日期。"
+    },
+    {
+      "text": "We can protect the sender's identity while checking the claim.",
+      "zh": "我们可以在核查说法的同时保护发信者身份。"
+    },
+    {
+      "text": "Do not guess why the original image left out part of the notice.",
+      "zh": "不要猜测原图为何漏掉部分告示。"
+    },
+    {
+      "text": "Keep both versions so that we can explain the correction clearly.",
+      "zh": "保留两个版本，以便清楚说明更正。"
+    }
   ]
 }

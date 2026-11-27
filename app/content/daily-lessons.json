@@ -36136,5 +36136,2094 @@
         "topic": "周复盘：文物说明中的事实与推断"
       }
     ]
+  },
+  "2026-11-27": {
+    "title": "预算阅读：总额够用为什么仍会缺钱",
+    "grammarTip": "核心阅读限时9分钟。接续2024年6月四级第一套仔细阅读第51—55题，限时10分钟，纳入阅读模块。来源：https://eol.nju.edu.cn/cet4/papers/202406-1.html 。重点区分总量与发生时间，不把推断当成原文事实。",
+    "words": [
+      {
+        "word": "allowance",
+        "phonetic": "/ә'lauәns/",
+        "pos": "n.",
+        "meaning": "津贴；零用钱",
+        "phrase": "her monthly allowance",
+        "example": "She saved her monthly allowance.",
+        "exampleZh": "她存下每月的零用钱。"
+      },
+      {
+        "word": "overtime",
+        "phonetic": "/'әuvәtaim/",
+        "pos": "n.; adv.",
+        "meaning": "加班；加班地",
+        "phrase": "overtime",
+        "example": "He worked overtime on Friday.",
+        "exampleZh": "他周五加班了。"
+      },
+      {
+        "word": "taxpayer",
+        "phonetic": "/'tækspeiә/",
+        "pos": "n.",
+        "meaning": "纳税人",
+        "phrase": "taxpayer costs",
+        "example": "The report explains taxpayer costs.",
+        "exampleZh": "报告解释了纳税人承担的成本。"
+      },
+      {
+        "word": "deficit",
+        "phonetic": "/'defisit/",
+        "pos": "n.",
+        "meaning": "赤字；不足",
+        "phrase": "a small deficit",
+        "example": "The club reported a small deficit.",
+        "exampleZh": "俱乐部报告了小额赤字。"
+      },
+      {
+        "word": "surplus",
+        "phonetic": "/'sә:plәs/",
+        "pos": "n.; adj.",
+        "meaning": "盈余；多余的",
+        "phrase": "a small surplus",
+        "example": "They kept a small surplus for repairs.",
+        "exampleZh": "他们留下一小笔盈余用于维修。"
+      },
+      {
+        "word": "withdrawal",
+        "phonetic": "/wið'drɒ:l/",
+        "pos": "n.",
+        "meaning": "提取；退出",
+        "phrase": "withdrawal record",
+        "example": "Keep the withdrawal record.",
+        "exampleZh": "保留取款记录。"
+      },
+      {
+        "word": "instalment",
+        "phonetic": "/in'stɒ:lmәnt/",
+        "pos": "n.",
+        "meaning": "分期付款的一期",
+        "phrase": "instalment",
+        "example": "The final instalment is due tomorrow.",
+        "exampleZh": "最后一期款项明天到期。"
+      },
+      {
+        "word": "mortgage",
+        "phonetic": "/'mɒ:gidʒ/",
+        "pos": "n.; v.",
+        "meaning": "抵押贷款；抵押",
+        "phrase": "mortgage payments",
+        "example": "They compared mortgage payments.",
+        "exampleZh": "他们比较了房贷还款额。"
+      },
+      {
+        "word": "bankrupt",
+        "phonetic": "/'bæŋkrʌpt/",
+        "pos": "adj.; v.",
+        "meaning": "破产的；使破产",
+        "phrase": "bankrupt",
+        "example": "The company became bankrupt.",
+        "exampleZh": "公司破产了。"
+      },
+      {
+        "word": "bankruptcy",
+        "phonetic": "/'bæŋkrәptsi/",
+        "pos": "n.",
+        "meaning": "破产",
+        "phrase": "bankruptcy",
+        "example": "The firm avoided bankruptcy.",
+        "exampleZh": "企业避免了破产。"
+      },
+      {
+        "word": "creditor",
+        "phonetic": "/'kreditә/",
+        "pos": "n.",
+        "meaning": "债权人",
+        "phrase": "creditor",
+        "example": "The creditor received a letter.",
+        "exampleZh": "债权人收到了一封信。"
+      },
+      {
+        "word": "debtor",
+        "phonetic": "/'detә/",
+        "pos": "n.",
+        "meaning": "债务人",
+        "phrase": "debtor",
+        "example": "The debtor checked the balance.",
+        "exampleZh": "债务人核对了余额。"
+      }
+    ],
+    "additionalWords": [
+      {
+        "word": "repay",
+        "phonetic": "/ri'pei/",
+        "pos": "v.",
+        "meaning": "偿还；报答",
+        "phrase": "repay the loan",
+        "example": "She will repay the loan.",
+        "exampleZh": "她将偿还贷款。"
+      },
+      {
+        "word": "repayment",
+        "phonetic": "/ri'peimәnt/",
+        "pos": "n.",
+        "meaning": "偿还；偿还款项",
+        "phrase": "a repayment date",
+        "example": "They agreed on a repayment date.",
+        "exampleZh": "他们商定了还款日期。"
+      },
+      {
+        "word": "overdue",
+        "phonetic": "/'әuvә'dju:/",
+        "pos": "adj.",
+        "meaning": "逾期的；早该发生的",
+        "phrase": "overdue",
+        "example": "The payment was overdue.",
+        "exampleZh": "付款逾期了。"
+      },
+      {
+        "word": "due",
+        "phonetic": "/dju:/",
+        "pos": "adj.",
+        "meaning": "到期的；预期的",
+        "phrase": "due on Monday",
+        "example": "The fee is due on Monday.",
+        "exampleZh": "费用周一到期。"
+      },
+      {
+        "word": "retail",
+        "phonetic": "/'ri:teil/",
+        "pos": "n.; v.; adj.",
+        "meaning": "零售；零售的",
+        "phrase": "retail prices",
+        "example": "Compare retail prices.",
+        "exampleZh": "比较零售价格。"
+      },
+      {
+        "word": "wholesale",
+        "phonetic": "/'hәulseil/",
+        "pos": "n.; v.; adj.",
+        "meaning": "批发；批发的",
+        "phrase": "wholesale goods",
+        "example": "The shop buys wholesale goods.",
+        "exampleZh": "商店采购批发商品。"
+      },
+      {
+        "word": "merchandise",
+        "phonetic": "/'mә:tʃәndaiz/",
+        "pos": "n.",
+        "meaning": "商品；货物",
+        "phrase": "merchandise",
+        "example": "The merchandise arrived safely.",
+        "exampleZh": "货物安全到达。"
+      },
+      {
+        "word": "tariff",
+        "phonetic": "/'tærif/",
+        "pos": "n.",
+        "meaning": "关税；收费表",
+        "phrase": "the import tariff",
+        "example": "They discussed the import tariff.",
+        "exampleZh": "他们讨论了进口关税。"
+      },
+      {
+        "word": "duty",
+        "phonetic": "/'dju:ti/",
+        "pos": "n.",
+        "meaning": "职责；税",
+        "phrase": "import duty",
+        "example": "The price includes import duty.",
+        "exampleZh": "价格包含进口税。"
+      },
+      {
+        "word": "quota",
+        "phonetic": "/'kwәutә/",
+        "pos": "n.",
+        "meaning": "配额；定额",
+        "phrase": "a fixed quota",
+        "example": "Each team has a fixed quota.",
+        "exampleZh": "每队有固定配额。"
+      }
+    ],
+    "grammar": [
+      {
+        "prompt": "The income that the club expects ___ not yet available.",
+        "promptZh": "社团预计获得的收入目前尚不可用。",
+        "options": [
+          "are",
+          "have",
+          "being",
+          "is"
+        ],
+        "optionsZh": [
+          "是（复数）",
+          "有",
+          "分词",
+          "是（单数）"
+        ],
+        "answer": 3,
+        "explanation": "主语income不可数；expects在定语从句中，主句用is。",
+        "tag": "grammar"
+      },
+      {
+        "prompt": "The bills ___ due before Friday.",
+        "promptZh": "这些账单周五之前到期。",
+        "options": [
+          "are",
+          "is",
+          "has",
+          "being"
+        ],
+        "optionsZh": [
+          "是（复数）",
+          "是（单数）",
+          "有",
+          "分词"
+        ],
+        "answer": 0,
+        "explanation": "bills复数，due是形容词，需要are。",
+        "tag": "grammar"
+      },
+      {
+        "prompt": "We cannot spend money before we ___ it.",
+        "promptZh": "收到钱之前不能花掉它。",
+        "options": [
+          "to receive",
+          "receive",
+          "received",
+          "receiving"
+        ],
+        "optionsZh": [
+          "不定式",
+          "收到（原形）",
+          "过去式",
+          "分词"
+        ],
+        "answer": 1,
+        "explanation": "一般情况用一般现在时，we后用receive。",
+        "tag": "grammar"
+      },
+      {
+        "prompt": "A reservation is different ___ a completed payment.",
+        "promptZh": "预订与完成付款不同。",
+        "options": [
+          "on",
+          "by",
+          "from",
+          "of"
+        ],
+        "optionsZh": [
+          "在上面",
+          "通过",
+          "与",
+          "的"
+        ],
+        "answer": 2,
+        "explanation": "be different from为常见搭配。",
+        "tag": "grammar"
+      },
+      {
+        "prompt": "The club ordered fewer posters ___ reduce the first payment.",
+        "promptZh": "社团少订海报以减少首笔付款。",
+        "options": [
+          "for",
+          "so",
+          "because",
+          "to"
+        ],
+        "optionsZh": [
+          "介词",
+          "因此",
+          "因为",
+          "用以"
+        ],
+        "answer": 3,
+        "explanation": "to reduce是不定式目的状语。",
+        "tag": "grammar"
+      },
+      {
+        "prompt": "If more tickets are sold, the club ___ another batch.",
+        "promptZh": "如果卖出更多票，社团就会订另一批。",
+        "options": [
+          "will order",
+          "ordered",
+          "ordering",
+          "has ordering"
+        ],
+        "optionsZh": [
+          "将订购",
+          "过去式",
+          "分词",
+          "错误形式"
+        ],
+        "answer": 0,
+        "explanation": "真实将来条件句从句用现在时，主句用will。",
+        "tag": "grammar"
+      }
+    ],
+    "reading": {
+      "title": "Enough in Total, Short on Tuesday",
+      "titleZh": "总额足够，周二却不够用",
+      "level": "四级原创限时阅读",
+      "topic": "预算阅读：总额够用为什么仍会缺钱",
+      "passage": "A student club planned a weekend exhibition. Its budget showed that ticket income would cover the room, printing and transport costs, with a small surplus left over. The committee therefore approved the event. Two days later, the treasurer discovered a problem: the printer required payment on Tuesday, while most tickets would be sold on Friday.\n\nThe club had compared total income with total spending but had not considered when money would arrive or leave. Cancelling the exhibition was one possible response, yet the treasurer first put every payment on a calendar. This showed that the shortage would last only three days. The room booking could be paid after the event, but the printing deadline could not change.\n\nThe committee chose a smaller first batch of posters and invited members to reserve tickets early. It recorded the reservations separately from money already received, since a promise to buy was not the same as a completed payment. The revised plan was less impressive on paper, but it made the event possible without assuming that future income was available immediately.",
+      "passageZh": "一个学生社团计划周末举办展览。预算显示，门票收入足以支付场地、印刷和交通费用，还会有少量盈余。因此委员会批准了活动。两天后，财务负责人发现了问题：印刷商要求周二付款，但大多数票要到周五才能卖出。\n\n社团比较了总收入与总支出，却没有考虑资金何时进出。取消展览是一种选择，但财务负责人先把每笔付款列到日历上。这表明资金短缺只会持续三天。场地费可以在活动后支付，印刷付款的期限却不能改变。\n\n委员会选择先印较少的海报，并邀请成员提前订票。它把预订与已收到的款项分开记录，因为购买承诺不等于完成付款。修改后的计划在纸面上没那么亮眼，却让活动可以举行，而不必假定未来收入现在就能使用。",
+      "questions": [
+        {
+          "prompt": "Why was the initial budget misleading?",
+          "promptZh": "最初的预算为什么会误导人？",
+          "options": [
+            "It included no printing costs.",
+            "It assumed the room was free.",
+            "It counted only transport costs.",
+            "It ignored the timing of payments."
+          ],
+          "optionsZh": [
+            "它未包含印刷费。",
+            "它假定场地免费。",
+            "它只计算交通费。",
+            "它忽略了付款时间。"
+          ],
+          "answer": 3,
+          "explanation": "预算总额有盈余，但周二的付款早于周五的主要收入。",
+          "tag": "reading"
+        },
+        {
+          "prompt": "What did the calendar reveal?",
+          "promptZh": "日历揭示了什么？",
+          "options": [
+            "The shortage would be temporary.",
+            "The exhibition had no audience.",
+            "Printing could wait until Sunday.",
+            "All bills had already been paid."
+          ],
+          "optionsZh": [
+            "资金短缺是暂时的。",
+            "展览没有观众。",
+            "印刷款可等到周日。",
+            "所有账单已付。"
+          ],
+          "answer": 0,
+          "explanation": "第二段说明短缺只持续三天。",
+          "tag": "reading"
+        },
+        {
+          "prompt": "Why record reservations separately?",
+          "promptZh": "为什么单独记录预订？",
+          "options": [
+            "Members could not attend.",
+            "A promise is not money already received.",
+            "Early buyers paid twice.",
+            "Reserved tickets were always free."
+          ],
+          "optionsZh": [
+            "成员无法参加。",
+            "承诺不等于已收到款项。",
+            "早购票者付了两次钱。",
+            "预订票总是免费的。"
+          ],
+          "answer": 1,
+          "explanation": "第三段明确区分预订承诺和完成付款。",
+          "tag": "reading"
+        },
+        {
+          "prompt": "Which principle best describes the revised plan?",
+          "promptZh": "哪项原则最符合修改后的计划？",
+          "options": [
+            "Treat future sales as certain cash.",
+            "Remove all written records.",
+            "Match spending decisions to available funds.",
+            "Make every event look larger."
+          ],
+          "optionsZh": [
+            "把未来销售当作确定现金。",
+            "删除所有书面记录。",
+            "让支出决策与可用资金匹配。",
+            "让每个活动看起来更大。"
+          ],
+          "answer": 2,
+          "explanation": "末句强调不能把未来收入视为现在可用。",
+          "tag": "reading"
+        }
+      ]
+    },
+    "listening": {
+      "title": "Move the Booking, Keep the Receipts",
+      "level": "四级原创短篇 · 浏览器合成朗读",
+      "topic": "预算阅读：总额够用为什么仍会缺钱",
+      "passage": "The exhibition will still take place this Saturday. Please order only fifty posters in the first batch. Pay the printer on Tuesday and keep the receipt. The room payment can wait until Monday after the exhibition. Record ticket reservations separately from payments already received. Tell me on Thursday whether we can afford another batch.",
+      "passageZh": "展览仍将在本周六举行。第一批请只订五十张海报。周二向印刷商付款，并保留收据。场地费可以等到展览后的周一支付。将门票预订单独记录，与已收款项分开。周四告诉我，我们是否有钱再印一批。",
+      "questions": [
+        {
+          "prompt": "When should the printer be paid?",
+          "promptZh": "何时付印刷款？",
+          "options": [
+            "On Thursday.",
+            "On Saturday.",
+            "On Monday after the event.",
+            "On Tuesday."
+          ],
+          "optionsZh": [
+            "周四。",
+            "周六。",
+            "活动后的周一。",
+            "周二。"
+          ],
+          "answer": 3,
+          "explanation": "印刷款周二支付，活动后周一是场地款。",
+          "tag": "listeningChoice"
+        },
+        {
+          "prompt": "What should be reported on Thursday?",
+          "promptZh": "周四应报告什么？",
+          "options": [
+            "Whether another batch is affordable.",
+            "Whether the room is closed.",
+            "How to cancel all tickets.",
+            "Why receipts were destroyed."
+          ],
+          "optionsZh": [
+            "是否有钱再印一批。",
+            "场地是否关闭。",
+            "怎样取消所有票。",
+            "为何销毁收据。"
+          ],
+          "answer": 0,
+          "explanation": "最后一句直接说明周四报告内容。",
+          "tag": "listeningChoice"
+        }
+      ]
+    },
+    "sent": {
+      "text": "The payments that must be made before Friday exceed the money currently available.",
+      "main": "The payments exceed the money.",
+      "mainZh": "付款超过现有资金。",
+      "translation": "周五之前必须支付的款项超过了目前可用的资金。",
+      "core": [
+        "payments",
+        "exceed",
+        "money"
+      ],
+      "keywords": [
+        "款项",
+        "超过",
+        "资金"
+      ],
+      "structure": "that must be made before Friday修饰payments；主句谓语为exceed，available作后置修饰。",
+      "grammar": [
+        "that must be made before Friday修饰payments；主句谓语为exceed，available作后置修饰。"
+      ],
+      "examTip": "核心阅读限时9分钟。接续2024年6月四级第一套仔细阅读第51—55题，限时10分钟，纳入阅读模块。来源：https://eol.nju.edu.cn/cet4/papers/202406-1.html 。重点区分总量与发生时间，不把推断当成原文事实。",
+      "level": "四级长难句",
+      "topic": "预算阅读：总额够用为什么仍会缺钱"
+    },
+    "trans": [
+      {
+        "source": "预计的收入不等于已经收到的钱。",
+        "answer": "Expected income is not the same as money already received.",
+        "alternative": "Income that is expected is not the same as money already received.",
+        "acceptedAnswers": [
+          "Expected income is not the same as money already received.",
+          "Income that is expected is not the same as money already received."
+        ],
+        "keywords": [
+          "income",
+          "same",
+          "received"
+        ],
+        "grammar": "过去分词expected和received表示被动修饰。",
+        "chunks": [
+          "expected income",
+          "already received"
+        ],
+        "level": "四级翻译",
+        "topic": "预算阅读：总额够用为什么仍会缺钱"
+      },
+      {
+        "source": "我们每天检查付款日期以改进计划。",
+        "answer": "We check payment dates every day to improve the plan.",
+        "alternative": "Every day, we check the payment dates in order to improve our plan.",
+        "acceptedAnswers": [
+          "We check payment dates every day to improve the plan.",
+          "Every day, we check the payment dates in order to improve our plan."
+        ],
+        "keywords": [
+          "payment dates",
+          "every day",
+          "improve"
+        ],
+        "grammar": "every day作状语，to improve表示目的。",
+        "chunks": [
+          "payment dates",
+          "improve the plan"
+        ],
+        "level": "四级翻译",
+        "topic": "预算阅读：总额够用为什么仍会缺钱"
+      }
+    ]
+  },
+  "2026-11-28": {
+    "title": "物流阅读：已发出不等于已送达",
+    "grammarTip": "周末210分钟。真题复盘：2024年6月四级第一套听力1—25题中选本浏览器已记录的错题精听；无记录时按顺序完成前7题，纳入35分钟听力模块。来源：https://eol.nju.edu.cn/cet4/papers/202406-1.html 。核心阅读限时9分钟。",
+    "words": [
+      {
+        "word": "warehouse",
+        "phonetic": "/'wєәhaus/",
+        "pos": "n.",
+        "meaning": "仓库",
+        "phrase": "in the warehouse",
+        "example": "The boxes are in the warehouse.",
+        "exampleZh": "箱子在仓库里。"
+      },
+      {
+        "word": "inventory",
+        "phonetic": "/'invәntәri/",
+        "pos": "n.",
+        "meaning": "库存；清单",
+        "phrase": "the inventory",
+        "example": "Check the inventory every week.",
+        "exampleZh": "每周检查库存。"
+      },
+      {
+        "word": "shipment",
+        "phonetic": "/'ʃipmәnt/",
+        "pos": "n.",
+        "meaning": "装运；一批货物",
+        "phrase": "shipment",
+        "example": "The shipment arrived yesterday.",
+        "exampleZh": "这批货物昨天到了。"
+      },
+      {
+        "word": "package",
+        "phonetic": "/'pækidʒ/",
+        "pos": "n.; v.",
+        "meaning": "包裹；包装",
+        "phrase": "the package",
+        "example": "Open the package carefully.",
+        "exampleZh": "小心打开包裹。"
+      },
+      {
+        "word": "container",
+        "phonetic": "/kәn'teinә/",
+        "pos": "n.",
+        "meaning": "容器；集装箱",
+        "phrase": "a dry container",
+        "example": "Use a dry container.",
+        "exampleZh": "使用干燥的容器。"
+      },
+      {
+        "word": "packaging",
+        "phonetic": "/'pækidʒiŋ/",
+        "pos": "n.",
+        "meaning": "包装；包装材料",
+        "phrase": "plastic packaging",
+        "example": "Reduce plastic packaging.",
+        "exampleZh": "减少塑料包装。"
+      },
+      {
+        "word": "dispatch",
+        "phonetic": "/dis'pætʃ/",
+        "pos": "v.; n.",
+        "meaning": "派遣；发送",
+        "phrase": "dispatch the order",
+        "example": "We will dispatch the order tomorrow.",
+        "exampleZh": "我们明天发出订货。"
+      },
+      {
+        "word": "deliver",
+        "phonetic": "/di'livә/",
+        "pos": "v.",
+        "meaning": "递送；发表",
+        "phrase": "deliver the parcel",
+        "example": "Please deliver the parcel before noon.",
+        "exampleZh": "请在中午前递送包裹。"
+      },
+      {
+        "word": "courier",
+        "phonetic": "/ˈkʊriə/",
+        "pos": "n.",
+        "meaning": "快递员；递送服务",
+        "phrase": "courier",
+        "example": "The courier checked the address.",
+        "exampleZh": "快递员检查了地址。"
+      },
+      {
+        "word": "invoice",
+        "phonetic": "/'invɒis/",
+        "pos": "n.; v.",
+        "meaning": "发票；开具发票",
+        "phrase": "the original invoice",
+        "example": "Keep the original invoice.",
+        "exampleZh": "保留原始发票。"
+      },
+      {
+        "word": "reimbursement",
+        "phonetic": "/.ri:im'bә:smәnt/",
+        "pos": "n.",
+        "meaning": "报销；偿付",
+        "phrase": "travel reimbursement",
+        "example": "Apply for travel reimbursement.",
+        "exampleZh": "申请报销差旅费。"
+      },
+      {
+        "word": "reimburse",
+        "phonetic": "/.ri:im'bә:s/",
+        "pos": "v.",
+        "meaning": "报销；偿付",
+        "phrase": "reimburse the cost",
+        "example": "The club will reimburse the cost.",
+        "exampleZh": "俱乐部将报销这笔费用。"
+      }
+    ],
+    "additionalWords": [
+      {
+        "word": "compensate",
+        "phonetic": "/'kɒmpenseit/",
+        "pos": "v.",
+        "meaning": "补偿；弥补",
+        "phrase": "compensate the customer",
+        "example": "They offered to compensate the customer.",
+        "exampleZh": "他们提出补偿顾客。"
+      },
+      {
+        "word": "compensation",
+        "phonetic": "/.kɒmpen'seiʃәn/",
+        "pos": "n.",
+        "meaning": "补偿；赔偿",
+        "phrase": "compensation",
+        "example": "She asked about compensation.",
+        "exampleZh": "她询问了补偿事宜。"
+      },
+      {
+        "word": "insurance",
+        "phonetic": "/in'ʃurәns/",
+        "pos": "n.",
+        "meaning": "保险",
+        "phrase": "the insurance document",
+        "example": "Read the insurance document.",
+        "exampleZh": "阅读保险文件。"
+      },
+      {
+        "word": "insure",
+        "phonetic": "/in'ʃuә/",
+        "pos": "v.",
+        "meaning": "投保；承保",
+        "phrase": "insure the equipment",
+        "example": "They chose to insure the equipment.",
+        "exampleZh": "他们选择给设备投保。"
+      },
+      {
+        "word": "premium",
+        "phonetic": "/'pri:miәm/",
+        "pos": "n.; adj.",
+        "meaning": "保险费；优质的",
+        "phrase": "premium",
+        "example": "The annual premium increased.",
+        "exampleZh": "年度保险费上涨了。"
+      },
+      {
+        "word": "coverage",
+        "phonetic": "/'kʌvәridʒ/",
+        "pos": "n.",
+        "meaning": "覆盖范围；报道；保险范围",
+        "phrase": "the coverage",
+        "example": "Check the coverage before signing.",
+        "exampleZh": "签字前检查保障范围。"
+      },
+      {
+        "word": "liability",
+        "phonetic": "/laiә'biliti/",
+        "pos": "n.",
+        "meaning": "责任；负债",
+        "phrase": "financial liabilities",
+        "example": "The report lists financial liabilities.",
+        "exampleZh": "报告列出了财务负债。"
+      },
+      {
+        "word": "liable",
+        "phonetic": "/'laiәbl/",
+        "pos": "adj.",
+        "meaning": "有责任的；易于……的",
+        "phrase": "liable to break",
+        "example": "The glass is liable to break.",
+        "exampleZh": "这种玻璃容易破碎。"
+      },
+      {
+        "word": "contractor",
+        "phonetic": "/'kɒntræktә/",
+        "pos": "n.",
+        "meaning": "承包商",
+        "phrase": "contractor",
+        "example": "The contractor repaired the roof.",
+        "exampleZh": "承包商修理了屋顶。"
+      },
+      {
+        "word": "negotiation",
+        "phonetic": "/ni.gәuʃi'eiʃәn/",
+        "pos": "n.",
+        "meaning": "谈判；协商",
+        "phrase": "open to negotiation",
+        "example": "The date is open to negotiation.",
+        "exampleZh": "日期可以协商。"
+      }
+    ],
+    "grammar": [
+      {
+        "prompt": "The photograph which the supplier sent ___ a side entrance.",
+        "promptZh": "供应商发来的照片显示一处侧门。",
+        "options": [
+          "shows",
+          "show",
+          "showing",
+          "have shown"
+        ],
+        "optionsZh": [
+          "显示（单数）",
+          "原形",
+          "分词",
+          "复数形式"
+        ],
+        "answer": 0,
+        "explanation": "主语photograph为单数；sent属于定语从句。",
+        "tag": "grammar"
+      },
+      {
+        "prompt": "Neither the driver nor the assistant ___ certain who received it.",
+        "promptZh": "司机和助理都不确定谁收到了它。",
+        "options": [
+          "being",
+          "was",
+          "were",
+          "be"
+        ],
+        "optionsZh": [
+          "分词",
+          "是（单数过去式）",
+          "是（复数过去式）",
+          "原形"
+        ],
+        "answer": 1,
+        "explanation": "nor后的assistant是单数，过去叙述用was。",
+        "tag": "grammar"
+      },
+      {
+        "prompt": "The package was left ___ the side door.",
+        "promptZh": "包裹被放在侧门处。",
+        "options": [
+          "through",
+          "during",
+          "at",
+          "into"
+        ],
+        "optionsZh": [
+          "穿过",
+          "在期间",
+          "在",
+          "进入"
+        ],
+        "answer": 2,
+        "explanation": "at表示所在位置。",
+        "tag": "grammar"
+      },
+      {
+        "prompt": "Please tell us where the box ___.",
+        "promptZh": "请告诉我们箱子在哪里。",
+        "options": [
+          "does",
+          "to be",
+          "being",
+          "is"
+        ],
+        "optionsZh": [
+          "助动词",
+          "不定式",
+          "分词",
+          "是"
+        ],
+        "answer": 3,
+        "explanation": "宾语从句用陈述语序where the box is。",
+        "tag": "grammar"
+      },
+      {
+        "prompt": "The receiver's name must ___ recorded.",
+        "promptZh": "收件人的名字必须被记录。",
+        "options": [
+          "be",
+          "been",
+          "being",
+          "to be"
+        ],
+        "optionsZh": [
+          "被动结构中的be",
+          "过去分词",
+          "分词",
+          "不定式"
+        ],
+        "answer": 0,
+        "explanation": "must be recorded是情态动词的被动形式。",
+        "tag": "grammar"
+      },
+      {
+        "prompt": "They kept the record even after ___ the camera.",
+        "promptZh": "他们找到相机后仍保留记录。",
+        "options": [
+          "to find",
+          "finding",
+          "find",
+          "found"
+        ],
+        "optionsZh": [
+          "不定式",
+          "找到（动名词）",
+          "原形",
+          "过去式"
+        ],
+        "answer": 1,
+        "explanation": "介词after后用动名词。",
+        "tag": "grammar"
+      }
+    ],
+    "reading": {
+      "title": "The Missing Handover",
+      "titleZh": "缺失的交接记录",
+      "level": "四级原创限时阅读",
+      "topic": "物流阅读：已发出不等于已送达",
+      "passage": "A university workshop ordered a replacement camera for a student project. On Friday, the tracking page marked the package as delivered, but the workshop assistant could not find it. The supplier showed a photograph of a box outside a door and suggested that the students search their room again.\n\nInstead of arguing about whether someone was careless, the assistant compared the delivery record with the building plan. The photograph showed a side entrance used by another department. No name had been recorded when the package was left there. The tracking system had confirmed that a driver had reached a building, but not that the intended person had received the camera.\n\nThe camera was eventually found in a shared storeroom. The workshop then changed its ordering instructions: future deliveries should go to the staffed desk, and the receiver's name should be recorded. Staff also added a contact number for times when the desk was closed. These changes took little effort, yet they addressed the weak point in the process. A more detailed tracking page would have helped only if the final handover had actually been checked.",
+      "passageZh": "大学一个工作室为学生项目订购了替换用的相机。周五，物流页面显示包裹已送达，但工作室助理找不到它。供应商展示了一张门外箱子的照片，建议学生再找一遍房间。\n\n助理没有争论是否有人粗心，而是把配送记录与楼宇平面图比较。照片显示的是另一个系使用的侧门。包裹放在那里时，没有记录收件人姓名。物流系统确认了司机到过一栋楼，却没有确认目标收件人收到相机。\n\n相机最终在共用储物间被找到。工作室随后修改订货说明：今后的货物应送到有人值守的服务台，并记录收件人的名字。工作人员还增加了服务台关闭时的联系电话。这些修改费力不多，却针对了流程中的薄弱环节。只有最终交接确实经过核查，更详细的物流页面才会有帮助。",
+      "questions": [
+        {
+          "prompt": "What did the photograph actually establish?",
+          "promptZh": "照片实际证实了什么？",
+          "options": [
+            "A box had been left at a door.",
+            "The intended receiver had signed.",
+            "The camera was broken.",
+            "Students had opened the box."
+          ],
+          "optionsZh": [
+            "一个箱子被放在门口。",
+            "目标收件人已签收。",
+            "相机坏了。",
+            "学生已开箱。"
+          ],
+          "answer": 0,
+          "explanation": "照片不能证明交给了指定的人。",
+          "tag": "reading"
+        },
+        {
+          "prompt": "What helped identify the wrong entrance?",
+          "promptZh": "什么帮助辨认出错误入口？",
+          "options": [
+            "Closing the department.",
+            "Comparing the record with the building plan.",
+            "Ordering a second camera.",
+            "Removing the photograph."
+          ],
+          "optionsZh": [
+            "关闭该系。",
+            "将记录与楼宇图比较。",
+            "再订一台相机。",
+            "删除照片。"
+          ],
+          "answer": 1,
+          "explanation": "第二段描述了查找方法。",
+          "tag": "reading"
+        },
+        {
+          "prompt": "Why record the receiver's name?",
+          "promptZh": "为何记录收件人姓名？",
+          "options": [
+            "To avoid using any desk.",
+            "To replace the building plan.",
+            "To check the final handover.",
+            "To advertise the camera."
+          ],
+          "optionsZh": [
+            "避免使用服务台。",
+            "替换楼宇图。",
+            "核实最终交接。",
+            "宣传相机。"
+          ],
+          "answer": 2,
+          "explanation": "新安排弥补的是未确认由谁接收的问题。",
+          "tag": "reading"
+        },
+        {
+          "prompt": "What does the final sentence imply?",
+          "promptZh": "末句意味着什么？",
+          "options": [
+            "Long tracking pages always prevent errors.",
+            "Photographs have no value.",
+            "All deliveries need a new building.",
+            "More information is useful only if it records the crucial event."
+          ],
+          "optionsZh": [
+            "长物流页面总能防错。",
+            "照片毫无价值。",
+            "所有配送都需要新楼。",
+            "更多信息只有记录关键环节才有用。"
+          ],
+          "answer": 3,
+          "explanation": "重点是交接核实，不能只增加记录表面上的详细程度。",
+          "tag": "reading"
+        }
+      ]
+    },
+    "listening": {
+      "title": "Check the Side Entrance",
+      "level": "四级原创短篇 · 浏览器合成朗读",
+      "topic": "物流阅读：已发出不等于已送达",
+      "passage": "Please check the shared storeroom before placing another camera order. The delivery photograph shows the side entrance, not our main desk. Ask the other department whether anyone moved the box indoors. If you find it, record the name of the person holding it. For future orders, give the courier the staffed desk's telephone number. Keep the original tracking record even after the camera is found.",
+      "passageZh": "再次订购相机前，请先查看共用储物间。配送照片显示的是侧门，而非我们的主服务台。询问另一个系，是否有人把箱子搬进室内。如果找到了，记下保管箱子的人名。今后订货时，给快递员有人值守的服务台电话。即使找到相机，也保留原始物流记录。",
+      "questions": [
+        {
+          "prompt": "What should happen before another order is placed?",
+          "promptZh": "再次订购前应做什么？",
+          "options": [
+            "Search the shared storeroom.",
+            "Erase the delivery record.",
+            "Close the main desk.",
+            "Replace all telephone numbers."
+          ],
+          "optionsZh": [
+            "查看共用储物间。",
+            "删除配送记录。",
+            "关闭服务台。",
+            "更换所有电话号码。"
+          ],
+          "answer": 0,
+          "explanation": "第一段给出行动顺序。",
+          "tag": "listeningChoice"
+        },
+        {
+          "prompt": "What should be kept after finding the camera?",
+          "promptZh": "找到相机后应保留什么？",
+          "options": [
+            "No information.",
+            "The original tracking record.",
+            "Only the empty box.",
+            "A cancelled building plan."
+          ],
+          "optionsZh": [
+            "不保留信息。",
+            "原始物流记录。",
+            "仅空盒。",
+            "作废的楼宇图。"
+          ],
+          "answer": 1,
+          "explanation": "最后一段明确要求保留原记录。",
+          "tag": "listeningChoice"
+        }
+      ]
+    },
+    "sent": {
+      "text": "A tracking page that records arrival at a building may not confirm receipt by the intended person.",
+      "main": "A tracking page may not confirm receipt.",
+      "mainZh": "物流页面可能无法确认收件。",
+      "translation": "记录到达某栋楼的物流页面，可能无法确认目标收件人已收到货物。",
+      "core": [
+        "page",
+        "confirm",
+        "receipt"
+      ],
+      "keywords": [
+        "页面",
+        "确认",
+        "收件"
+      ],
+      "structure": "that records arrival at a building修饰page；主句谓语为may not confirm。",
+      "grammar": [
+        "that records arrival at a building修饰page；主句谓语为may not confirm。"
+      ],
+      "examTip": "周末210分钟。真题复盘：2024年6月四级第一套听力1—25题中选本浏览器已记录的错题精听；无记录时按顺序完成前7题，纳入35分钟听力模块。来源：https://eol.nju.edu.cn/cet4/papers/202406-1.html 。核心阅读限时9分钟。",
+      "level": "四级长难句",
+      "topic": "物流阅读：已发出不等于已送达"
+    },
+    "trans": [
+      {
+        "source": "照片没有说明谁收到了包裹。",
+        "answer": "The photograph does not show who received the package.",
+        "alternative": "The photo does not tell us who received the parcel.",
+        "acceptedAnswers": [
+          "The photograph does not show who received the package.",
+          "The photo does not tell us who received the parcel."
+        ],
+        "keywords": [
+          "photograph",
+          "show",
+          "received"
+        ],
+        "grammar": "who引导宾语从句。",
+        "chunks": [
+          "does not show",
+          "received the package"
+        ],
+        "level": "四级翻译",
+        "topic": "物流阅读：已发出不等于已送达"
+      },
+      {
+        "source": "找到相机之后也应该保留原记录。",
+        "answer": "The original record should be kept even after the camera is found.",
+        "alternative": "We should keep the original record even after finding the camera.",
+        "acceptedAnswers": [
+          "The original record should be kept even after the camera is found.",
+          "We should keep the original record even after finding the camera."
+        ],
+        "keywords": [
+          "original record",
+          "kept",
+          "after"
+        ],
+        "grammar": "should be kept是被动结构。",
+        "chunks": [
+          "original record",
+          "even after"
+        ],
+        "level": "四级翻译",
+        "topic": "物流阅读：已发出不等于已送达"
+      }
+    ]
+  },
+  "2026-11-29": {
+    "title": "规则阅读：一致执行与合理例外",
+    "grammarTip": "周末210分钟。核心阅读限时9分钟；在阅读模块复查2024年6月四级第一套26—45题，优先检查已有错题的词性和定位证据，不覆盖首次成绩。来源：https://eol.nju.edu.cn/cet4/papers/202406-1.html",
+    "words": [
+      {
+        "word": "clause",
+        "phonetic": "/klɒ:z/",
+        "pos": "n.",
+        "meaning": "条款；分句",
+        "phrase": "the final clause",
+        "example": "Read the final clause.",
+        "exampleZh": "阅读最后一项条款。"
+      },
+      {
+        "word": "signature",
+        "phonetic": "/'signәtʃә/",
+        "pos": "n.",
+        "meaning": "签名",
+        "phrase": "your signature",
+        "example": "Add your signature here.",
+        "exampleZh": "在这里签名。"
+      },
+      {
+        "word": "consent",
+        "phonetic": "/kәn'sent/",
+        "pos": "n.; v.",
+        "meaning": "同意；许可",
+        "phrase": "written consent",
+        "example": "Ask for written consent.",
+        "exampleZh": "请求书面同意。"
+      },
+      {
+        "word": "permit",
+        "phonetic": "/pә'mit/",
+        "pos": "v.; n.",
+        "meaning": "允许；许可证",
+        "phrase": "permit changes",
+        "example": "The rules permit changes.",
+        "exampleZh": "规则允许修改。"
+      },
+      {
+        "word": "licence",
+        "phonetic": "/'laisns/",
+        "pos": "n.",
+        "meaning": "许可证；执照",
+        "phrase": "the driving licence",
+        "example": "Check the driving licence.",
+        "exampleZh": "检查驾驶执照。"
+      },
+      {
+        "word": "regulation",
+        "phonetic": "/.regju'leiʃәn/",
+        "pos": "n.",
+        "meaning": "规则；管理",
+        "phrase": "new regulation",
+        "example": "The new regulation was explained.",
+        "exampleZh": "新规则得到了解释。"
+      },
+      {
+        "word": "illegal",
+        "phonetic": "/i'li:gәl/",
+        "pos": "adj.",
+        "meaning": "违法的；非法的",
+        "phrase": "illegal parking",
+        "example": "The notice warns against illegal parking.",
+        "exampleZh": "告示警告不得违章停车。"
+      },
+      {
+        "word": "lawful",
+        "phonetic": "/'lɒ:ful/",
+        "pos": "adj.",
+        "meaning": "合法的",
+        "phrase": "lawful conduct",
+        "example": "They discussed lawful conduct.",
+        "exampleZh": "他们讨论了合法行为。"
+      },
+      {
+        "word": "enforce",
+        "phonetic": "/in'fɒ:s/",
+        "pos": "v.",
+        "meaning": "执行；强制实施",
+        "phrase": "enforce the rules",
+        "example": "Staff enforce the rules.",
+        "exampleZh": "工作人员执行规则。"
+      },
+      {
+        "word": "enforcement",
+        "phonetic": "/in'fɒ:smәnt/",
+        "pos": "n.",
+        "meaning": "执行；实施",
+        "phrase": "rule enforcement",
+        "example": "The group reviewed rule enforcement.",
+        "exampleZh": "小组审查了规则执行情况。"
+      },
+      {
+        "word": "offence",
+        "phonetic": "/ә'fens/",
+        "pos": "n.",
+        "meaning": "违法行为；冒犯",
+        "phrase": "the offence",
+        "example": "The booklet explains the offence.",
+        "exampleZh": "手册解释了该违法行为。"
+      },
+      {
+        "word": "penalty",
+        "phonetic": "/'penәlti/",
+        "pos": "n.",
+        "meaning": "处罚；罚金",
+        "phrase": "the penalty",
+        "example": "The sign describes the penalty.",
+        "exampleZh": "标牌说明了处罚。"
+      }
+    ],
+    "additionalWords": [
+      {
+        "word": "fine",
+        "phonetic": "/fain/",
+        "pos": "n.; v.; adj.",
+        "meaning": "罚款；处以罚款；好的",
+        "phrase": "a fine",
+        "example": "The driver paid a fine.",
+        "exampleZh": "司机缴纳了罚款。"
+      },
+      {
+        "word": "punish",
+        "phonetic": "/'pʌniʃ/",
+        "pos": "v.",
+        "meaning": "惩罚",
+        "phrase": "punish children",
+        "example": "The story asks why adults punish children.",
+        "exampleZh": "故事探讨成人为何惩罚孩子。"
+      },
+      {
+        "word": "punishment",
+        "phonetic": "/'pʌniʃmәnt/",
+        "pos": "n.",
+        "meaning": "惩罚",
+        "phrase": "the punishment",
+        "example": "They debated the punishment.",
+        "exampleZh": "他们讨论了这项惩罚。"
+      },
+      {
+        "word": "imprison",
+        "phonetic": "/im'prizn/",
+        "pos": "v.",
+        "meaning": "监禁",
+        "phrase": "an imprisoned traveller",
+        "example": "The novel describes an imprisoned traveller.",
+        "exampleZh": "小说描写了一名被监禁的旅行者。"
+      },
+      {
+        "word": "prison",
+        "phonetic": "/'prizn/",
+        "pos": "n.",
+        "meaning": "监狱",
+        "phrase": "prison",
+        "example": "The character escaped from prison.",
+        "exampleZh": "那个人物逃出了监狱。"
+      },
+      {
+        "word": "custody",
+        "phonetic": "/'kʌstәdi/",
+        "pos": "n.",
+        "meaning": "拘留；保管；监护",
+        "phrase": "custody of the papers",
+        "example": "The archive has custody of the papers.",
+        "exampleZh": "档案馆保管这些文件。"
+      },
+      {
+        "word": "bail",
+        "phonetic": "/beil/",
+        "pos": "n.; v.",
+        "meaning": "保释；保释金",
+        "phrase": "bail",
+        "example": "The report mentions bail.",
+        "exampleZh": "报道提到了保释。"
+      },
+      {
+        "word": "suspicion",
+        "phonetic": "/sә'spiʃәn/",
+        "pos": "n.",
+        "meaning": "怀疑；嫌疑",
+        "phrase": "no reason for suspicion",
+        "example": "There was no reason for suspicion.",
+        "exampleZh": "没有理由怀疑。"
+      },
+      {
+        "word": "theft",
+        "phonetic": "/θeft/",
+        "pos": "n.",
+        "meaning": "偷窃",
+        "phrase": "a theft",
+        "example": "The museum reported a theft.",
+        "exampleZh": "博物馆报告了一起失窃。"
+      },
+      {
+        "word": "fraud",
+        "phonetic": "/frɒ:d/",
+        "pos": "n.",
+        "meaning": "欺诈；骗子",
+        "phrase": "online fraud",
+        "example": "The article discusses online fraud.",
+        "exampleZh": "文章讨论网络欺诈。"
+      }
+    ],
+    "grammar": [
+      {
+        "prompt": "The entrance that has several steps ___ unsuitable for this visitor.",
+        "promptZh": "有几级台阶的入口不适合这位访客。",
+        "options": [
+          "being",
+          "is",
+          "are",
+          "have"
+        ],
+        "optionsZh": [
+          "分词",
+          "是（单数）",
+          "是（复数）",
+          "有"
+        ],
+        "answer": 1,
+        "explanation": "entrance为单数主语，has属于从句；形容词前用is。",
+        "tag": "grammar"
+      },
+      {
+        "prompt": "Staff need to know who ___ still inside.",
+        "promptZh": "员工需要知道谁仍在里面。",
+        "options": [
+          "to be",
+          "have",
+          "is",
+          "being"
+        ],
+        "optionsZh": [
+          "不定式",
+          "有",
+          "是",
+          "分词"
+        ],
+        "answer": 2,
+        "explanation": "who在从句中作主语，通常配单数is。",
+        "tag": "grammar"
+      },
+      {
+        "prompt": "The procedure allows visitors ___ a different route.",
+        "promptZh": "流程允许访客走另一条路线。",
+        "options": [
+          "use",
+          "used",
+          "using",
+          "to use"
+        ],
+        "optionsZh": [
+          "原形",
+          "过去式",
+          "分词",
+          "使用（不定式）"
+        ],
+        "answer": 3,
+        "explanation": "allow someone to do是正确结构。",
+        "tag": "grammar"
+      },
+      {
+        "prompt": "The same check applies ___ both doors.",
+        "promptZh": "同样的核查适用于两扇门。",
+        "options": [
+          "to",
+          "from",
+          "against",
+          "over"
+        ],
+        "optionsZh": [
+          "适用于",
+          "从",
+          "反对",
+          "在上方"
+        ],
+        "answer": 0,
+        "explanation": "apply to表示适用于。",
+        "tag": "grammar"
+      },
+      {
+        "prompt": "Unless someone is present, the door ___ closed.",
+        "promptZh": "除非有人在场，否则门应保持关闭。",
+        "options": [
+          "have remained",
+          "should remain",
+          "remaining",
+          "remain to"
+        ],
+        "optionsZh": [
+          "完成时",
+          "应保持",
+          "分词",
+          "错误形式"
+        ],
+        "answer": 1,
+        "explanation": "情态动词should后接remain，closed作表语。",
+        "tag": "grammar"
+      },
+      {
+        "prompt": "The number was published so that visitors ___ arrange access.",
+        "promptZh": "公布号码是为了让访客能安排通行。",
+        "options": [
+          "being",
+          "to",
+          "could",
+          "must have"
+        ],
+        "optionsZh": [
+          "分词",
+          "不定式标志",
+          "能够",
+          "必定已经"
+        ],
+        "answer": 2,
+        "explanation": "so that引导目的从句，过去语境用could。",
+        "tag": "grammar"
+      }
+    ],
+    "reading": {
+      "title": "The Door That Needed an Exception",
+      "titleZh": "需要例外的一扇门",
+      "level": "四级原创限时阅读",
+      "topic": "规则阅读：一致执行与合理例外",
+      "passage": "A community centre required every visitor to enter through the main door after six in the evening. Staff said that one entrance made it easier to count visitors and close the building safely. For most people the arrangement was convenient, but a wheelchair user explained that the main approach included several steps.\n\nOne volunteer suggested allowing anyone who disliked the main entrance to use a side door. Another wanted to keep the rule unchanged, arguing that exceptions would be unfair. The manager asked them to return to the purpose of the rule. The goal was to know who was inside, not to require every person to follow an identical route.\n\nThe centre arranged for a staff member to meet visitors needing step-free access at the side entrance and record their arrival. The same departure check applied to both doors. This required advance contact, so the centre published a clear telephone number rather than relying on visitors to know a volunteer personally. The revised procedure preserved the safety check while removing an unnecessary barrier. It also made the exception understandable to staff who had not attended the discussion.",
+      "passageZh": "一个社区中心要求所有访客晚六点后从正门进入。工作人员说，使用一个入口更便于清点访客和安全关闭建筑。对大多数人，这种安排方便，但一位轮椅使用者指出，正门通道有几级台阶。\n\n一位志愿者建议让所有不喜欢正门的人使用侧门。另一位想维持原规则，认为例外不公平。经理请他们回到规则的目的上：目标是知道谁在里面，而不是要求所有人走完全相同的路线。\n\n中心安排工作人员在侧门接待需要无台阶通道的访客，并登记他们的到达。两扇门适用同样的离场核查。由于需要提前联系，中心公布了明确的电话号码，不再依赖访客私人认识志愿者。修改后的流程保留了安全核查，同时去除了不必要的障碍，也让没有参加讨论的员工理解这项例外。",
+      "questions": [
+        {
+          "prompt": "What problem did the visitor identify?",
+          "promptZh": "访客指出了什么问题？",
+          "options": [
+            "The side door had disappeared.",
+            "Steps blocked convenient wheelchair access.",
+            "The centre charged twice.",
+            "No staff worked after six."
+          ],
+          "optionsZh": [
+            "侧门不见了。",
+            "台阶妨碍轮椅便利通行。",
+            "中心收取双倍费用。",
+            "六点后无人工作。"
+          ],
+          "answer": 1,
+          "explanation": "第一段指出正门通道有台阶。",
+          "tag": "reading"
+        },
+        {
+          "prompt": "What was the purpose of the original rule?",
+          "promptZh": "原规则的目的是什么？",
+          "options": [
+            "To prevent all evening visits.",
+            "To reduce the number of volunteers.",
+            "To know who remained inside.",
+            "To make everyone use stairs."
+          ],
+          "optionsZh": [
+            "阻止所有晚间访问。",
+            "减少志愿者人数。",
+            "知道谁仍在楼内。",
+            "让所有人走楼梯。"
+          ],
+          "answer": 2,
+          "explanation": "第二段将目的与具体路线区分开。",
+          "tag": "reading"
+        },
+        {
+          "prompt": "Why publish a telephone number?",
+          "promptZh": "为什么公布电话号码？",
+          "options": [
+            "To stop staff recording arrivals.",
+            "To replace the departure check.",
+            "To cancel advance contact.",
+            "To make access independent of personal connections."
+          ],
+          "optionsZh": [
+            "阻止员工登记到达。",
+            "取代离场核查。",
+            "取消提前联系。",
+            "让通行安排不依赖私人关系。"
+          ],
+          "answer": 3,
+          "explanation": "第三段对比公开联系方式与认识志愿者。",
+          "tag": "reading"
+        },
+        {
+          "prompt": "What does the revised procedure illustrate?",
+          "promptZh": "修改后的流程说明了什么？",
+          "options": [
+            "Different routes can serve the same underlying purpose.",
+            "Every exception destroys safety.",
+            "Rules should never be explained.",
+            "Accessibility requires abandoning records."
+          ],
+          "optionsZh": [
+            "不同路线可以服务同一个根本目的。",
+            "所有例外都会破坏安全。",
+            "规则不应解释。",
+            "无障碍通行必须放弃记录。"
+          ],
+          "answer": 0,
+          "explanation": "新安排保留登记与离场核查，只调整入场路线。",
+          "tag": "reading"
+        }
+      ]
+    },
+    "listening": {
+      "title": "Arrange the Evening Entrance",
+      "level": "四级原创短篇 · 浏览器合成朗读",
+      "topic": "规则阅读：一致执行与合理例外",
+      "passage": "A visitor will need the side entrance for tonight's meeting. Please meet her there at six fifteen and record her arrival. The main desk will keep the full attendance list. Use the same departure check when she leaves the building. If the meeting runs late, tell the colleague closing the centre. Do not leave the side door open without a staff member present.",
+      "passageZh": "今晚的会议有位访客需要使用侧门。请六点十五分在那里接她，并登记到达。主服务台保存完整出席名单。她离开时使用相同的离场核查。如果会议延时，请告知负责关闭中心的同事。没有工作人员在场时，不要让侧门敞开。",
+      "questions": [
+        {
+          "prompt": "When should the visitor be met?",
+          "promptZh": "应何时接待访客？",
+          "options": [
+            "After everyone leaves.",
+            "At six fifteen.",
+            "At five fifty.",
+            "At seven thirty."
+          ],
+          "optionsZh": [
+            "所有人离开后。",
+            "六点十五分。",
+            "五点五十分。",
+            "七点半。"
+          ],
+          "answer": 1,
+          "explanation": "第二段给出时间。",
+          "tag": "listeningChoice"
+        },
+        {
+          "prompt": "Who should be told if the meeting runs late?",
+          "promptZh": "会议延时应通知谁？",
+          "options": [
+            "A printer outside the centre.",
+            "Nobody.",
+            "The colleague closing the centre.",
+            "Only an absent visitor."
+          ],
+          "optionsZh": [
+            "中心外的印刷商。",
+            "不用通知任何人。",
+            "负责关闭中心的同事。",
+            "仅缺席访客。"
+          ],
+          "answer": 2,
+          "explanation": "第五段直接说明需要沟通的对象。",
+          "tag": "listeningChoice"
+        }
+      ]
+    },
+    "sent": {
+      "text": "The procedure that staff agreed on preserves the safety check while removing a barrier.",
+      "main": "The procedure preserves the safety check.",
+      "mainZh": "流程保留安全核查。",
+      "translation": "员工商定的流程保留了安全核查，同时去除了障碍。",
+      "core": [
+        "procedure",
+        "preserves",
+        "check"
+      ],
+      "keywords": [
+        "流程",
+        "保留",
+        "核查"
+      ],
+      "structure": "that staff agreed on是定语从句；preserves为主句谓语，while removing说明同时发生的作用。",
+      "grammar": [
+        "that staff agreed on是定语从句；preserves为主句谓语，while removing说明同时发生的作用。"
+      ],
+      "examTip": "周末210分钟。核心阅读限时9分钟；在阅读模块复查2024年6月四级第一套26—45题，优先检查已有错题的词性和定位证据，不覆盖首次成绩。来源：https://eol.nju.edu.cn/cet4/papers/202406-1.html",
+      "level": "四级长难句",
+      "topic": "规则阅读：一致执行与合理例外"
+    },
+    "trans": [
+      {
+        "source": "公平并不总是意味着每个人走同一条路。",
+        "answer": "Fairness does not always mean that everyone takes the same route.",
+        "alternative": "Being fair does not always mean making everyone use the same route.",
+        "acceptedAnswers": [
+          "Fairness does not always mean that everyone takes the same route.",
+          "Being fair does not always mean making everyone use the same route."
+        ],
+        "keywords": [
+          "fairness",
+          "always",
+          "same route"
+        ],
+        "grammar": "not always表示并不总是，避免写成never。",
+        "chunks": [
+          "does not always mean",
+          "the same route"
+        ],
+        "level": "四级翻译",
+        "topic": "规则阅读：一致执行与合理例外"
+      },
+      {
+        "source": "新的流程在消除障碍的同时保留了安全核查。",
+        "answer": "The new procedure removes a barrier while preserving the safety check.",
+        "alternative": "The new procedure keeps the safety check while removing a barrier.",
+        "acceptedAnswers": [
+          "The new procedure removes a barrier while preserving the safety check.",
+          "The new procedure keeps the safety check while removing a barrier."
+        ],
+        "keywords": [
+          "procedure",
+          "barrier",
+          "safety check"
+        ],
+        "grammar": "while加分词表示同时进行。",
+        "chunks": [
+          "removes a barrier",
+          "preserving the safety check"
+        ],
+        "level": "四级翻译",
+        "topic": "规则阅读：一致执行与合理例外"
+      }
+    ]
+  },
+  "2026-11-30": {
+    "title": "信息判断：匿名消息需要怎样核验",
+    "grammarTip": "核心阅读限时9分钟。11月收尾：用2024年6月四级第一套已完成题目的原文证据复查本周错题，纳入阅读与复盘时间；未完成部分保留，不用未知成绩判断是否升级。来源：https://eol.nju.edu.cn/cet4/papers/202406-1.html",
+    "words": [
+      {
+        "word": "deceive",
+        "phonetic": "/di'si:v/",
+        "pos": "v.",
+        "meaning": "欺骗",
+        "phrase": "deceive readers",
+        "example": "The image could deceive readers.",
+        "exampleZh": "图片可能欺骗读者。"
+      },
+      {
+        "word": "deception",
+        "phonetic": "/di'sepʃәn/",
+        "pos": "n.",
+        "meaning": "欺骗；骗局",
+        "phrase": "a deception",
+        "example": "The novel reveals a deception.",
+        "exampleZh": "小说揭露了一个骗局。"
+      },
+      {
+        "word": "counterfeit",
+        "phonetic": "/ˈkaʊntəfɪt/",
+        "pos": "adj.; n.; v.",
+        "meaning": "伪造的；伪造品；伪造",
+        "phrase": "a counterfeit coin",
+        "example": "The museum displayed a counterfeit coin.",
+        "exampleZh": "博物馆展示了一枚假币。"
+      },
+      {
+        "word": "forgery",
+        "phonetic": "/'fɒ:dʒәri/",
+        "pos": "n.",
+        "meaning": "伪造；伪造品",
+        "phrase": "a forgery",
+        "example": "The signature was a forgery.",
+        "exampleZh": "签名是伪造的。"
+      },
+      {
+        "word": "forge",
+        "phonetic": "/fɒ:dʒ/",
+        "pos": "v.",
+        "meaning": "伪造；锻造；建立",
+        "phrase": "forge links",
+        "example": "The project helped forge links.",
+        "exampleZh": "项目帮助建立联系。"
+      },
+      {
+        "word": "bribe",
+        "phonetic": "/braib/",
+        "pos": "n.; v.",
+        "meaning": "贿赂",
+        "phrase": "a bribe",
+        "example": "The official refused a bribe.",
+        "exampleZh": "官员拒绝了一笔贿赂。"
+      },
+      {
+        "word": "bribery",
+        "phonetic": "/'braibәri/",
+        "pos": "n.",
+        "meaning": "行贿；受贿",
+        "phrase": "bribery",
+        "example": "The report investigated bribery.",
+        "exampleZh": "报告调查了贿赂问题。"
+      },
+      {
+        "word": "corruption",
+        "phonetic": "/kә'rʌpʃәn/",
+        "pos": "n.",
+        "meaning": "腐败；损坏",
+        "phrase": "corruption",
+        "example": "The article exposed corruption.",
+        "exampleZh": "文章揭露了腐败。"
+      },
+      {
+        "word": "corrupt",
+        "phonetic": "/kә'rʌpt/",
+        "pos": "adj.; v.",
+        "meaning": "腐败的；使腐败；损坏",
+        "phrase": "corrupt data",
+        "example": "The copy contained corrupt data.",
+        "exampleZh": "副本含有损坏的数据。"
+      },
+      {
+        "word": "integrity",
+        "phonetic": "/in'tegriti/",
+        "pos": "n.",
+        "meaning": "正直；完整性",
+        "phrase": "her integrity",
+        "example": "We admired her integrity.",
+        "exampleZh": "我们钦佩她的正直。"
+      },
+      {
+        "word": "honest",
+        "phonetic": "/'ɒnist/",
+        "pos": "adj.",
+        "meaning": "诚实的",
+        "phrase": "an honest answer",
+        "example": "Give an honest answer.",
+        "exampleZh": "给出诚实的回答。"
+      },
+      {
+        "word": "confidential",
+        "phonetic": "/.kɒnfi'denʃәl/",
+        "pos": "adj.",
+        "meaning": "机密的；保密的",
+        "phrase": "the details confidential",
+        "example": "Keep the details confidential.",
+        "exampleZh": "对细节保密。"
+      }
+    ],
+    "additionalWords": [
+      {
+        "word": "confidentiality",
+        "phonetic": "/ˌkɒnfɪdenʃiˈæləti/",
+        "pos": "n.",
+        "meaning": "保密；机密性",
+        "phrase": "confidentiality",
+        "example": "The editor explained confidentiality.",
+        "exampleZh": "编辑解释了保密要求。"
+      },
+      {
+        "word": "secrecy",
+        "phonetic": "/'si:krisi/",
+        "pos": "n.",
+        "meaning": "保密；隐秘",
+        "phrase": "in secrecy",
+        "example": "The meeting was held in secrecy.",
+        "exampleZh": "会议秘密举行。"
+      },
+      {
+        "word": "secret",
+        "phonetic": "/'si:krit/",
+        "pos": "n.; adj.",
+        "meaning": "秘密；秘密的",
+        "phrase": "a secret",
+        "example": "The ending remains a secret.",
+        "exampleZh": "结局仍是秘密。"
+      },
+      {
+        "word": "disclose",
+        "phonetic": "/dis'klәuz/",
+        "pos": "v.",
+        "meaning": "披露；透露",
+        "phrase": "disclose her name",
+        "example": "They did not disclose her name.",
+        "exampleZh": "他们没有透露她的名字。"
+      },
+      {
+        "word": "disclosure",
+        "phonetic": "/dis'klәuʒә/",
+        "pos": "n.",
+        "meaning": "披露；透露的事实",
+        "phrase": "disclosure",
+        "example": "The disclosure surprised readers.",
+        "exampleZh": "披露的事实让读者惊讶。"
+      },
+      {
+        "word": "exposure",
+        "phonetic": "/ik'spәuʒә/",
+        "pos": "n.",
+        "meaning": "暴露；接触；揭露",
+        "phrase": "exposure to sunlight",
+        "example": "The material suffered exposure to sunlight.",
+        "exampleZh": "材料暴露在日光下。"
+      },
+      {
+        "word": "reveal",
+        "phonetic": "/ri'vi:l/",
+        "pos": "v.",
+        "meaning": "揭示；显露",
+        "phrase": "reveal a difference",
+        "example": "The records reveal a difference.",
+        "exampleZh": "记录揭示了一处差异。"
+      },
+      {
+        "word": "conceal",
+        "phonetic": "/kәn'si:l/",
+        "pos": "v.",
+        "meaning": "隐藏；隐瞒",
+        "phrase": "conceal the error",
+        "example": "Do not conceal the error.",
+        "exampleZh": "不要隐瞒错误。"
+      },
+      {
+        "word": "disguise",
+        "phonetic": "/dis'gaiz/",
+        "pos": "n.; v.",
+        "meaning": "伪装；掩饰",
+        "phrase": "disguise the problem",
+        "example": "A new name cannot disguise the problem.",
+        "exampleZh": "一个新名称无法掩饰问题。"
+      },
+      {
+        "word": "anonymous",
+        "phonetic": "/ә'nɒnimәs/",
+        "pos": "adj.",
+        "meaning": "匿名的；无名的",
+        "phrase": "an anonymous letter",
+        "example": "The editor received an anonymous letter.",
+        "exampleZh": "编辑收到一封匿名信。"
+      }
+    ],
+    "grammar": [
+      {
+        "prompt": "The line that the photograph omitted ___ the reopening date.",
+        "promptZh": "照片漏掉的那一行包含重新开放日期。",
+        "options": [
+          "containing",
+          "have contained",
+          "contains",
+          "contain"
+        ],
+        "optionsZh": [
+          "分词",
+          "复数形式",
+          "包含（单数）",
+          "原形"
+        ],
+        "answer": 2,
+        "explanation": "line为单数，omitted在从句中；主句用contains。",
+        "tag": "grammar"
+      },
+      {
+        "prompt": "The source's identity should remain ___.",
+        "promptZh": "消息来源的身份应保持机密。",
+        "options": [
+          "confidentially",
+          "confidentiality",
+          "confide",
+          "confidential"
+        ],
+        "optionsZh": [
+          "机密地",
+          "机密性",
+          "吐露",
+          "机密的"
+        ],
+        "answer": 3,
+        "explanation": "remain后用形容词作表语。",
+        "tag": "grammar"
+      },
+      {
+        "prompt": "The room will reopen after the repairs ___ completed.",
+        "promptZh": "维修完成后自习室将重开。",
+        "options": [
+          "are",
+          "is",
+          "be",
+          "being"
+        ],
+        "optionsZh": [
+          "是（复数）",
+          "是（单数）",
+          "原形",
+          "分词"
+        ],
+        "answer": 0,
+        "explanation": "时间状语从句用现在时，repairs复数，构成are completed。",
+        "tag": "grammar"
+      },
+      {
+        "prompt": "We do not know ___ the omission was deliberate.",
+        "promptZh": "我们不知道遗漏是否故意。",
+        "options": [
+          "what",
+          "whether",
+          "which",
+          "whose"
+        ],
+        "optionsZh": [
+          "什么",
+          "是否",
+          "哪一个",
+          "谁的"
+        ],
+        "answer": 1,
+        "explanation": "whether引导表示是否的宾语从句。",
+        "tag": "grammar"
+      },
+      {
+        "prompt": "The editor checked the notice instead of ___ a motive.",
+        "promptZh": "编辑核查告示，而不是猜测动机。",
+        "options": [
+          "guessed",
+          "to guess",
+          "guessing",
+          "guess"
+        ],
+        "optionsZh": [
+          "过去式",
+          "不定式",
+          "猜测（动名词）",
+          "原形"
+        ],
+        "answer": 2,
+        "explanation": "instead of后接动名词。",
+        "tag": "grammar"
+      },
+      {
+        "prompt": "The information ___ verified before publication yesterday.",
+        "promptZh": "这条信息昨天发布前得到了核实。",
+        "options": [
+          "were",
+          "is being",
+          "have been",
+          "was"
+        ],
+        "optionsZh": [
+          "是（复数过去式）",
+          "现在进行",
+          "复数完成式",
+          "是（单数过去式）"
+        ],
+        "answer": 3,
+        "explanation": "information不可数，过去被动语态用was verified。",
+        "tag": "grammar"
+      }
+    ],
+    "reading": {
+      "title": "A Name Withheld, a Claim Checked",
+      "titleZh": "名字保密，说法仍须核查",
+      "level": "四级原创限时阅读",
+      "topic": "信息判断：匿名消息需要怎样核验",
+      "passage": "A student newspaper received an unsigned message saying that a popular study room would close permanently. The writer attached a photograph of a notice and asked the editor not to reveal their name. Several students wanted to publish the warning immediately so that readers could protest before it was too late.\n\nThe editor separated two questions: whether the writer needed privacy, and whether the claim was accurate. Keeping a name confidential did not make the photograph false, but it did not make the interpretation true either. A reporter visited the room and found the full notice. It announced a two-day closure for repairs; the photograph had left out the line containing the reopening date.\n\nThe newspaper published the confirmed timetable and explained the missing context without identifying the person who had sent the message. It did not claim to know whether the omission had been deliberate. The editor also saved the original message so that the correction could be checked later. Readers received useful information, while an uncertain accusation was kept out of the report. Speed mattered, but the few minutes spent checking the complete notice changed the story substantially.",
+      "passageZh": "一份学生报纸收到一条未署名消息，称一间受欢迎的自习室将永久关闭。发信者附上告示照片，并请编辑不要透露姓名。几名学生想立即发布警告，让读者及时抗议。\n\n编辑把两个问题分开：发信者是否需要隐私保护，以及说法是否准确。对姓名保密并不使照片变成假的，却也不使对照片的解释自动成立。一名记者到自习室查看完整告示，发现内容是因维修关闭两天；照片漏掉了写着重新开放日期的那一行。\n\n报纸发布了已核实的时间表，解释了缺失的上下文，没有公开发信者身份，也没有声称知道遗漏是否故意。编辑还保存了原消息，以便日后核查更正。读者获得了有用信息，不确定的指控则没有进入报道。速度固然重要，但花几分钟检查完整告示，就大幅改变了故事。",
+      "questions": [
+        {
+          "prompt": "What did the unsigned message claim?",
+          "promptZh": "匿名消息声称什么？",
+          "options": [
+            "The newspaper had moved.",
+            "The room would open all night.",
+            "The room would close permanently.",
+            "Repairs had already ended."
+          ],
+          "optionsZh": [
+            "报社搬走了。",
+            "自习室将通宵开放。",
+            "自习室将永久关闭。",
+            "维修已经结束。"
+          ],
+          "answer": 2,
+          "explanation": "注意题目问消息的说法，而非核查后的事实。",
+          "tag": "reading"
+        },
+        {
+          "prompt": "What information was missing from the photograph?",
+          "promptZh": "照片缺少什么信息？",
+          "options": [
+            "The room's complete address.",
+            "The editor's signature.",
+            "Every word of the notice.",
+            "The reopening date."
+          ],
+          "optionsZh": [
+            "房间完整地址。",
+            "编辑签名。",
+            "告示的所有文字。",
+            "重新开放日期。"
+          ],
+          "answer": 3,
+          "explanation": "第二段最后一句直接给出缺失内容。",
+          "tag": "reading"
+        },
+        {
+          "prompt": "Why avoid claiming the omission was deliberate?",
+          "promptZh": "为何不声称遗漏是故意的？",
+          "options": [
+            "The available evidence did not establish intent.",
+            "The photograph contained no text.",
+            "The writer had admitted deception.",
+            "Readers preferred no correction."
+          ],
+          "optionsZh": [
+            "现有证据不能确定意图。",
+            "照片没有文字。",
+            "发信者已承认欺骗。",
+            "读者不希望更正。"
+          ],
+          "answer": 0,
+          "explanation": "事实能证实有遗漏，却不能单凭此确定发信者动机。",
+          "tag": "reading"
+        },
+        {
+          "prompt": "What is the central lesson?",
+          "promptZh": "中心思想是什么？",
+          "options": [
+            "Corrections should erase the original message.",
+            "Protecting a source's identity and checking a claim are separate tasks.",
+            "An anonymous message must always be false.",
+            "Fast publication removes the need for evidence."
+          ],
+          "optionsZh": [
+            "更正应抹去原消息。",
+            "保护消息来源身份与核查说法是两项不同任务。",
+            "匿名消息必定虚假。",
+            "快速发布免除了证据需求。"
+          ],
+          "answer": 1,
+          "explanation": "第二段的two questions与结尾做法体现中心论点。",
+          "tag": "reading"
+        }
+      ]
+    },
+    "listening": {
+      "title": "Verify the Date before Publishing",
+      "level": "四级原创短篇 · 浏览器合成朗读",
+      "topic": "信息判断：匿名消息需要怎样核验",
+      "passage": "Please visit the study room before we publish the closure notice. Photograph the whole page, including the line at the bottom. Check the reopening date with the staff member responsible for repairs. We can protect the sender's identity while checking the claim. Do not guess why the original image left out part of the notice. Keep both versions so that we can explain the correction clearly.",
+      "passageZh": "发布关闭消息前，请先去自习室查看。拍下整张告示，包括最底下那一行。向负责维修的工作人员核实重新开放日期。我们可以在核查说法的同时保护发信者身份。不要猜测原图为何漏掉部分告示。保留两个版本，以便清楚说明更正。",
+      "questions": [
+        {
+          "prompt": "What must the new photograph include?",
+          "promptZh": "新照片必须包含什么？",
+          "options": [
+            "Only the sender's name.",
+            "A different building.",
+            "The whole notice, including the bottom line.",
+            "Only the heading."
+          ],
+          "optionsZh": [
+            "只有发信者姓名。",
+            "另一栋楼。",
+            "整张告示，包括末行。",
+            "只有标题。"
+          ],
+          "answer": 2,
+          "explanation": "第二段强调whole page和bottom。",
+          "tag": "listeningChoice"
+        },
+        {
+          "prompt": "What should the reporter avoid?",
+          "promptZh": "记者应该避免什么？",
+          "options": [
+            "Checking the reopening date.",
+            "Keeping both versions.",
+            "Visiting the study room.",
+            "Guessing the reason for the omission."
+          ],
+          "optionsZh": [
+            "核查开放日期。",
+            "保存两个版本。",
+            "去自习室查看。",
+            "猜测遗漏的原因。"
+          ],
+          "answer": 3,
+          "explanation": "第五段禁止无证据猜测动机。",
+          "tag": "listeningChoice"
+        }
+      ]
+    },
+    "sent": {
+      "text": "The photograph that the writer supplied omitted the line which gave the reopening date.",
+      "main": "The photograph omitted the line.",
+      "mainZh": "照片漏掉了那一行。",
+      "translation": "发信者提供的照片漏掉了给出重新开放日期的那一行。",
+      "core": [
+        "photograph",
+        "omitted",
+        "line"
+      ],
+      "keywords": [
+        "照片",
+        "漏掉",
+        "行"
+      ],
+      "structure": "that the writer supplied修饰photograph；which gave the reopening date修饰line；主句谓语是omitted。",
+      "grammar": [
+        "that the writer supplied修饰photograph；which gave the reopening date修饰line；主句谓语是omitted。"
+      ],
+      "examTip": "核心阅读限时9分钟。11月收尾：用2024年6月四级第一套已完成题目的原文证据复查本周错题，纳入阅读与复盘时间；未完成部分保留，不用未知成绩判断是否升级。来源：https://eol.nju.edu.cn/cet4/papers/202406-1.html",
+      "level": "四级长难句",
+      "topic": "信息判断：匿名消息需要怎样核验"
+    },
+    "trans": [
+      {
+        "source": "我们可以保护姓名，同时核查说法。",
+        "answer": "We can protect a person's name while checking the claim.",
+        "alternative": "We can keep a name confidential while verifying the claim.",
+        "acceptedAnswers": [
+          "We can protect a person's name while checking the claim.",
+          "We can keep a name confidential while verifying the claim."
+        ],
+        "keywords": [
+          "protect",
+          "confidential",
+          "claim"
+        ],
+        "grammar": "while后省略与主句相同的主语，使用现在分词表示同时进行。",
+        "chunks": [
+          "protect a person's name",
+          "checking the claim"
+        ],
+        "level": "四级翻译",
+        "topic": "信息判断：匿名消息需要怎样核验"
+      },
+      {
+        "source": "没有证据，我们不应该猜测遗漏是否故意。",
+        "answer": "Without evidence, we should not guess whether the omission was deliberate.",
+        "alternative": "We should not guess whether the omission was deliberate without evidence.",
+        "acceptedAnswers": [
+          "Without evidence, we should not guess whether the omission was deliberate.",
+          "We should not guess whether the omission was deliberate without evidence."
+        ],
+        "keywords": [
+          "evidence",
+          "guess",
+          "whether",
+          "deliberate"
+        ],
+        "grammar": "whether引导宾语从句，deliberate前保留was。",
+        "chunks": [
+          "without evidence",
+          "whether the omission was deliberate"
+        ],
+        "level": "四级翻译",
+        "topic": "信息判断：匿名消息需要怎样核验"
+      }
+    ]
   }
 }
