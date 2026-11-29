@@ -38225,5 +38225,1089 @@
         "topic": "信息判断：匿名消息需要怎样核验"
       }
     ]
+  },
+  "2026-12-01": {
+    "title": "整卷模考一：分配时间与限制结论",
+    "grammarTip": "12月整卷与查漏开始。今日模考安排替换下方常规七模块，不叠加：2024年6月四级第二套，写作30分钟（120—180词）、原录音听力25分钟（1—25题）、阅读40分钟（26—55题）、翻译30分钟（整段），共125分钟；再用20分钟学习和默写今日40词、5分钟标记未完成题与最主要错因，合计约150分钟。若20分钟词汇未做完，保留草稿后续继续，不清分也不赶答。题本、答案和原录音：https://eol.nju.edu.cn/cet4/papers/202406-2.html 。先下载题本，答案在整卷完成后再看；听力首遍不暂停不回放，其他部分按顺序计时。首次做过此套则标记复测，不当作陌生卷成绩；只记录原始题数，不自行换算550分。本日原创阅读4题、听力2题及全文听写、语法6题、主干1句、翻译2句和泛读2题均备齐供查漏，模考日不另行叠加，可在12月2日复盘时选用。无法连续完成整卷时用网页60分钟保底版替换，不称为整套模考。12月13日仍是备考目标；官方2026年下半年笔试为12月12日，赴考以准考证为准。",
+    "words": [
+      {
+        "word": "rubber",
+        "phonetic": "/ˈrʌbə/",
+        "pos": "n.",
+        "meaning": "橡胶；橡皮",
+        "phrase": "rubber cover",
+        "example": "The cable has a rubber cover.",
+        "exampleZh": "电缆有橡胶外套。"
+      },
+      {
+        "word": "metal",
+        "phonetic": "/ˈmetl/",
+        "pos": "n.",
+        "meaning": "金属",
+        "phrase": "scrap metal",
+        "example": "The workers collect scrap metal.",
+        "exampleZh": "工人收集废金属。"
+      },
+      {
+        "word": "steel",
+        "phonetic": "/stiːl/",
+        "pos": "n.",
+        "meaning": "钢；钢材",
+        "phrase": "steel frame",
+        "example": "The bridge has a steel frame.",
+        "exampleZh": "这座桥有钢制框架。"
+      },
+      {
+        "word": "iron",
+        "phonetic": "/ˈaɪən/",
+        "pos": "n.; v.",
+        "meaning": "铁；熨斗；熨平",
+        "phrase": "cast iron",
+        "example": "The gate is made of cast iron.",
+        "exampleZh": "大门由铸铁制成。"
+      },
+      {
+        "word": "copper",
+        "phonetic": "/ˈkɒpə/",
+        "pos": "n.",
+        "meaning": "铜",
+        "phrase": "copper wire",
+        "example": "The motor contains copper wire.",
+        "exampleZh": "马达中有铜线。"
+      },
+      {
+        "word": "aluminium",
+        "phonetic": "/ˌæljəˈmɪniəm/",
+        "pos": "n.",
+        "meaning": "铝",
+        "phrase": "aluminium cans",
+        "example": "We recycle aluminium cans.",
+        "exampleZh": "我们回收铝罐。"
+      },
+      {
+        "word": "alloy",
+        "phonetic": "/ˈælɔɪ/",
+        "pos": "n.",
+        "meaning": "合金",
+        "phrase": "light alloy",
+        "example": "The part uses a light alloy.",
+        "exampleZh": "这个零件使用轻合金。"
+      },
+      {
+        "word": "ore",
+        "phonetic": "/ɔː/",
+        "pos": "n.",
+        "meaning": "矿石",
+        "phrase": "iron ore",
+        "example": "The railway carries iron ore.",
+        "exampleZh": "铁路运送铁矿石。"
+      },
+      {
+        "word": "mine",
+        "phonetic": "/maɪn/",
+        "pos": "n.; v.; pron.",
+        "meaning": "矿；开采；我的（东西）",
+        "phrase": "coal mine",
+        "example": "The coal mine closed last year.",
+        "exampleZh": "这座煤矿去年关闭了。"
+      },
+      {
+        "word": "mining",
+        "phonetic": "/ˈmaɪnɪŋ/",
+        "pos": "n.",
+        "meaning": "采矿；采矿业",
+        "phrase": "mining industry",
+        "example": "The museum explains the mining industry.",
+        "exampleZh": "博物馆介绍采矿业。"
+      },
+      {
+        "word": "coal",
+        "phonetic": "/kəʊl/",
+        "pos": "n.",
+        "meaning": "煤",
+        "phrase": "coal",
+        "example": "The factory burns less coal now.",
+        "exampleZh": "工厂现在燃烧的煤减少了。"
+      },
+      {
+        "word": "petroleum",
+        "phonetic": "/pəˈtrəʊliəm/",
+        "pos": "n.",
+        "meaning": "石油",
+        "phrase": "petroleum",
+        "example": "Some plastics are made from petroleum.",
+        "exampleZh": "一些塑料由石油制成。"
+      }
+    ],
+    "additionalWords": [
+      {
+        "word": "petrol",
+        "phonetic": "/ˈpetrəl/",
+        "pos": "n.",
+        "meaning": "汽油（英式英语）",
+        "phrase": "petrol",
+        "example": "The car needs petrol.",
+        "exampleZh": "汽车需要汽油。"
+      },
+      {
+        "word": "diesel",
+        "phonetic": "/ˈdiːzl/",
+        "pos": "n.",
+        "meaning": "柴油；柴油发动机",
+        "phrase": "diesel engine",
+        "example": "The bus has a diesel engine.",
+        "exampleZh": "这辆公交车装有柴油发动机。"
+      },
+      {
+        "word": "refinery",
+        "phonetic": "/rɪˈfaɪnəri/",
+        "pos": "n.",
+        "meaning": "精炼厂；炼油厂",
+        "phrase": "oil refinery",
+        "example": "The oil refinery is near the port.",
+        "exampleZh": "炼油厂在港口附近。"
+      },
+      {
+        "word": "furnace",
+        "phonetic": "/ˈfɜːnɪs/",
+        "pos": "n.",
+        "meaning": "熔炉；火炉",
+        "phrase": "furnace temperature",
+        "example": "Workers check the furnace temperature.",
+        "exampleZh": "工人检查熔炉温度。"
+      },
+      {
+        "word": "manufacturing",
+        "phonetic": "/ˌmænjuˈfæktʃərɪŋ/",
+        "pos": "n.",
+        "meaning": "制造业；制造",
+        "phrase": "manufacturing",
+        "example": "The town depends on manufacturing.",
+        "exampleZh": "这座城镇依赖制造业。"
+      },
+      {
+        "word": "mechanical",
+        "phonetic": "/məˈkænɪkl/",
+        "pos": "adj.",
+        "meaning": "机械的；机械式的",
+        "phrase": "mechanical fault",
+        "example": "A mechanical fault stopped the lift.",
+        "exampleZh": "一个机械故障使电梯停运。"
+      },
+      {
+        "word": "mechanism",
+        "phonetic": "/ˈmekənɪzəm/",
+        "pos": "n.",
+        "meaning": "机制；机械装置",
+        "phrase": "locking mechanism",
+        "example": "The engineer explained the locking mechanism.",
+        "exampleZh": "工程师解释了锁定装置。"
+      },
+      {
+        "word": "motor",
+        "phonetic": "/ˈməʊtə/",
+        "pos": "n.",
+        "meaning": "马达；发动机",
+        "phrase": "electric motor",
+        "example": "An electric motor drives the pump.",
+        "exampleZh": "电动机驱动水泵。"
+      },
+      {
+        "word": "pump",
+        "phonetic": "/pʌmp/",
+        "pos": "n.; v.",
+        "meaning": "泵；用泵抽送",
+        "phrase": "water pump",
+        "example": "They use a water pump in the garden.",
+        "exampleZh": "他们在花园里使用水泵。"
+      },
+      {
+        "word": "pipe",
+        "phonetic": "/paɪp/",
+        "pos": "n.",
+        "meaning": "管子；管道",
+        "phrase": "water pipe",
+        "example": "A water pipe runs under the road.",
+        "exampleZh": "一根水管从道路下方通过。"
+      }
+    ],
+    "grammar": [
+      {
+        "prompt": "The housing that the technicians reused ___ still strong.",
+        "promptZh": "技术员重复使用的外壳仍然结实。",
+        "options": [
+          "are",
+          "being",
+          "have",
+          "is"
+        ],
+        "optionsZh": [
+          "是（复数）",
+          "分词",
+          "有（复数形式）",
+          "是（单数）"
+        ],
+        "answer": 3,
+        "explanation": "housing是主句单数主语，reused在定语从句中，strong前需要is。",
+        "tag": "grammar"
+      },
+      {
+        "prompt": "The team avoided ___ a claim without production records.",
+        "promptZh": "团队避免在没有生产记录时作出断言。",
+        "options": [
+          "making",
+          "make",
+          "to make",
+          "made"
+        ],
+        "optionsZh": [
+          "作出（动名词）",
+          "原形",
+          "不定式",
+          "过去式"
+        ],
+        "answer": 0,
+        "explanation": "avoid后接动名词making。",
+        "tag": "grammar"
+      },
+      {
+        "prompt": "Only after the trial ended ___ the manager approve the order.",
+        "promptZh": "直到试验结束，经理才批准订单。",
+        "options": [
+          "was",
+          "did",
+          "does",
+          "had"
+        ],
+        "optionsZh": [
+          "过去式系动词",
+          "助动词过去式",
+          "助动词现在式",
+          "过去完成助动词"
+        ],
+        "answer": 1,
+        "explanation": "only加状语置于句首，主句部分倒装；ended确定过去时，approve保留原形。",
+        "tag": "grammar"
+      },
+      {
+        "prompt": "The new pump uses less electricity, ___ its production also requires energy.",
+        "promptZh": "新泵耗电较少，但它的制造也需要能量。",
+        "options": [
+          "unless",
+          "so",
+          "but",
+          "because"
+        ],
+        "optionsZh": [
+          "除非",
+          "因此",
+          "但是",
+          "因为"
+        ],
+        "answer": 2,
+        "explanation": "两部分构成转折，运行耗电少不代表制造无需能量。",
+        "tag": "grammar"
+      },
+      {
+        "prompt": "The engineer insisted that both units ___ tested under the same conditions.",
+        "promptZh": "工程师坚持要求两台设备在相同条件下测试。",
+        "options": [
+          "are",
+          "were",
+          "being",
+          "be"
+        ],
+        "optionsZh": [
+          "现在时",
+          "过去时",
+          "分词",
+          "原形（虚拟要求）"
+        ],
+        "answer": 3,
+        "explanation": "insist表示坚持要求时，从句用should加原形，should可省略；被动为be tested。",
+        "tag": "grammar"
+      },
+      {
+        "prompt": "Every day, the workers check the ___ operating records.",
+        "promptZh": "工人每天检查日常运行记录。",
+        "options": [
+          "everyday",
+          "every day",
+          "everyday's",
+          "every days"
+        ],
+        "optionsZh": [
+          "日常的",
+          "每天",
+          "错误所有格",
+          "错误复数"
+        ],
+        "answer": 0,
+        "explanation": "空格修饰名词records，使用形容词everyday；句首every day是时间状语。",
+        "tag": "grammar"
+      }
+    ],
+    "reading": {
+      "title": "A Second Life for Factory Parts",
+      "titleZh": "工厂零件的第二次生命",
+      "level": "四级原创限时阅读",
+      "topic": "整卷模考一：分配时间与限制结论",
+      "passage": "When a small factory replaced its pumps, the purchasing team preferred new units with lower electricity consumption. A repair company offered another option: keep the metal housings and replace only the worn internal parts. Its proposal cost less, but the team wanted evidence that the repaired units would still meet the required standard.\n\nAn engineer tested one repaired pump and one new pump under the same operating conditions. The new unit used slightly less electricity during the trial. However, the comparison did not include the energy needed to manufacture a complete replacement. The repair company argued that reusing the heavy housing could reduce that earlier cost. The engineer accepted this as a reasonable possibility, but requested production records before making a claim about total energy use.\n\nThe factory decided to repair two units first and monitor their performance for three months. It would record breakdowns as well as electricity consumption. This small trial could reveal practical problems, although it would not prove that every old pump was suitable for repair. The manager's decision was therefore a limited commitment: preserve useful materials when evidence supports doing so, while keeping safety and reliability as requirements that savings cannot replace.",
+      "passageZh": "一家小工厂更换水泵时，采购团队倾向于耗电更低的新设备。一家维修公司提出另一个选择：保留金属外壳，只更换磨损的内部零件。这个方案更便宜，但团队希望有证据证明修复的设备仍符合所需标准。\n\n一名工程师在相同运行条件下测试了一台修复水泵和一台新水泵。新设备在试验中耗电略少。不过，这个比较没有包括制造整台替代设备所需的能量。维修公司认为，重复使用沉重的外壳可能减少这部分先前的能耗。工程师认可这种可能性具有合理性，但要求先提供生产记录，再对总能耗作出结论。\n\n工厂决定先修复两台设备，并监测三个月的性能。除了耗电量，还要记录故障。这个小规模试验能够揭示实际问题，却不能证明所有旧水泵都适合维修。因此，经理作出的是有限度的承诺：在证据支持时保留有用材料，同时坚持安全和可靠性要求，节省费用不能取代这些要求。",
+      "questions": [
+        {
+          "prompt": "What did the repair company propose?",
+          "promptZh": "维修公司提出了什么方案？",
+          "options": [
+            "Replace every pump with a larger model.",
+            "Stop measuring electricity consumption.",
+            "Remove all safety requirements.",
+            "Keep the housings and replace worn internal parts."
+          ],
+          "optionsZh": [
+            "把每台水泵换成更大的型号。",
+            "停止测量耗电量。",
+            "取消全部安全要求。",
+            "保留外壳，更换磨损的内部零件。"
+          ],
+          "answer": 3,
+          "explanation": "第一段明确区分保留外壳与更换内部零件。",
+          "tag": "reading"
+        },
+        {
+          "prompt": "What did the initial comparison leave out?",
+          "promptZh": "最初的比较没有包括什么？",
+          "options": [
+            "Energy used to manufacture a complete replacement.",
+            "The operating conditions during the trial.",
+            "The existence of a repair company.",
+            "All electricity used by the new pump."
+          ],
+          "optionsZh": [
+            "制造整台替代设备所需的能量。",
+            "试验中的运行条件。",
+            "维修公司的存在。",
+            "新水泵使用的全部电量。"
+          ],
+          "answer": 0,
+          "explanation": "however之后指出比较边界，不能把运行能耗当总能耗。",
+          "tag": "reading"
+        },
+        {
+          "prompt": "Why did the engineer request production records?",
+          "promptZh": "工程师为何要求生产记录？",
+          "options": [
+            "To ignore the manufacturing process.",
+            "To check the claim about total energy use.",
+            "To prove repairs are always unsafe.",
+            "To cancel any future trial."
+          ],
+          "optionsZh": [
+            "忽略制造过程。",
+            "核查关于总能耗的说法。",
+            "证明维修总是不安全。",
+            "取消今后的所有试验。"
+          ],
+          "answer": 1,
+          "explanation": "工程师认可可能性，但要求证据再作总量判断。",
+          "tag": "reading"
+        },
+        {
+          "prompt": "Which conclusion best matches the factory's decision?",
+          "promptZh": "哪个结论最符合工厂的决定？",
+          "options": [
+            "Low cost makes safety checks unnecessary.",
+            "Repairing equipment always saves the most energy.",
+            "A limited trial can guide a cautious decision.",
+            "Two repaired pumps will prove all old pumps are reliable."
+          ],
+          "optionsZh": [
+            "低成本让安全检查变得多余。",
+            "维修设备总能最大程度节能。",
+            "有限试验可以帮助谨慎决策。",
+            "两台修好的水泵会证明所有旧泵都可靠。"
+          ],
+          "answer": 2,
+          "explanation": "最后一段明确限定试验范围，并保留安全和可靠性要求。",
+          "tag": "reading"
+        }
+      ]
+    },
+    "listening": {
+      "title": "Keep the Two Energy Records Separate",
+      "level": "四级原创短篇 · 浏览器合成朗读",
+      "topic": "整卷模考一：分配时间与限制结论",
+      "passage": "For the pump trial, please use two separate recording sheets. The first should show electricity consumption during daily operation. The second should list repairs, unexpected stops, and replacement parts. Do not combine these figures into a single score yet. We still need the supplier's records of energy used in production. A lower electricity bill alone cannot establish the total saving. Check both machines under the same conditions every Friday afternoon. If either machine becomes unsafe, stop it immediately and contact the engineer. The three-month trial is intended to inform our next purchase.",
+      "passageZh": "水泵试验请使用两张独立的记录表。第一张记录每天运行期间的耗电量。第二张列出维修、意外停机和替换零件。暂时不要把这些数字合成一个分数。我们仍需要供应商提供生产能耗记录。仅凭电费较低不能确定总节省量。每周五下午在相同条件下检查两台机器。如果任何一台机器变得不安全，立即停机并联系工程师。三个月的试验旨在为下一次采购提供依据。",
+      "questions": [
+        {
+          "prompt": "What belongs on the second sheet?",
+          "promptZh": "第二张记录表应记录什么？",
+          "options": [
+            "Only the purchase price.",
+            "The employees' holiday plans.",
+            "A final combined score.",
+            "Repairs and unexpected stops."
+          ],
+          "optionsZh": [
+            "只有采购价格。",
+            "员工休假计划。",
+            "最终综合分数。",
+            "维修和意外停机。"
+          ],
+          "answer": 3,
+          "explanation": "第三段说明第二张表的内容，不能与第一张耗电记录混淆。",
+          "tag": "listeningChoice"
+        },
+        {
+          "prompt": "What should happen if a machine becomes unsafe?",
+          "promptZh": "机器不安全时该怎么办？",
+          "options": [
+            "Stop it and contact the engineer.",
+            "Wait until the end of three months.",
+            "Continue to reduce the electricity bill.",
+            "Combine all the figures immediately."
+          ],
+          "optionsZh": [
+            "停机并联系工程师。",
+            "等到三个月结束。",
+            "继续运行以降低电费。",
+            "立即合并所有数字。"
+          ],
+          "answer": 0,
+          "explanation": "第八段的if引出触发条件，主句要求立即行动。",
+          "tag": "listeningChoice"
+        }
+      ]
+    },
+    "sent": {
+      "text": "The comparison that the engineer made excludes the energy which was used during production.",
+      "main": "The comparison excludes the energy.",
+      "mainZh": "比较不包括那部分能耗。",
+      "translation": "工程师作出的比较不包括生产过程中使用的能量。",
+      "core": [
+        "comparison",
+        "excludes",
+        "energy"
+      ],
+      "keywords": [
+        "比较",
+        "不包括",
+        "能量"
+      ],
+      "structure": "that the engineer made修饰comparison；which was used during production修饰energy；主句谓语为excludes。",
+      "grammar": [
+        "that the engineer made修饰comparison；which was used during production修饰energy；主句谓语为excludes。"
+      ],
+      "examTip": "12月整卷与查漏开始。今日模考安排替换下方常规七模块，不叠加：2024年6月四级第二套，写作30分钟（120—180词）、原录音听力25分钟（1—25题）、阅读40分钟（26—55题）、翻译30分钟（整段），共125分钟；再用20分钟学习和默写今日40词、5分钟标记未完成题与最主要错因，合计约150分钟。若20分钟词汇未做完，保留草稿后续继续，不清分也不赶答。题本、答案和原录音：https://eol.nju.edu.cn/cet4/papers/202406-2.html 。先下载题本，答案在整卷完成后再看；听力首遍不暂停不回放，其他部分按顺序计时。首次做过此套则标记复测，不当作陌生卷成绩；只记录原始题数，不自行换算550分。本日原创阅读4题、听力2题及全文听写、语法6题、主干1句、翻译2句和泛读2题均备齐供查漏，模考日不另行叠加，可在12月2日复盘时选用。无法连续完成整卷时用网页60分钟保底版替换，不称为整套模考。12月13日仍是备考目标；官方2026年下半年笔试为12月12日，赴考以准考证为准。",
+      "level": "四级长难句",
+      "topic": "整卷模考一：分配时间与限制结论"
+    },
+    "trans": [
+      {
+        "source": "我们需要更多记录，才能判断总能耗是否下降。",
+        "answer": "We need more records to judge whether total energy use has fallen.",
+        "alternative": "We need additional records to determine whether total energy consumption has decreased.",
+        "acceptedAnswers": [
+          "We need more records to judge whether total energy use has fallen.",
+          "We need additional records to determine whether total energy consumption has decreased."
+        ],
+        "keywords": [
+          "records",
+          "whether",
+          "energy"
+        ],
+        "grammar": "whether引导宾语从句，has fallen表示到目前为止的变化。",
+        "chunks": [
+          "more records",
+          "total energy use"
+        ],
+        "level": "四级翻译",
+        "topic": "整卷模考一：分配时间与限制结论"
+      },
+      {
+        "source": "虽然维修更便宜，但安全要求仍然重要。",
+        "answer": "Although repairs are cheaper, safety requirements remain important.",
+        "alternative": "Though repairing the equipment costs less, safety requirements are still important.",
+        "acceptedAnswers": [
+          "Although repairs are cheaper, safety requirements remain important.",
+          "Though repairing the equipment costs less, safety requirements are still important."
+        ],
+        "keywords": [
+          "although",
+          "though",
+          "safety",
+          "important"
+        ],
+        "grammar": "although从句不与but重复使用；important前需要remain或are。",
+        "chunks": [
+          "repairs are cheaper",
+          "safety requirements remain important"
+        ],
+        "level": "四级翻译",
+        "topic": "整卷模考一：分配时间与限制结论"
+      }
+    ],
+    "examPractice": {
+      "kind": "full-paper mock",
+      "paper": "2024年6月大学英语四级第二套",
+      "sourceUrl": "https://eol.nju.edu.cn/cet4/papers/202406-2.html",
+      "sourceVerifiedOn": "2026-11-29",
+      "audioUrl": "https://eol.nju.edu.cn/cet4/papers/2024%E5%B9%B46%E6%9C%88%E5%A4%A7%E5%AD%A6%E8%8B%B1%E8%AF%AD%E5%9B%9B%E7%BA%A7%E5%90%AC%E5%8A%9B%EF%BC%88%E7%AC%AC2%E5%A5%97%EF%BC%89.mp3",
+      "audioCheck": "HTTP 200; audio/mpeg; Content-Length 22652772; 2026-11-29",
+      "mode": "Use the linked full paper and original audio; local core questions remain original supplementary practice.",
+      "totalMinutes": 150,
+      "fullPaperMinutes": 125,
+      "officialDateNotice": {
+        "date": "2026-12-12",
+        "source": "https://www.neea.edu.cn/html1/report/2609/1-1.htm",
+        "targetDate": "2026-12-13",
+        "note": "User study target retained; actual attendance follows admission ticket."
+      }
+    }
+  },
+  "2026-12-02": {
+    "title": "模考查漏：先定位原因，再选择修补",
+    "grammarTip": "今日约150分钟，沿用七模块时间，用12月1日2024年6月四级第二套的实际作答查漏；不再叠加新整卷。题本与解析：https://eol.nju.edu.cn/cet4/papers/202406-2.html 。在听力25分钟内选原卷最多3道错题回听，其余完成本日原创2题和全文听写；阅读20分钟内用9分钟做本日4题，余时复查原卷最多2道错题并标证据；主干与表达15分钟内检查原卷作文和整段翻译中的主谓、be动词与拼写，再做本日1句主干、2句翻译。词汇35、语法15、泛读30、复盘10分钟不额外加量。若尚未做整卷，不把未知视作低分，按本日原创材料完成常规150分钟，另择可连续计时的时段完成原卷；已完成内容和首次成绩均保留。12月13日为备考目标；正式笔试日期请核对准考证，官方2026年下半年安排为12月12日。",
+    "words": [
+      {
+        "word": "pipeline",
+        "phonetic": "/ˈpaɪplaɪn/",
+        "pos": "n.",
+        "meaning": "管道；输送管线",
+        "phrase": "pipeline",
+        "example": "The pipeline carries water to the village.",
+        "exampleZh": "管道把水送到村庄。"
+      },
+      {
+        "word": "wire",
+        "phonetic": "/ˈwaɪə/",
+        "pos": "n.; v.",
+        "meaning": "金属丝；电线；给……接线",
+        "phrase": "loose wire",
+        "example": "Keep the loose wire away from water.",
+        "exampleZh": "让松动的电线远离水。"
+      },
+      {
+        "word": "electric",
+        "phonetic": "/ɪˈlektrɪk/",
+        "pos": "adj.",
+        "meaning": "电动的；电的",
+        "phrase": "electric drill",
+        "example": "They bought an electric drill.",
+        "exampleZh": "他们买了一把电钻。"
+      },
+      {
+        "word": "electrical",
+        "phonetic": "/ɪˈlektrɪkl/",
+        "pos": "adj.",
+        "meaning": "电的；与电有关的",
+        "phrase": "electrical repairs",
+        "example": "Leave electrical repairs to trained staff.",
+        "exampleZh": "把电气维修交给受过培训的人员。"
+      },
+      {
+        "word": "electrician",
+        "phonetic": "/ɪˌlekˈtrɪʃn/",
+        "pos": "n.",
+        "meaning": "电工",
+        "phrase": "electrician",
+        "example": "An electrician checked the lights.",
+        "exampleZh": "一名电工检查了灯具。"
+      },
+      {
+        "word": "plumber",
+        "phonetic": "/ˈplʌmə/",
+        "pos": "n.",
+        "meaning": "水管工",
+        "phrase": "plumber",
+        "example": "The plumber fixed the leak.",
+        "exampleZh": "水管工修好了漏水处。"
+      },
+      {
+        "word": "plumbing",
+        "phonetic": "/ˈplʌmɪŋ/",
+        "pos": "n.",
+        "meaning": "管道系统；管道安装与维修",
+        "phrase": "plumbing",
+        "example": "The building needs new plumbing.",
+        "exampleZh": "这栋楼需要新的管道系统。"
+      },
+      {
+        "word": "carpenter",
+        "phonetic": "/ˈkɑːpəntə/",
+        "pos": "n.",
+        "meaning": "木匠",
+        "phrase": "carpenter",
+        "example": "A carpenter repaired the wooden door.",
+        "exampleZh": "一名木匠修好了木门。"
+      },
+      {
+        "word": "carpentry",
+        "phonetic": "/ˈkɑːpəntri/",
+        "pos": "n.",
+        "meaning": "木工手艺；木工活",
+        "phrase": "carpentry",
+        "example": "She is learning carpentry.",
+        "exampleZh": "她正在学习木工。"
+      },
+      {
+        "word": "construction",
+        "phonetic": "/kənˈstrʌkʃn/",
+        "pos": "n.",
+        "meaning": "建造；建筑施工",
+        "phrase": "under construction",
+        "example": "The road is under construction.",
+        "exampleZh": "这条路正在施工。"
+      },
+      {
+        "word": "concrete",
+        "phonetic": "/ˈkɒŋkriːt/",
+        "pos": "n.; adj.",
+        "meaning": "混凝土；具体的",
+        "phrase": "concrete evidence",
+        "example": "We need concrete evidence for the claim.",
+        "exampleZh": "我们需要具体证据支持这个说法。"
+      },
+      {
+        "word": "cement",
+        "phonetic": "/sɪˈment/",
+        "pos": "n.; v.",
+        "meaning": "水泥；巩固",
+        "phrase": "cement",
+        "example": "The workers mixed cement with water.",
+        "exampleZh": "工人把水泥与水混合。"
+      }
+    ],
+    "additionalWords": [
+      {
+        "word": "brick",
+        "phonetic": "/brɪk/",
+        "pos": "n.",
+        "meaning": "砖；砖块",
+        "phrase": "red brick",
+        "example": "The wall is built of red brick.",
+        "exampleZh": "墙由红砖砌成。"
+      },
+      {
+        "word": "timber",
+        "phonetic": "/ˈtɪmbə/",
+        "pos": "n.",
+        "meaning": "木材；木料",
+        "phrase": "timber",
+        "example": "The beams are made of timber.",
+        "exampleZh": "梁由木材制成。"
+      },
+      {
+        "word": "lumber",
+        "phonetic": "/ˈlʌmbə/",
+        "pos": "n.; v.",
+        "meaning": "木材（美式英语）；笨重地移动",
+        "phrase": "lumber",
+        "example": "The truck carries lumber.",
+        "exampleZh": "卡车运载木材。"
+      },
+      {
+        "word": "scaffold",
+        "phonetic": "/ˈskæfəʊld/",
+        "pos": "n.",
+        "meaning": "脚手架",
+        "phrase": "scaffold",
+        "example": "The builders erected a scaffold.",
+        "exampleZh": "建筑工人搭起了脚手架。"
+      },
+      {
+        "word": "architect",
+        "phonetic": "/ˈɑːkɪtekt/",
+        "pos": "n.",
+        "meaning": "建筑师",
+        "phrase": "architect",
+        "example": "The architect designed a bright entrance.",
+        "exampleZh": "建筑师设计了一个明亮的入口。"
+      },
+      {
+        "word": "architecture",
+        "phonetic": "/ˈɑːkɪtektʃə/",
+        "pos": "n.",
+        "meaning": "建筑学；建筑风格",
+        "phrase": "modern architecture",
+        "example": "She studies modern architecture.",
+        "exampleZh": "她研究现代建筑。"
+      },
+      {
+        "word": "surveyor",
+        "phonetic": "/səˈveɪə/",
+        "pos": "n.",
+        "meaning": "测量员；勘测员",
+        "phrase": "surveyor",
+        "example": "A surveyor measured the land.",
+        "exampleZh": "测量员丈量了土地。"
+      },
+      {
+        "word": "blueprint",
+        "phonetic": "/ˈbluːprɪnt/",
+        "pos": "n.",
+        "meaning": "蓝图；详细计划",
+        "phrase": "blueprint",
+        "example": "The team revised the blueprint.",
+        "exampleZh": "团队修改了蓝图。"
+      },
+      {
+        "word": "workshop",
+        "phonetic": "/ˈwɜːkʃɒp/",
+        "pos": "n.",
+        "meaning": "车间；研讨会",
+        "phrase": "small workshop",
+        "example": "The parts are made in a small workshop.",
+        "exampleZh": "这些零件在一个小车间制造。"
+      },
+      {
+        "word": "assembly",
+        "phonetic": "/əˈsembli/",
+        "pos": "n.",
+        "meaning": "装配；集会",
+        "phrase": "assembly process",
+        "example": "The instructions explain the assembly process.",
+        "exampleZh": "说明书解释了装配过程。"
+      }
+    ],
+    "grammar": [
+      {
+        "prompt": "The patch that appeared after the storm ___ larger today.",
+        "promptZh": "暴雨后出现的潮斑今天更大了。",
+        "options": [
+          "is",
+          "are",
+          "being",
+          "have"
+        ],
+        "optionsZh": [
+          "是（单数）",
+          "是（复数）",
+          "分词",
+          "有（复数形式）"
+        ],
+        "answer": 0,
+        "explanation": "主句主语patch为单数；appeared在定语从句里，larger前仍需is。",
+        "tag": "grammar"
+      },
+      {
+        "prompt": "The volunteers waited until the wall ___ completely dry last week.",
+        "promptZh": "志愿者上周等到墙面完全干燥。",
+        "options": [
+          "has",
+          "was",
+          "were",
+          "is"
+        ],
+        "optionsZh": [
+          "有",
+          "是（过去单数）",
+          "是（过去复数）",
+          "是（现在单数）"
+        ],
+        "answer": 1,
+        "explanation": "last week要求过去时，wall为单数，dry是形容词。",
+        "tag": "grammar"
+      },
+      {
+        "prompt": "The surveyor suggested ___ the edge with a pencil.",
+        "promptZh": "勘测员建议用铅笔标出边缘。",
+        "options": [
+          "to mark",
+          "marked",
+          "marking",
+          "mark"
+        ],
+        "optionsZh": [
+          "不定式",
+          "过去式",
+          "标记（动名词）",
+          "原形"
+        ],
+        "answer": 2,
+        "explanation": "suggest后接动名词；不能套用want to do。",
+        "tag": "grammar"
+      },
+      {
+        "prompt": "Had they painted immediately, they ___ the evidence.",
+        "promptZh": "如果他们当时立即粉刷，就可能掩盖证据。",
+        "options": [
+          "might hide",
+          "will hide",
+          "are hiding",
+          "might have hidden"
+        ],
+        "optionsZh": [
+          "现在或将来可能掩盖",
+          "将掩盖",
+          "正在掩盖",
+          "可能已经掩盖"
+        ],
+        "answer": 3,
+        "explanation": "Had they painted等于If they had painted，过去虚拟的主句用might have加过去分词。",
+        "tag": "grammar"
+      },
+      {
+        "prompt": "The cause remains uncertain, ___ further observations are necessary.",
+        "promptZh": "原因仍不明确，因此需要进一步观察。",
+        "options": [
+          "so",
+          "although",
+          "unless",
+          "whereas"
+        ],
+        "optionsZh": [
+          "因此",
+          "虽然",
+          "除非",
+          "然而"
+        ],
+        "answer": 0,
+        "explanation": "两部分是原因与结果；so后给出所需行动。",
+        "tag": "grammar"
+      },
+      {
+        "prompt": "We ___ the repair will improve the room's condition.",
+        "promptZh": "我们认为维修会改善房间状况。",
+        "options": [
+          "thoughts",
+          "think",
+          "thing",
+          "thinking"
+        ],
+        "optionsZh": [
+          "想法（名词复数）",
+          "认为",
+          "东西",
+          "思考（分词）"
+        ],
+        "answer": 1,
+        "explanation": "we后缺主句谓语，选择think；thing是名词，improve注意拼写。",
+        "tag": "grammar"
+      }
+    ],
+    "reading": {
+      "title": "Before the Wall Was Painted",
+      "titleZh": "重新粉刷墙面之前",
+      "level": "四级原创限时阅读",
+      "topic": "模考查漏：先定位原因，再选择修补",
+      "passage": "A community workshop had a damp patch near its ceiling. Because the room was about to host an exhibition, several volunteers suggested painting over the mark that weekend. The carpenter who was repairing a nearby cupboard advised them to wait. A clean surface might improve the room's appearance while hiding a problem that was still developing.\n\nA surveyor inspected the roof, the water pipes, and the wall outside. The roof showed no obvious damage, and the pipes remained dry during the inspection. However, water had collected beside a blocked drain after heavy rain. The surveyor explained that the patch alone could not identify the cause. Its position, recent weather, and repeated measurements were more useful than its colour.\n\nThe volunteers cleared the drain and marked the edge of the patch with a pencil. They then checked whether it expanded after the next rainfall. Only after the wall had remained dry did they repair the damaged surface and repaint it. This sequence took longer than the original weekend plan, but it reduced the chance of repeating the work. The lesson was not that every stain requires an expensive investigation. It was that a visible improvement should follow a reasonable check of the underlying cause, rather than substitute for one.",
+      "passageZh": "一间社区工作室的天花板附近出现了一块潮湿痕迹。房间即将举办展览，几名志愿者建议周末把痕迹涂掉。正在修理旁边柜子的木匠劝他们等等。干净的表面也许能改善房间外观，却可能掩盖仍在发展的故障。\n\n一名勘测员检查了屋顶、水管和外墙。屋顶没有明显损坏，检查期间水管也保持干燥。不过，大雨后堵塞的排水口旁积了水。勘测员解释，仅凭那块潮斑无法确定原因；它的位置、近期天气和反复测量比颜色更有用。\n\n志愿者疏通排水口，用铅笔标出潮斑的边缘，然后检查下次降雨后它是否扩大。只有墙面持续保持干燥后，他们才修补损坏的表面并重新粉刷。这个顺序比原来的周末计划花费更久，却降低了返工的可能性。这并不是说每一块污渍都需要昂贵的调查，而是说，外观上的改善应在合理检查根本原因之后进行，不能替代这种检查。",
+      "questions": [
+        {
+          "prompt": "Why did the carpenter suggest waiting?",
+          "promptZh": "木匠为什么建议等待？",
+          "options": [
+            "Painting could hide an ongoing problem.",
+            "The exhibition had already been cancelled.",
+            "All volunteers had left the town.",
+            "The cupboard needed a different colour."
+          ],
+          "optionsZh": [
+            "粉刷可能掩盖仍在发展的故障。",
+            "展览已被取消。",
+            "所有志愿者都离开了城镇。",
+            "柜子需要另一种颜色。"
+          ],
+          "answer": 0,
+          "explanation": "第一段最后一句指出外观改善与问题解决不是同一回事。",
+          "tag": "reading"
+        },
+        {
+          "prompt": "What did the inspection reveal?",
+          "promptZh": "检查发现了什么？",
+          "options": [
+            "The wall had already been repainted.",
+            "Water had collected beside a blocked drain.",
+            "Every pipe was leaking continuously.",
+            "The roof had a large visible hole."
+          ],
+          "optionsZh": [
+            "墙已经重新粉刷。",
+            "堵塞的排水口旁有积水。",
+            "所有水管都持续漏水。",
+            "屋顶有一个明显大洞。"
+          ],
+          "answer": 1,
+          "explanation": "第二段转折后的信息才是发现；屋顶和水管并未呈现相应损坏。",
+          "tag": "reading"
+        },
+        {
+          "prompt": "Why mark the edge of the patch?",
+          "promptZh": "为何标出潮斑边缘？",
+          "options": [
+            "To hide its position from visitors.",
+            "To prove the roof was new.",
+            "To check whether it expanded after rain.",
+            "To prepare a decorative border."
+          ],
+          "optionsZh": [
+            "向访客隐藏它的位置。",
+            "证明屋顶是新的。",
+            "检查雨后是否扩大。",
+            "准备装饰边框。"
+          ],
+          "answer": 2,
+          "explanation": "第三段把标记和下一次降雨后的检查连接起来。",
+          "tag": "reading"
+        },
+        {
+          "prompt": "What principle does the passage support?",
+          "promptZh": "文章支持什么原则？",
+          "options": [
+            "Every stain demands an expensive investigation.",
+            "The fastest repair is always the most reliable.",
+            "Colour alone can identify every source of damp.",
+            "Check a likely cause before repairing only the appearance."
+          ],
+          "optionsZh": [
+            "每块污渍都需要昂贵调查。",
+            "最快的维修总是最可靠。",
+            "仅凭颜色就能识别所有潮湿来源。",
+            "只修整外观前，先检查可能的原因。"
+          ],
+          "answer": 3,
+          "explanation": "结尾明确限定结论，避免扩大为所有情况都需昂贵调查。",
+          "tag": "reading"
+        }
+      ]
+    },
+    "listening": {
+      "title": "Record the Damp Patch First",
+      "level": "四级原创短篇 · 浏览器合成朗读",
+      "topic": "模考查漏：先定位原因，再选择修补",
+      "passage": "Before the exhibition, please photograph the damp patch near the ceiling. Include the pencil mark so we can compare its size later. The drain has been cleared, but we need another check after rain. Please leave the wall unpainted until the surveyor confirms it is dry. This does not mean that every room must close. The exhibition can use the hall on the ground floor as planned. Put the photographs and inspection dates in the same folder. If the patch grows, tell the manager before any surface repairs begin. Clear records will help us avoid paying for the same work twice.",
+      "passageZh": "展览前，请给天花板附近的潮斑拍照。把铅笔标记也拍进去，便于之后比较大小。排水口已疏通，但下雨后还需要检查一次。请先不要粉刷墙面，直到勘测员确认墙已干燥。这不意味着每个房间都必须关闭。展览可以按原计划使用一楼大厅。把照片和检查日期放在同一个文件夹。如果潮斑扩大，请在表面维修开始前告知经理。清楚的记录将帮助我们避免为同样的工作付两次钱。",
+      "questions": [
+        {
+          "prompt": "When can the wall be painted?",
+          "promptZh": "什么时候可以粉刷墙面？",
+          "options": [
+            "After the surveyor confirms it is dry.",
+            "Immediately after the photograph is taken.",
+            "As soon as the exhibition starts.",
+            "Before the drain is cleared."
+          ],
+          "optionsZh": [
+            "勘测员确认墙面干燥之后。",
+            "拍照之后立刻。",
+            "展览一开始就可以。",
+            "疏通排水口之前。"
+          ],
+          "answer": 0,
+          "explanation": "第四段until给出了允许粉刷的条件，不是拍照即完成检查。",
+          "tag": "listeningChoice"
+        },
+        {
+          "prompt": "What will happen to the exhibition?",
+          "promptZh": "展览将怎样安排？",
+          "options": [
+            "It has no available space.",
+            "It can use the ground-floor hall as planned.",
+            "It must close every room.",
+            "It will move to another town."
+          ],
+          "optionsZh": [
+            "没有可用空间。",
+            "可按计划使用一楼大厅。",
+            "必须关闭每个房间。",
+            "将搬到另一座城镇。"
+          ],
+          "answer": 1,
+          "explanation": "第五、六段先否定全面关闭，再明确保留大厅安排。",
+          "tag": "listeningChoice"
+        }
+      ]
+    },
+    "sent": {
+      "text": "The volunteers who cleared the drain checked whether the damp patch had expanded.",
+      "main": "The volunteers checked whether the damp patch had expanded.",
+      "mainZh": "志愿者检查潮斑是否扩大。",
+      "translation": "疏通排水口的志愿者检查潮斑是否已经扩大。",
+      "core": [
+        "volunteers",
+        "checked",
+        "whether",
+        "patch",
+        "expanded"
+      ],
+      "keywords": [
+        "志愿者",
+        "检查",
+        "是否",
+        "扩大"
+      ],
+      "structure": "who cleared the drain为修饰volunteers的定语从句；checked是主句谓语；whether从句作checked的宾语。",
+      "grammar": [
+        "who cleared the drain为修饰volunteers的定语从句；checked是主句谓语；whether从句作checked的宾语。"
+      ],
+      "examTip": "今日约150分钟，沿用七模块时间，用12月1日2024年6月四级第二套的实际作答查漏；不再叠加新整卷。题本与解析：https://eol.nju.edu.cn/cet4/papers/202406-2.html 。在听力25分钟内选原卷最多3道错题回听，其余完成本日原创2题和全文听写；阅读20分钟内用9分钟做本日4题，余时复查原卷最多2道错题并标证据；主干与表达15分钟内检查原卷作文和整段翻译中的主谓、be动词与拼写，再做本日1句主干、2句翻译。词汇35、语法15、泛读30、复盘10分钟不额外加量。若尚未做整卷，不把未知视作低分，按本日原创材料完成常规150分钟，另择可连续计时的时段完成原卷；已完成内容和首次成绩均保留。12月13日为备考目标；正式笔试日期请核对准考证，官方2026年下半年安排为12月12日。",
+      "level": "四级长难句",
+      "topic": "模考查漏：先定位原因，再选择修补"
+    },
+    "trans": [
+      {
+        "source": "在确定原因之前，改善外观可能只是掩盖问题。",
+        "answer": "Before the cause is identified, improving the appearance may only hide the problem.",
+        "alternative": "Improving the appearance may simply conceal the problem before its cause is found.",
+        "acceptedAnswers": [
+          "Before the cause is identified, improving the appearance may only hide the problem.",
+          "Improving the appearance may simply conceal the problem before its cause is found."
+        ],
+        "keywords": [
+          "before",
+          "cause",
+          "appearance",
+          "problem"
+        ],
+        "grammar": "动名词improving作主语；cause is identified为被动语态。",
+        "chunks": [
+          "before the cause is identified",
+          "hide the problem"
+        ],
+        "level": "四级翻译",
+        "topic": "模考查漏：先定位原因，再选择修补"
+      },
+      {
+        "source": "清楚的记录帮助我们避免重复同样的维修。",
+        "answer": "Clear records help us avoid repeating the same repairs.",
+        "alternative": "Clear records help us to avoid doing the same repairs again.",
+        "acceptedAnswers": [
+          "Clear records help us avoid repeating the same repairs.",
+          "Clear records help us to avoid doing the same repairs again."
+        ],
+        "keywords": [
+          "records",
+          "avoid",
+          "same",
+          "repairs"
+        ],
+        "grammar": "help后可接原形或to do；avoid后接动名词。",
+        "chunks": [
+          "clear records",
+          "avoid repeating the same repairs"
+        ],
+        "level": "四级翻译",
+        "topic": "模考查漏：先定位原因，再选择修补"
+      }
+    ],
+    "examPractice": {
+      "kind": "review",
+      "paper": "2024年6月大学英语四级第二套",
+      "sourceUrl": "https://eol.nju.edu.cn/cet4/papers/202406-2.html",
+      "sourceVerifiedOn": "2026-11-29",
+      "audioUrl": "https://eol.nju.edu.cn/cet4/papers/2024%E5%B9%B46%E6%9C%88%E5%A4%A7%E5%AD%A6%E8%8B%B1%E8%AF%AD%E5%9B%9B%E7%BA%A7%E5%90%AC%E5%8A%9B%EF%BC%88%E7%AC%AC2%E5%A5%97%EF%BC%89.mp3",
+      "audioCheck": "HTTP 200; audio/mpeg; Content-Length 22652772; 2026-11-29",
+      "mode": "Use the linked full paper and original audio; local core questions remain original supplementary practice.",
+      "totalMinutes": 150,
+      "fullPaperMinutes": 0,
+      "officialDateNotice": {
+        "date": "2026-12-12",
+        "source": "https://www.neea.edu.cn/html1/report/2609/1-1.htm",
+        "targetDate": "2026-12-13",
+        "note": "User study target retained; actual attendance follows admission ticket."
+      }
+    }
   }
 }

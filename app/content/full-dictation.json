@@ -2561,5 +2561,81 @@
       "text": "Keep both versions so that we can explain the correction clearly.",
       "zh": "保留两个版本，以便清楚说明更正。"
     }
+  ],
+  "2026-12-01": [
+    {
+      "text": "For the pump trial, please use two separate recording sheets.",
+      "zh": "水泵试验请使用两张独立的记录表。"
+    },
+    {
+      "text": "The first should show electricity consumption during daily operation.",
+      "zh": "第一张记录每天运行期间的耗电量。"
+    },
+    {
+      "text": "The second should list repairs, unexpected stops, and replacement parts.",
+      "zh": "第二张列出维修、意外停机和替换零件。"
+    },
+    {
+      "text": "Do not combine these figures into a single score yet.",
+      "zh": "暂时不要把这些数字合成一个分数。"
+    },
+    {
+      "text": "We still need the supplier's records of energy used in production.",
+      "zh": "我们仍需要供应商提供生产能耗记录。"
+    },
+    {
+      "text": "A lower electricity bill alone cannot establish the total saving.",
+      "zh": "仅凭电费较低不能确定总节省量。"
+    },
+    {
+      "text": "Check both machines under the same conditions every Friday afternoon.",
+      "zh": "每周五下午在相同条件下检查两台机器。"
+    },
+    {
+      "text": "If either machine becomes unsafe, stop it immediately and contact the engineer.",
+      "zh": "如果任何一台机器变得不安全，立即停机并联系工程师。"
+    },
+    {
+      "text": "The three-month trial is intended to inform our next purchase.",
+      "zh": "三个月的试验旨在为下一次采购提供依据。"
+    }
+  ],
+  "2026-12-02": [
+    {
+      "text": "Before the exhibition, please photograph the damp patch near the ceiling.",
+      "zh": "展览前，请给天花板附近的潮斑拍照。"
+    },
+    {
+      "text": "Include the pencil mark so we can compare its size later.",
+      "zh": "把铅笔标记也拍进去，便于之后比较大小。"
+    },
+    {
+      "text": "The drain has been cleared, but we need another check after rain.",
+      "zh": "排水口已疏通，但下雨后还需要检查一次。"
+    },
+    {
+      "text": "Please leave the wall unpainted until the surveyor confirms it is dry.",
+      "zh": "请先不要粉刷墙面，直到勘测员确认墙已干燥。"
+    },
+    {
+      "text": "This does not mean that every room must close.",
+      "zh": "这不意味着每个房间都必须关闭。"
+    },
+    {
+      "text": "The exhibition can use the hall on the ground floor as planned.",
+      "zh": "展览可以按原计划使用一楼大厅。"
+    },
+    {
+      "text": "Put the photographs and inspection dates in the same folder.",
+      "zh": "把照片和检查日期放在同一个文件夹。"
+    },
+    {
+      "text": "If the patch grows, tell the manager before any surface repairs begin.",
+      "zh": "如果潮斑扩大，请在表面维修开始前告知经理。"
+    },
+    {
+      "text": "Clear records will help us avoid paying for the same work twice.",
+      "zh": "清楚的记录将帮助我们避免为同样的工作付两次钱。"
+    }
   ]
 }

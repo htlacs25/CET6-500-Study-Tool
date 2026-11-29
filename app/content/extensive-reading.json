@@ -6548,5 +6548,153 @@
     "speakingPrompt": "In 30–60 seconds, contrast Captain’s training with his experience of boarding the ship.",
     "speakingPromptZh": "用30—60秒对比上尉的训练经历与登船经历。",
     "sourceExcerptSha256": "563443130cf1951dea2fea016adec232155f2d54d8ff1e9dc501f225eb9e43c9"
+  },
+  {
+    "date": "2026-12-01",
+    "title": "Learning to Trust the Driver",
+    "titleZh": "学会信任车夫",
+    "author": "Anna Sewell",
+    "work": "Black Beauty",
+    "chapter": "Part III, Chapter 33 — A London Cab Horse",
+    "sourceUrl": "https://www.gutenberg.org/files/271/271-h/271-h.htm",
+    "sourceType": "public-domain excerpt",
+    "sourceVerifiedOn": "2026-11-15",
+    "rightsNote": "英文为公版名著连续原文。中文翻译、题目、解析及听说任务为配套内容。",
+    "sourceNote": "Original downloaded 2026-11-15 from Project Gutenberg. Continuous excerpt compared with that retained source on 2026-11-29; live site returned HTTP 503.",
+    "category": "公版名著原文",
+    "text": "The first week of my life as a cab horse was very trying. I had never been used to London, and the noise, the hurry, the crowds of horses, carts, and carriages that I had to make my way through made me feel anxious and harassed; but I soon found that I could perfectly trust my driver, and then I made myself easy and got used to it. Jerry was as good a driver as I had ever known, and what was better, he took as much thought for his horses as he did for himself. He soon found out that I was willing to work and do my best, and he never laid the whip on me unless it was gently drawing the end of it over my back when I was to go on; but generally I knew this quite well by the way in which he took up the reins, and I believe his whip was more frequently stuck up by his side than in his hand. In a short time I and my master understood each other as well as horse and man can do.",
+    "textZh": "我作为出租马车的马生活的第一个星期十分难熬。我从未习惯过伦敦；这里的嘈杂、匆忙，以及我必须穿行其间的马匹、货车和马车群，使我感到焦虑和困扰。但我很快发现，自己可以完全信赖车夫，于是放下心来，逐渐习惯了。杰里是我认识的最好的车夫之一，更可贵的是，他像关心自己一样关心马匹。他很快发现我愿意干活并尽力而为；他从不用鞭子抽我，除非要我前进时轻轻把鞭梢从我背上带过。不过，通常看他提起缰绳的方式，我就已经十分明白他的意思。我相信，他的鞭子插在身旁的时候比拿在手里的时候更多。不久，我和主人就达到了马与人所能达到的相互理解。",
+    "keyPhrases": [
+      {
+        "en": "make my way through",
+        "zh": "从……中穿行"
+      },
+      {
+        "en": "do my best",
+        "zh": "尽我所能"
+      },
+      {
+        "en": "in a short time",
+        "zh": "不久；短时间内"
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "Why did the narrator initially feel anxious?",
+        "promptZh": "叙述者起初为何焦虑？",
+        "options": [
+          "Jerry refused to give any directions.",
+          "The streets were completely empty.",
+          "It had stopped working for a year.",
+          "London's noise and crowded traffic were unfamiliar."
+        ],
+        "optionsZh": [
+          "杰里拒绝给任何指示。",
+          "街道完全空荡。",
+          "它已停工一年。",
+          "它不熟悉伦敦的噪声和拥挤交通。"
+        ],
+        "answer": 3,
+        "explanation": "开头列举noise、hurry、crowds，并说明never been used to London。",
+        "tag": "extensive"
+      },
+      {
+        "prompt": "What does the description of the whip suggest?",
+        "promptZh": "对鞭子的描写暗示什么？",
+        "options": [
+          "Jerry relied mainly on gentle signals and mutual understanding.",
+          "Jerry struck the horse at every turn.",
+          "The horse could never understand the reins.",
+          "The narrator preferred being driven harshly."
+        ],
+        "optionsZh": [
+          "杰里主要依靠温和信号与相互理解。",
+          "杰里每次转弯都抽马。",
+          "马始终不懂缰绳的信号。",
+          "叙述者更喜欢粗暴驱赶。"
+        ],
+        "answer": 0,
+        "explanation": "鞭子常插在身旁，加上提缰绳便能理解，说明沟通与信任。",
+        "tag": "extensive"
+      }
+    ],
+    "listeningTip": "先盲听抓住叙述者的态度，再带文查词。选三组短句做影子跟读，最后合上原文复述。可调速、暂停、继续或停止合成朗读。",
+    "speakingPrompt": "Retell in 30–60 seconds how the narrator moved from anxiety to trust. Give two details about Jerry.",
+    "speakingPromptZh": "用30—60秒复述叙述者如何从焦虑变得信任，举出杰里的两个具体做法。",
+    "sourceExcerptSha256": "ed555941bfcaa93fd010b072f9496b4e7d7bd37762e79497543ee59c68f62bc6"
+  },
+  {
+    "date": "2026-12-02",
+    "title": "A Reason to Hurry",
+    "titleZh": "值得加快速度的理由",
+    "author": "Anna Sewell",
+    "work": "Black Beauty",
+    "chapter": "Part III, Chapter 35 — Jerry Barker",
+    "sourceUrl": "https://www.gutenberg.org/files/271/271-h/271-h.htm",
+    "sourceType": "public-domain excerpt",
+    "sourceVerifiedOn": "2026-11-15",
+    "rightsNote": "英文为公版名著连续原文。中文翻译、题目、解析及听说任务为配套内容。",
+    "sourceNote": "Original downloaded 2026-11-15 from Project Gutenberg. Continuous excerpt compared with that retained source on 2026-11-29; live site returned HTTP 503.",
+    "category": "公版名著原文",
+    "text": "Although Jerry was determinedly set against hard driving, to please careless people, he always went a good fair pace, and was not against putting on the steam, as he said, if only he knew why. I well remember one morning, as we were on the stand waiting for a fare, that a young man, carrying a heavy portmanteau, trod on a piece of orange peel which lay on the pavement, and fell down with great force. Jerry was the first to run and lift him up. He seemed much stunned, and as they led him into a shop he walked as if he were in great pain. Jerry of course came back to the stand, but in about ten minutes one of the shopmen called him, so we drew up to the pavement. “Can you take me to the South-Eastern Railway?” said the young man; “this unlucky fall has made me late, I fear; but it is of great importance that I should not lose the twelve o'clock train. I should be most thankful if you could get me there in time, and will gladly pay you an extra fare.” “I'll do my very best,” said Jerry heartily, “if you think you are well enough, sir,” for he looked dreadfully white and ill. “I must go,” he said earnestly, “please to open the door, and let us lose no time.”",
+    "textZh": "虽然杰里坚决反对为了迁就不守时的人而拼命赶马，但他平常总以相当合适的速度行驶，而且，只要知道理由，他也不反对用他的话来说“加足马力”。我清楚记得，一天早晨我们在车站等客时，一名提着沉重旅行包的年轻人踩到了人行道上的一块橘皮，重重地摔倒。杰里第一个跑去扶他。他似乎摔得很晕，人们把他扶进一家商店时，他走路的样子显得十分痛苦。杰里当然回到了车站，但约十分钟后，一名店员叫他，于是我们驶到路边。年轻人说：“你能送我去东南铁路车站吗？恐怕这次倒霉的摔跤让我迟到了，但不误十二点的火车对我非常重要。如果你能及时送我到那里，我会非常感激，也愿意多付车费。”杰里热诚地说：“只要你觉得身体撑得住，先生，我一定尽力。”因为他脸色白得吓人，看起来病得不轻。“我必须走，”他恳切地说，“请打开车门，我们别再耽误时间了。”",
+    "keyPhrases": [
+      {
+        "en": "be of great importance",
+        "zh": "十分重要"
+      },
+      {
+        "en": "in great pain",
+        "zh": "非常痛苦"
+      },
+      {
+        "en": "lose no time",
+        "zh": "不耽误时间"
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "What distinction does Jerry make about driving fast?",
+        "promptZh": "杰里如何区分是否应赶快行驶？",
+        "options": [
+          "He wants a good reason for hurrying.",
+          "He refuses to hurry in every situation.",
+          "He only helps people who are careless.",
+          "He thinks extra money always justifies rushing."
+        ],
+        "optionsZh": [
+          "他希望有充分理由才加快速度。",
+          "他在任何情况下都拒绝加快。",
+          "他只帮助粗心的人。",
+          "他认为额外付钱总能成为赶路的理由。"
+        ],
+        "answer": 0,
+        "explanation": "开头although结构说明反对迁就疏忽并不等于绝不加快，他关心原因。",
+        "tag": "extensive"
+      },
+      {
+        "prompt": "Why was the young man delayed?",
+        "promptZh": "年轻人为何耽误了时间？",
+        "options": [
+          "He had already missed the previous day's train.",
+          "He slipped on orange peel and was hurt.",
+          "He spent the morning painting a wall.",
+          "He refused to leave the shop for any train."
+        ],
+        "optionsZh": [
+          "他已经误了前一天的火车。",
+          "他踩到橘皮滑倒受伤。",
+          "他上午一直粉刷墙。",
+          "他拒绝为任何火车离开商店。"
+        ],
+        "answer": 1,
+        "explanation": "中段叙述意外滑倒受伤，与开头提到不守时的人形成对照。",
+        "tag": "extensive"
+      }
+    ],
+    "listeningTip": "先盲听抓住叙述者的态度，再带文查词。选三组短句做影子跟读，最后合上原文复述。可调速、暂停、继续或停止合成朗读。",
+    "speakingPrompt": "In 30–60 seconds, explain why Jerry was willing to help this passenger hurry. Use details about the accident and the train.",
+    "speakingPromptZh": "用30—60秒解释杰里为何愿意帮助这名乘客赶路，提及意外和火车的具体信息。",
+    "sourceExcerptSha256": "1daf9ed4b22ad829cc1a1afd6ee0d932e89a34abe44ba413ed1d9e7e7f233a19"
   }
 ]
