@@ -6696,5 +6696,301 @@
     "speakingPrompt": "In 30–60 seconds, explain why Jerry was willing to help this passenger hurry. Use details about the accident and the train.",
     "speakingPromptZh": "用30—60秒解释杰里为何愿意帮助这名乘客赶路，提及意外和火车的具体信息。",
     "sourceExcerptSha256": "1daf9ed4b22ad829cc1a1afd6ee0d932e89a34abe44ba413ed1d9e7e7f233a19"
+  },
+  {
+    "date": "2026-12-03",
+    "title": "Keeping a Day of Rest",
+    "titleZh": "留出一天休息",
+    "author": "Anna Sewell",
+    "work": "Black Beauty",
+    "chapter": "Part III, Chapter 36 — The Sunday Cab",
+    "sourceUrl": "https://www.gutenberg.org/files/271/271-h/271-h.htm",
+    "sourceType": "public-domain excerpt",
+    "sourceVerifiedOn": "2026-11-15",
+    "rightsNote": "英文为公版名著连续原文。中文翻译、题目、解析及听说任务为配套内容。",
+    "sourceNote": "Original downloaded 2026-11-15 from Project Gutenberg. Continuous excerpt compared with that retained source on 2026-12-03; live site was unavailable during this run.",
+    "category": "公版名著原文",
+    "text": "“Yes, sir, that is true, and I am grateful for all favors, I am sure; and anything that I could do to oblige you, or the lady, I should be proud and happy to do; but I can't give up my Sundays, sir, indeed I can't. I read that God made man, and he made horses and all the other beasts, and as soon as He had made them He made a day of rest, and bade that all should rest one day in seven; and I think, sir, He must have known what was good for them, and I am sure it is good for me; I am stronger and healthier altogether, now that I have a day of rest; the horses are fresh too, and do not wear up nearly so fast. The six-day drivers all tell me the same, and I have laid by more money in the savings bank than ever I did before; and as for the wife and children, sir, why, heart alive! they would not go back to the seven days for all they could see.”",
+    "textZh": "“是的，先生，那是真的，我确信自己感激您的一切关照；凡是能帮您或那位女士做的事，我都愿意，并且会感到自豪和高兴。但是我不能放弃星期日，先生，真的不能。我读到上帝创造了人、马和所有其他动物，创造完之后就设立了休息日，吩咐一切每七天休息一天。我想，先生，他一定知道什么对它们有益，而我确信这对我有益。自从每周有一天休息后，我整体上更强壮、更健康了；马也精神充沛，损耗没有以前那么快。那些每周工作六天的车夫都告诉我同样的情况，而且我存进储蓄银行的钱比以前任何时候都多。至于妻子和孩子，先生，天哪，他们无论如何也不愿回到每周工作七天的日子。”",
+    "keyPhrases": [
+      {
+        "en": "give up",
+        "zh": "放弃"
+      },
+      {
+        "en": "a day of rest",
+        "zh": "一天休息"
+      },
+      {
+        "en": "savings bank",
+        "zh": "储蓄银行"
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "Why does Jerry defend his day of rest?",
+        "promptZh": "杰里为何坚持休息日？",
+        "options": [
+          "It makes the horses weaker.",
+          "It benefits his family, himself, and the horses.",
+          "It lets him abandon all work.",
+          "It prevents him from saving any money."
+        ],
+        "optionsZh": [
+          "它使马更虚弱。",
+          "它有益于家人、自己和马匹。",
+          "它让他放弃全部工作。",
+          "它使他无法存钱。"
+        ],
+        "answer": 1,
+        "explanation": "他从健康、马的状态、储蓄和家庭多个角度说明益处。",
+        "tag": "extensive"
+      },
+      {
+        "prompt": "How does Jerry respond to the customer's kindness?",
+        "promptZh": "杰里如何回应顾客的关照？",
+        "options": [
+          "He promises to work every Sunday.",
+          "He ignores the customer entirely.",
+          "He expresses gratitude while keeping his boundary.",
+          "He denies receiving any favours."
+        ],
+        "optionsZh": [
+          "他承诺每周日工作。",
+          "他完全不理顾客。",
+          "他表示感激，同时坚持界限。",
+          "他否认得到任何关照。"
+        ],
+        "answer": 2,
+        "explanation": "开头感谢，but之后明确不能放弃星期日。",
+        "tag": "extensive"
+      }
+    ],
+    "listeningTip": "先盲听抓住叙述者的态度，再带文查词。选三组短句做影子跟读，最后合上原文复述。可调速、暂停、继续或停止合成朗读。",
+    "speakingPrompt": "In 30–60 seconds, explain Jerry’s reasons for protecting his day of rest.",
+    "speakingPromptZh": "用30—60秒说明杰里坚持休息日的理由。",
+    "sourceExcerptSha256": "0c6031752552bbed0576f5e10db99ac0d15567c48b1aea5be9473604d9d9b03b"
+  },
+  {
+    "date": "2026-12-04",
+    "title": "A Customer Returns",
+    "titleZh": "顾客回来了",
+    "author": "Anna Sewell",
+    "work": "Black Beauty",
+    "chapter": "Part III, Chapter 37 — The Golden Rule",
+    "sourceUrl": "https://www.gutenberg.org/files/271/271-h/271-h.htm",
+    "sourceType": "public-domain excerpt",
+    "sourceVerifiedOn": "2026-11-15",
+    "rightsNote": "英文为公版名著连续原文。中文翻译、题目、解析及听说任务为配套内容。",
+    "sourceNote": "Original downloaded 2026-11-15 from Project Gutenberg. Continuous excerpt compared with that retained source on 2026-12-03; live site was unavailable during this run.",
+    "category": "公版名著原文",
+    "text": "Two or three weeks after this, as we came into the yard rather late in the evening, Polly came running across the road with the lantern (she always brought it to him if it was not very wet). “It has all come right, Jerry; Mrs. Briggs sent her servant this afternoon to ask you to take her out to-morrow at eleven o'clock. I said, 'Yes, I thought so, but we supposed she employed some one else now.'” “'Well,' said he, 'the real fact is, master was put out because Mr. Barker refused to come on Sundays, and he has been trying other cabs, but there's something wrong with them all; some drive too fast, and some too slow, and the mistress says there is not one of them so nice and clean as yours, and nothing will suit her but Mr. Barker's cab again.'” Polly was almost out of breath, and Jerry broke out into a merry laugh. “''Twill all come right some day or night': you were right, my dear; you generally are. Run in and get the supper, and I'll have Jack's harness off and make him snug and happy in no time.”",
+    "textZh": "两三个星期后的一天晚上，我们很晚才回到院子，波莉提着灯笼从马路对面跑来（只要雨不是很大，她总会给他送灯）。“事情都好起来了，杰里。布里格斯太太今天下午派仆人来，请你明天十一点接她外出。我说：‘好的，我想没问题，但我们以为她现在雇别人了。’‘唉，’仆人说，‘真实情况是，主人因为巴克先生不肯星期日来而生气，一直在试其他马车，可每辆都有不合意的地方；有的太快，有的太慢，太太说没有一辆像你的这样好、这样干净，她就是要再坐巴克先生的车。’”波莉几乎喘不过气，杰里开心地大笑起来。“总有一天或一晚，一切会好起来：你说得对，亲爱的，你通常都是对的。快进去准备晚饭吧，我马上给杰克卸下马具，让它舒服高兴。”",
+    "keyPhrases": [
+      {
+        "en": "out of breath",
+        "zh": "气喘吁吁"
+      },
+      {
+        "en": "broke out into a merry laugh",
+        "zh": "突然开心地笑起来"
+      },
+      {
+        "en": "in no time",
+        "zh": "立刻；很快"
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "Why did Mrs. Briggs return to Jerry's cab?",
+        "promptZh": "布里格斯太太为何重新选择杰里？",
+        "options": [
+          "Every other driver left the city.",
+          "Jerry stopped cleaning his cab.",
+          "Other cabs did not meet her expectations.",
+          "Jerry agreed to work every Sunday."
+        ],
+        "optionsZh": [
+          "其他车夫都离城了。",
+          "杰里不再清洁马车。",
+          "其他马车不合她心意。",
+          "杰里同意每周日工作。"
+        ],
+        "answer": 2,
+        "explanation": "仆人列举其他车速和清洁问题。",
+        "tag": "extensive"
+      },
+      {
+        "prompt": "What does Jerry plan to do before supper?",
+        "promptZh": "杰里晚饭前打算做什么？",
+        "options": [
+          "Drive away without resting.",
+          "Sell the lantern.",
+          "Refuse the customer's request.",
+          "Remove the horse's harness and make him comfortable."
+        ],
+        "optionsZh": [
+          "不休息就驾车离开。",
+          "卖掉灯笼。",
+          "拒绝顾客请求。",
+          "卸下马具，让马舒服。"
+        ],
+        "answer": 3,
+        "explanation": "末句说明对马的照料。",
+        "tag": "extensive"
+      }
+    ],
+    "listeningTip": "先盲听抓住叙述者的态度，再带文查词。选三组短句做影子跟读，最后合上原文复述。可调速、暂停、继续或停止合成朗读。",
+    "speakingPrompt": "In 30–60 seconds, explain why the customer returned and how Jerry reacted.",
+    "speakingPromptZh": "用30—60秒说明顾客回来的原因及杰里的反应。",
+    "sourceExcerptSha256": "f5cd79a5cfd5021d806aba48db924b60b542d0a8f440a80bb428a88741ed99f3"
+  },
+  {
+    "date": "2026-12-05",
+    "title": "Working Through a Wet Winter",
+    "titleZh": "在湿冷冬天工作",
+    "author": "Anna Sewell",
+    "work": "Black Beauty",
+    "chapter": "Part III, Chapter 38 — Dolly and a Real Gentleman",
+    "sourceUrl": "https://www.gutenberg.org/files/271/271-h/271-h.htm",
+    "sourceType": "public-domain excerpt",
+    "sourceVerifiedOn": "2026-11-15",
+    "rightsNote": "英文为公版名著连续原文。中文翻译、题目、解析及听说任务为配套内容。",
+    "sourceNote": "Original downloaded 2026-11-15 from Project Gutenberg. Continuous excerpt compared with that retained source on 2026-12-03; live site was unavailable during this run.",
+    "category": "公版名著原文",
+    "text": "Winter came in early, with a great deal of cold and wet. There was snow, or sleet, or rain almost every day for weeks, changing only for keen driving winds or sharp frosts. The horses all felt it very much. When it is a dry cold a couple of good thick rugs will keep the warmth in us; but when it is soaking rain they soon get wet through and are no good. Some of the drivers had a waterproof cover to throw over, which was a fine thing; but some of the men were so poor that they could not protect either themselves or their horses, and many of them suffered very much that winter. When we horses had worked half the day we went to our dry stables, and could rest, while they had to sit on their boxes, sometimes staying out as late as one or two o'clock in the morning if they had a party to wait for. When the streets were slippery with frost or snow that was the worst of all for us horses.",
+    "textZh": "冬天来得早，天气十分寒冷潮湿。接连几周，几乎每天不是雪、雨夹雪就是雨，天气变化也只不过换成猛烈的寒风或严霜。马匹都深受影响。若天气干冷，两条厚毯就能替我们保暖；但在浸透一切的雨中，毯子很快湿透，便不起作用。一些车夫备有防水罩可以盖上，这是很好的东西；可有些人太穷，既保护不了自己，也保护不了马，那年冬天许多人都吃尽苦头。我们马工作半天后就回干燥的马厩休息，他们却还得坐在车夫座上，有时为了等宴会散场，要在外面一直待到凌晨一两点。街道被霜雪弄得滑溜溜时，对我们马来说是最糟糕的。",
+    "keyPhrases": [
+      {
+        "en": "get wet through",
+        "zh": "湿透"
+      },
+      {
+        "en": "as late as",
+        "zh": "迟至"
+      },
+      {
+        "en": "wait for",
+        "zh": "等待"
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "Why were thick rugs insufficient in heavy rain?",
+        "promptZh": "厚毯为何在大雨中不够用？",
+        "options": [
+          "They were made of glass.",
+          "All horses refused them.",
+          "They were only used indoors.",
+          "They became wet through."
+        ],
+        "optionsZh": [
+          "它们由玻璃制成。",
+          "所有马都拒绝它们。",
+          "它们仅在室内使用。",
+          "它们会湿透。"
+        ],
+        "answer": 3,
+        "explanation": "原文对比干冷时有效与雨中湿透失效。",
+        "tag": "extensive"
+      },
+      {
+        "prompt": "What contrast does the narrator make?",
+        "promptZh": "叙述者作了什么对比？",
+        "options": [
+          "Horses could rest after half a day while drivers might stay out late.",
+          "Drivers always rested earlier than horses.",
+          "All drivers had waterproof covers.",
+          "Winter was easier than summer for everyone."
+        ],
+        "optionsZh": [
+          "马半天后可休息，车夫可能仍待到深夜。",
+          "车夫总比马早休息。",
+          "所有车夫都有防水罩。",
+          "冬天对所有人都比夏天轻松。"
+        ],
+        "answer": 0,
+        "explanation": "while引出的两种处境形成对比。",
+        "tag": "extensive"
+      }
+    ],
+    "listeningTip": "先盲听抓住叙述者的态度，再带文查词。选三组短句做影子跟读，最后合上原文复述。可调速、暂停、继续或停止合成朗读。",
+    "speakingPrompt": "In 30–60 seconds, compare the difficulties faced by horses and drivers during this winter.",
+    "speakingPromptZh": "用30—60秒比较马匹与车夫在这个冬天面临的困难。",
+    "sourceExcerptSha256": "7c50a0266badb4b603bc37905205de021f9cd85f12c8f9c5a583950964393e96"
+  },
+  {
+    "date": "2026-12-06",
+    "title": "Different Conditions for Cab Horses",
+    "titleZh": "出租马车马匹的不同处境",
+    "author": "Anna Sewell",
+    "work": "Black Beauty",
+    "chapter": "Part III, Chapter 39 — Seedy Sam",
+    "sourceUrl": "https://www.gutenberg.org/files/271/271-h/271-h.htm",
+    "sourceType": "public-domain excerpt",
+    "sourceVerifiedOn": "2026-11-15",
+    "rightsNote": "英文为公版名著连续原文。中文翻译、题目、解析及听说任务为配套内容。",
+    "sourceNote": "Original downloaded 2026-11-15 from Project Gutenberg. Continuous excerpt compared with that retained source on 2026-12-03; live site was unavailable during this run.",
+    "category": "公版名著原文",
+    "text": "I should say that for a cab-horse I was very well off indeed; my driver was my owner, and it was his interest to treat me well and not overwork me, even had he not been so good a man as he was; but there were a great many horses which belonged to the large cab-owners, who let them out to their drivers for so much money a day. As the horses did not belong to these men the only thing they thought of was how to get their money out of them, first, to pay the master, and then to provide for their own living; and a dreadful time some of these horses had of it. Of course, I understood but little, but it was often talked over on the stand, and the governor, who was a kind-hearted man and fond of horses, would sometimes speak up if one came in very much jaded or ill-used. One day a shabby, miserable-looking driver, who went by the name of “Seedy Sam”, brought in his horse looking dreadfully beat, and the governor said: “You and your horse look more fit for the police station than for this rank.”",
+    "textZh": "应该说，作为拉出租马车的马，我的处境确实很好；我的车夫就是主人，即使他没有那么善良，好好待我、不让我过劳也符合他的利益。但许多马属于大马车业主，他们按日收钱，把马租给车夫。马不属于这些人，他们想的只是怎样用马挣出钱来，先付给主人，再供自己生活；有些马的日子十分悲惨。当然，我懂得很少，但车站上人们常谈这些事，而那位被叫作“总管”的人心地善良、喜欢马，如果见到哪匹马十分疲惫或受虐，有时会出声干预。一天，一名衣衫破旧、形容凄苦、外号“落魄萨姆”的车夫牵着马进来，马看上去累坏了。总管说：“你和你的马看来更适合去警察局，而不是这个车站。”",
+    "keyPhrases": [
+      {
+        "en": "well off",
+        "zh": "处境良好；富裕"
+      },
+      {
+        "en": "provide for",
+        "zh": "供养；为……提供生活所需"
+      },
+      {
+        "en": "speak up",
+        "zh": "发声；公开表达意见"
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "Why was the narrator relatively fortunate?",
+        "promptZh": "叙述者为何相对幸运？",
+        "options": [
+          "His driver owned him and treated him well.",
+          "He never had to work.",
+          "Every driver owned every horse.",
+          "Renting always improved conditions."
+        ],
+        "optionsZh": [
+          "车夫就是主人，并善待它。",
+          "它从不需要工作。",
+          "每个车夫拥有所有马。",
+          "租赁总能改善条件。"
+        ],
+        "answer": 0,
+        "explanation": "开头说明主人与车夫同一，以及善待马符合其利益。",
+        "tag": "extensive"
+      },
+      {
+        "prompt": "What pressure affected hired horses' drivers?",
+        "promptZh": "租马车夫面对什么压力？",
+        "options": [
+          "They had to photograph each horse.",
+          "They had to pay the owner before earning their own living.",
+          "They were forbidden to take passengers.",
+          "They had no daily payments."
+        ],
+        "optionsZh": [
+          "他们必须为每匹马拍照。",
+          "要先付给业主，再挣生活费。",
+          "他们被禁止载客。",
+          "他们没有日租支出。"
+        ],
+        "answer": 1,
+        "explanation": "first...then说明收入支付的先后次序。",
+        "tag": "extensive"
+      }
+    ],
+    "listeningTip": "先盲听抓住叙述者的态度，再带文查词。选三组短句做影子跟读，最后合上原文复述。可调速、暂停、继续或停止合成朗读。",
+    "speakingPrompt": "In 30–60 seconds, compare the narrator’s situation with that of rented cab horses.",
+    "speakingPromptZh": "用30—60秒比较叙述者与被出租马匹的处境。",
+    "sourceExcerptSha256": "5aad418f40212ed4b68ecc0aa965189ec122b872e13eb3718e65de9690d76238"
   }
 ]

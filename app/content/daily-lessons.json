@@ -39309,5 +39309,1925 @@
         "note": "User study target retained; actual attendance follows admission ticket."
       }
     }
+  },
+  "2026-12-03": {
+    "title": "周复盘：看清范围，保留首次证据",
+    "grammarTip": "今日周复盘150分钟，不新增课程词；40个复习词，两种默写各20题，自选待首次学习词仍按固定容量安排。阅读先限时9分钟；在20分钟阅读模块内复查12月1日2024年6月第二套最多2道错题，听力25分钟内回听最多3道原卷错题。未完成原卷则按本日独立材料练习，不把未知视为低分。真题题本与原录音：https://eol.nju.edu.cn/cet4/papers/202406-2.html 。复盘时标明词义、主干、范围或听漏，保留首次答案。今晚已晚可选60分钟保底版，不熬夜补齐。",
+    "words": [],
+    "additionalWords": [],
+    "grammar": [
+      {
+        "prompt": "The students who answered the survey ___ regular users.",
+        "promptZh": "答卷学生是经常使用者。",
+        "options": [
+          "was",
+          "are",
+          "is",
+          "being"
+        ],
+        "optionsZh": [
+          "过去单数",
+          "是（复数）",
+          "是（单数）",
+          "分词"
+        ],
+        "answer": 1,
+        "explanation": "students为复数主语，answered在定语从句里。",
+        "tag": "grammar"
+      },
+      {
+        "prompt": "The sample is too narrow ___ every student.",
+        "promptZh": "样本太窄，无法代表每个学生。",
+        "options": [
+          "represented",
+          "representing",
+          "to represent",
+          "represent"
+        ],
+        "optionsZh": [
+          "过去式",
+          "分词",
+          "代表（不定式）",
+          "原形"
+        ],
+        "answer": 2,
+        "explanation": "too加形容词加to do表示太……而不能。",
+        "tag": "grammar"
+      },
+      {
+        "prompt": "The room remained ___ during the survey.",
+        "promptZh": "调查期间房间保持开放。",
+        "options": [
+          "openly",
+          "opening",
+          "openness",
+          "open"
+        ],
+        "optionsZh": [
+          "公开地",
+          "开幕",
+          "开放性",
+          "开放的"
+        ],
+        "answer": 3,
+        "explanation": "remain后用形容词表状态。",
+        "tag": "grammar"
+      },
+      {
+        "prompt": "Neither the location nor the hours ___ changed yesterday.",
+        "promptZh": "昨天地点和时间都没有改变。",
+        "options": [
+          "were",
+          "was",
+          "is",
+          "be"
+        ],
+        "optionsZh": [
+          "过去复数",
+          "过去单数",
+          "现在单数",
+          "原形"
+        ],
+        "answer": 0,
+        "explanation": "neither...nor主谓就近一致，hours复数；昨天用过去时。",
+        "tag": "grammar"
+      },
+      {
+        "prompt": "The report describes ___ the respondents said.",
+        "promptZh": "报告描述答复者说的话。",
+        "options": [
+          "whose",
+          "what",
+          "that",
+          "whether"
+        ],
+        "optionsZh": [
+          "谁的",
+          "所说的内容",
+          "不充当从句宾语",
+          "是否"
+        ],
+        "answer": 1,
+        "explanation": "what既引导宾语从句，又作said的宾语。",
+        "tag": "grammar"
+      },
+      {
+        "prompt": "We collect feedback every day to ___ the service.",
+        "promptZh": "我们每天收集反馈来改善服务。",
+        "options": [
+          "improves",
+          "improvement",
+          "improve",
+          "imporve"
+        ],
+        "optionsZh": [
+          "第三人称",
+          "名词",
+          "改善",
+          "拼写错误"
+        ],
+        "answer": 2,
+        "explanation": "to后用动词原形，检查improve的拼写。",
+        "tag": "grammar"
+      }
+    ],
+    "reading": {
+      "title": "Who Was Included in the Survey?",
+      "titleZh": "调查包括了哪些人？",
+      "level": "四级原创限时阅读",
+      "topic": "周复盘：看清范围，保留首次证据",
+      "passage": "A university wanted to know whether its new evening study area was useful. Staff placed a short questionnaire beside the entrance and collected eighty replies during one week. Most respondents said that the room was quiet and convenient. The first draft of the report therefore stated that students preferred the new area to studying at home.\n\nBefore publication, a student representative asked who had been invited to respond. Only people who entered the room had seen the questionnaire. Students who stayed at home, worked in the evening, or found the building difficult to reach were absent from the sample. Their absence did not make the positive replies false, but it limited what those replies could establish.\n\nThe final report described the views of users who had responded, rather than claiming to represent every student. Staff also sent a separate invitation to a wider group and asked why some students did not use the room. The room remained open while this second survey took place. The university did not need to discard useful feedback; it needed to match the strength of its conclusion to the range of people it had actually heard from.",
+      "passageZh": "一所大学想知道新晚间自习区是否有用。工作人员把简短问卷放在入口旁，一周收回八十份答复。多数答复者认为房间安静、方便。因此，报告初稿称，学生更喜欢新自习区而不是在家学习。\n\n发布前，一名学生代表询问调查邀请了哪些人。只有进入房间的人看到问卷。在家学习、晚上工作或觉得大楼难以到达的学生都不在样本中。他们的缺席不意味着积极答复是假的，却限制了这些答复能够证明什么。\n\n最终报告只描述实际答卷使用者的看法，不再声称代表所有学生。工作人员还向更广泛的人群发出独立邀请，询问部分学生为何不使用房间。第二次调查期间，房间仍然开放。学校无需丢弃有用的反馈，而应使结论的力度与实际听取意见的人群范围相符。",
+      "questions": [
+        {
+          "prompt": "Where was the questionnaire placed?",
+          "promptZh": "问卷放在哪里？",
+          "options": [
+            "Inside a closed building.",
+            "Beside the study area's entrance.",
+            "In every student's home.",
+            "At every workplace."
+          ],
+          "optionsZh": [
+            "一栋关闭的大楼里。",
+            "自习区入口旁。",
+            "每个学生家里。",
+            "每个工作场所。"
+          ],
+          "answer": 1,
+          "explanation": "第一段给出问卷位置，这也决定谁更可能看到它。",
+          "tag": "reading"
+        },
+        {
+          "prompt": "What was the main weakness of the first conclusion?",
+          "promptZh": "最初结论的主要弱点是什么？",
+          "options": [
+            "It failed to count the eighty replies.",
+            "It proved all replies were dishonest.",
+            "It extended users' replies to students not surveyed.",
+            "It contained no positive replies."
+          ],
+          "optionsZh": [
+            "没有数清八十份答复。",
+            "证明所有答复都不诚实。",
+            "它把使用者的答复推广到了未调查的学生。",
+            "没有积极答复。"
+          ],
+          "answer": 2,
+          "explanation": "问题在代表范围，不在答复必定虚假。",
+          "tag": "reading"
+        },
+        {
+          "prompt": "Why invite a wider group?",
+          "promptZh": "为何邀请更广泛的人群？",
+          "options": [
+            "To force every student to attend.",
+            "To remove the first survey's records.",
+            "To close the room permanently.",
+            "To understand why some students did not use the room."
+          ],
+          "optionsZh": [
+            "强迫所有学生到场。",
+            "删除第一次调查记录。",
+            "永久关闭房间。",
+            "了解部分学生为何不使用房间。"
+          ],
+          "answer": 3,
+          "explanation": "第三段明确提出补充调查目的。",
+          "tag": "reading"
+        },
+        {
+          "prompt": "What did the final report do?",
+          "promptZh": "最终报告作了什么调整？",
+          "options": [
+            "It limited its claim to the respondents' views.",
+            "It declared home study impossible.",
+            "It ignored every user.",
+            "It claimed all students agreed."
+          ],
+          "optionsZh": [
+            "把结论限定为答复者的看法。",
+            "宣布无法在家学习。",
+            "忽略每个使用者。",
+            "声称所有学生都同意。"
+          ],
+          "answer": 0,
+          "explanation": "rather than后的对比限定了报告主张。",
+          "tag": "reading"
+        }
+      ]
+    },
+    "listening": {
+      "title": "Explain the Survey Limit",
+      "level": "四级原创短篇 · 浏览器合成朗读",
+      "topic": "周复盘：看清范围，保留首次证据",
+      "passage": "Please revise the heading before we share the study room report. The replies describe eighty users, not every student at the university. Keep the original figures and explain where the questionnaire was placed. We will invite students who did not visit the room to respond. Ask about travel, working hours, and other reasons for staying away. The study area will remain open during this follow-up survey. Please send the revised report on Friday, after checking its wording.",
+      "passageZh": "分享自习室报告前，请修改标题。这些答复描述八十名使用者，并非学校的每个学生。保留原数字，并解释问卷放在哪里。我们将邀请没有到过房间的学生答复。询问交通、工作时间及其他未到场原因。补充调查期间，自习区将保持开放。检查措辞后，请于周五发出修改后的报告。",
+      "questions": [
+        {
+          "prompt": "What should be kept?",
+          "promptZh": "应该保留什么？",
+          "options": [
+            "An unsupported comparison.",
+            "The original figures.",
+            "The claim about every student.",
+            "Only the report's old heading."
+          ],
+          "optionsZh": [
+            "无依据的比较。",
+            "原始数字。",
+            "关于每个学生的断言。",
+            "只有旧标题。"
+          ],
+          "answer": 1,
+          "explanation": "第三段明确要求保留原数字。",
+          "tag": "listeningChoice"
+        },
+        {
+          "prompt": "What happens during the follow-up survey?",
+          "promptZh": "补充调查期间会怎样？",
+          "options": [
+            "The report is destroyed.",
+            "The university closes.",
+            "The study area remains open.",
+            "All users must stay home."
+          ],
+          "optionsZh": [
+            "报告被销毁。",
+            "大学关闭。",
+            "自习区保持开放。",
+            "所有使用者必须在家。"
+          ],
+          "answer": 2,
+          "explanation": "第六段给出安排，注意remain open。",
+          "tag": "listeningChoice"
+        }
+      ]
+    },
+    "sent": {
+      "text": "The replies that staff collected show how current users feel about the room.",
+      "main": "The replies show how current users feel about the room.",
+      "mainZh": "答复说明当前使用者如何看待房间。",
+      "translation": "工作人员收集的答复说明当前使用者对房间的感受。",
+      "core": [
+        "replies",
+        "show",
+        "users",
+        "feel"
+      ],
+      "keywords": [
+        "答复",
+        "说明",
+        "使用者",
+        "感受"
+      ],
+      "structure": "that staff collected修饰replies；主句谓语show；how从句作宾语。",
+      "grammar": [
+        "that staff collected修饰replies；主句谓语show；how从句作宾语。"
+      ],
+      "examTip": "今日周复盘150分钟，不新增课程词；40个复习词，两种默写各20题，自选待首次学习词仍按固定容量安排。阅读先限时9分钟；在20分钟阅读模块内复查12月1日2024年6月第二套最多2道错题，听力25分钟内回听最多3道原卷错题。未完成原卷则按本日独立材料练习，不把未知视为低分。真题题本与原录音：https://eol.nju.edu.cn/cet4/papers/202406-2.html 。复盘时标明词义、主干、范围或听漏，保留首次答案。今晚已晚可选60分钟保底版，不熬夜补齐。",
+      "level": "四级长难句",
+      "topic": "周复盘：看清范围，保留首次证据"
+    },
+    "trans": [
+      {
+        "source": "这些答复很有用，但它们并不代表所有学生。",
+        "answer": "These replies are useful, but they do not represent all students.",
+        "alternative": "The responses are useful, but they do not speak for every student.",
+        "acceptedAnswers": [
+          "These replies are useful, but they do not represent all students.",
+          "The responses are useful, but they do not speak for every student."
+        ],
+        "keywords": [
+          "replies",
+          "responses",
+          "useful",
+          "students"
+        ],
+        "grammar": "useful前保留are；but连接转折。",
+        "chunks": [
+          "replies are useful",
+          "represent all students"
+        ],
+        "level": "四级翻译",
+        "topic": "周复盘：看清范围，保留首次证据"
+      },
+      {
+        "source": "我们需要了解一些学生为什么不使用这个房间。",
+        "answer": "We need to understand why some students do not use this room.",
+        "alternative": "We need to find out why some students do not use the room.",
+        "acceptedAnswers": [
+          "We need to understand why some students do not use this room.",
+          "We need to find out why some students do not use the room."
+        ],
+        "keywords": [
+          "need",
+          "why",
+          "students",
+          "room"
+        ],
+        "grammar": "why引导宾语从句，使用陈述语序。",
+        "chunks": [
+          "need to understand",
+          "do not use this room"
+        ],
+        "level": "四级翻译",
+        "topic": "周复盘：看清范围，保留首次证据"
+      }
+    ],
+    "examPractice": {
+      "kind": "review",
+      "sourceUrl": "https://eol.nju.edu.cn/cet4/papers/202406-2.html",
+      "sourceVerifiedOn": "2026-12-03",
+      "note": "Public source page checked; 202312-1 original MP3 returned HTTP 200 audio/mpeg, Content-Length 24187048. Local core questions are original supplementary exercises."
+    }
+  },
+  "2026-12-04": {
+    "title": "整卷模考二：比较时先对齐单位",
+    "grammarTip": "今日约150分钟：使用2023年12月四级第一套，写作30分钟（120—180词）、原录音听力25分钟（1—25题）、阅读40分钟（26—55题）、整段翻译30分钟，共125分钟；另用20分钟学默今日40词、5分钟标记主要错因。此安排替换下方常规七模块，不叠加。题本、答案与原录音：https://eol.nju.edu.cn/cet4/papers/202312-1.html 。先下载题本，完成后再看解析，首遍听力不暂停；做过此套应标记复测，不冒充陌生卷。若词汇未完成则保留草稿，不赶答。本站独立原创题与泛读供次日查漏；没有连续125分钟时，用60分钟保底版替换，不称整套模考。",
+    "words": [
+      {
+        "word": "persuade",
+        "phonetic": "/pә'sweid/",
+        "pos": "v.",
+        "meaning": "说服",
+        "phrase": "persuade her to stay",
+        "example": "We tried to persuade her to stay.",
+        "exampleZh": "我们试图说服她留下。"
+      },
+      {
+        "word": "persuasion",
+        "phonetic": "/pә'sweiʒәn/",
+        "pos": "n.",
+        "meaning": "说服；劝说",
+        "phrase": "patient persuasion",
+        "example": "The change required patient persuasion.",
+        "exampleZh": "这项改变需要耐心劝说。"
+      },
+      {
+        "word": "persuasive",
+        "phonetic": "/pә'sweisiv/",
+        "pos": "adj.",
+        "meaning": "有说服力的",
+        "phrase": "persuasive argument",
+        "example": "She presented a persuasive argument.",
+        "exampleZh": "她提出了有说服力的论点。"
+      },
+      {
+        "word": "convince",
+        "phonetic": "/kәn'vins/",
+        "pos": "v.",
+        "meaning": "使确信；说服",
+        "phrase": "convince the audience",
+        "example": "The evidence will convince the audience.",
+        "exampleZh": "证据会使听众信服。"
+      },
+      {
+        "word": "conviction",
+        "phonetic": "/kәn'vikʃәn/",
+        "pos": "n.",
+        "meaning": "坚定信念；定罪",
+        "phrase": "deep conviction",
+        "example": "He spoke with deep conviction.",
+        "exampleZh": "他说话时带着坚定的信念。"
+      },
+      {
+        "word": "convincing",
+        "phonetic": "/kәn'vinsiŋ/",
+        "pos": "adj.",
+        "meaning": "令人信服的",
+        "phrase": "convincing explanation",
+        "example": "We need a convincing explanation.",
+        "exampleZh": "我们需要有说服力的解释。"
+      },
+      {
+        "word": "reluctant",
+        "phonetic": "/ri'lʌktәnt/",
+        "pos": "adj.",
+        "meaning": "不情愿的",
+        "phrase": "reluctant to leave",
+        "example": "They were reluctant to leave.",
+        "exampleZh": "他们不愿离开。"
+      },
+      {
+        "word": "reluctance",
+        "phonetic": "/ri'lʌktәns/",
+        "pos": "n.",
+        "meaning": "不情愿",
+        "phrase": "reluctance to agree",
+        "example": "She showed reluctance to agree.",
+        "exampleZh": "她表现出不愿同意的态度。"
+      },
+      {
+        "word": "willing",
+        "phonetic": "/'wiliŋ/",
+        "pos": "adj.",
+        "meaning": "愿意的",
+        "phrase": "willing to help",
+        "example": "He is willing to help.",
+        "exampleZh": "他愿意帮忙。"
+      },
+      {
+        "word": "willingness",
+        "phonetic": "/ˈwɪlɪŋnəs/",
+        "pos": "n.",
+        "meaning": "意愿；乐意",
+        "phrase": "willingness to learn",
+        "example": "We value her willingness to learn.",
+        "exampleZh": "我们重视她学习的意愿。"
+      },
+      {
+        "word": "eager",
+        "phonetic": "/'i:gә/",
+        "pos": "adj.",
+        "meaning": "渴望的；热切的",
+        "phrase": "eager to begin",
+        "example": "The students are eager to begin.",
+        "exampleZh": "学生们渴望开始。"
+      },
+      {
+        "word": "eagerness",
+        "phonetic": "/'i:gәnis/",
+        "pos": "n.",
+        "meaning": "渴望；热切",
+        "phrase": "eagerness to improve",
+        "example": "His eagerness to improve was clear.",
+        "exampleZh": "他渴望进步的心情很明显。"
+      }
+    ],
+    "additionalWords": [
+      {
+        "word": "enthusiastic",
+        "phonetic": "/in.θju:zi'æstik/",
+        "pos": "adj.",
+        "meaning": "热情的；热心的",
+        "phrase": "enthusiastic support",
+        "example": "The plan received enthusiastic support.",
+        "exampleZh": "这项计划得到了热情支持。"
+      },
+      {
+        "word": "optimism",
+        "phonetic": "/'ɒptimizm/",
+        "pos": "n.",
+        "meaning": "乐观；乐观主义",
+        "phrase": "careful optimism",
+        "example": "Her careful optimism encouraged us.",
+        "exampleZh": "她谨慎的乐观态度鼓舞了我们。"
+      },
+      {
+        "word": "pessimism",
+        "phonetic": "/'pesimizm/",
+        "pos": "n.",
+        "meaning": "悲观；悲观主义",
+        "phrase": "deep pessimism",
+        "example": "The report expressed deep pessimism.",
+        "exampleZh": "报告表达了深深的悲观情绪。"
+      },
+      {
+        "word": "cheerful",
+        "phonetic": "/'tʃiәful/",
+        "pos": "adj.",
+        "meaning": "愉快的；乐观的",
+        "phrase": "cheerful smile",
+        "example": "She gave us a cheerful smile.",
+        "exampleZh": "她向我们愉快地微笑。"
+      },
+      {
+        "word": "gloomy",
+        "phonetic": "/'glu:mi/",
+        "pos": "adj.",
+        "meaning": "阴暗的；忧郁的",
+        "phrase": "dark and gloomy",
+        "example": "The room looked dark and gloomy.",
+        "exampleZh": "房间显得阴暗沉闷。"
+      },
+      {
+        "word": "miserable",
+        "phonetic": "/'mizәrәbl/",
+        "pos": "adj.",
+        "meaning": "痛苦的；悲惨的",
+        "phrase": "feel miserable",
+        "example": "Wet clothes made him feel miserable.",
+        "exampleZh": "湿衣服使他难受。"
+      },
+      {
+        "word": "sorrow",
+        "phonetic": "/'sɒrәu/",
+        "pos": "n.",
+        "meaning": "悲伤；悲痛",
+        "phrase": "deep sorrow",
+        "example": "They expressed deep sorrow.",
+        "exampleZh": "他们表达了深切的悲痛。"
+      },
+      {
+        "word": "grief",
+        "phonetic": "/gri:f/",
+        "pos": "n.",
+        "meaning": "悲痛；忧伤",
+        "phrase": "cope with grief",
+        "example": "Friends helped her cope with grief.",
+        "exampleZh": "朋友们帮助她应对悲痛。"
+      },
+      {
+        "word": "mourn",
+        "phonetic": "/mɒ:n/",
+        "pos": "v.",
+        "meaning": "哀悼；为……悲痛",
+        "phrase": "mourn the loss",
+        "example": "The community gathered to mourn the loss.",
+        "exampleZh": "社区居民聚集起来哀悼这一损失。"
+      },
+      {
+        "word": "weep",
+        "phonetic": "/wi:p/",
+        "pos": "v.",
+        "meaning": "哭泣；流泪",
+        "phrase": "weep quietly",
+        "example": "She began to weep quietly.",
+        "exampleZh": "她开始轻声哭泣。"
+      }
+    ],
+    "grammar": [
+      {
+        "prompt": "The number that appears on each box ___ a different portion.",
+        "promptZh": "每盒上出现的数字代表不同份量。",
+        "options": [
+          "representing",
+          "have represented",
+          "represents",
+          "represent"
+        ],
+        "optionsZh": [
+          "分词",
+          "复数完成式",
+          "代表（单数）",
+          "原形"
+        ],
+        "answer": 2,
+        "explanation": "主语number单数，从句appears不是主句谓语。",
+        "tag": "grammar"
+      },
+      {
+        "prompt": "Both figures should ___ for the same quantity.",
+        "promptZh": "两个数字都应按同一数量计算。",
+        "options": [
+          "calculate",
+          "calculating",
+          "calculated",
+          "be calculated"
+        ],
+        "optionsZh": [
+          "计算原形",
+          "分词",
+          "缺少be",
+          "被计算"
+        ],
+        "answer": 3,
+        "explanation": "情态动词后的被动为be加过去分词。",
+        "tag": "grammar"
+      },
+      {
+        "prompt": "The difference is smaller ___ we first thought.",
+        "promptZh": "差距比我们最初想的小。",
+        "options": [
+          "than",
+          "as",
+          "that",
+          "unless"
+        ],
+        "optionsZh": [
+          "比",
+          "像",
+          "连接词",
+          "除非"
+        ],
+        "answer": 0,
+        "explanation": "比较级smaller后用than。",
+        "tag": "grammar"
+      },
+      {
+        "prompt": "___ the figures differ, neither tells the whole story.",
+        "promptZh": "虽然数字不同，但都不能说明全部情况。",
+        "options": [
+          "Until",
+          "Although",
+          "Because",
+          "Unless"
+        ],
+        "optionsZh": [
+          "直到",
+          "虽然",
+          "因为",
+          "除非"
+        ],
+        "answer": 1,
+        "explanation": "前后为让步关系。",
+        "tag": "grammar"
+      },
+      {
+        "prompt": "The amount of cereal ___ important in this comparison.",
+        "promptZh": "麦片的数量在比较中很重要。",
+        "options": [
+          "being",
+          "have",
+          "is",
+          "are"
+        ],
+        "optionsZh": [
+          "分词",
+          "有",
+          "是（单数）",
+          "是（复数）"
+        ],
+        "answer": 2,
+        "explanation": "中心主语amount单数，important为形容词需is。",
+        "tag": "grammar"
+      },
+      {
+        "prompt": "She explained the method without ___ an answer for everyone.",
+        "promptZh": "她解释方法，而不替每个人选择答案。",
+        "options": [
+          "choose",
+          "chose",
+          "to choose",
+          "choosing"
+        ],
+        "optionsZh": [
+          "原形",
+          "过去式",
+          "不定式",
+          "选择（动名词）"
+        ],
+        "answer": 3,
+        "explanation": "介词without后接动名词。",
+        "tag": "grammar"
+      }
+    ],
+    "reading": {
+      "title": "The Smaller Number on the Label",
+      "titleZh": "标签上较小的数字",
+      "level": "四级原创限时阅读",
+      "topic": "整卷模考二：比较时先对齐单位",
+      "passage": "Two cereal boxes stood beside each other in the campus shop. One advertised less sugar per serving, and several students assumed that it was the healthier choice. A student who was preparing a display about food labels noticed a detail: the suggested serving sizes were different.\n\nThe first box listed sugar for a thirty-gram portion, while the second used a fifty-gram portion. Comparing those numbers directly was like comparing the cost of one notebook with the cost of two. The student recalculated both figures for the same amount of cereal. The difference became much smaller, although it did not disappear entirely.\n\nShe added a short explanation beside the display. Equal quantities make a comparison clearer, but sugar alone does not describe every feature of a food. Price, other nutrients, and the amount someone actually eats may also matter. Her aim was not to choose breakfast for everyone. It was to help shoppers notice what a number measures before treating a larger or smaller number as a complete judgement.",
+      "passageZh": "校园商店里并排摆着两盒麦片。一盒宣传每份含糖较少，几名学生便以为它更健康。一名正在制作食品标签展示的学生注意到一个细节：建议食用份量不同。\n\n第一盒按三十克一份标注糖量，第二盒按五十克。直接比较这些数字，就像比较一本笔记本和两本笔记本的价格。她把两者换算到相同份量后，差距小了很多，尽管没有完全消失。\n\n她在展示旁补充了一段说明。相同份量让比较更清楚，但糖量本身不能描述食物的所有特点。价格、其他营养成分和实际食用量也可能重要。她的目的不是替每个人选早餐，而是帮助顾客先注意数字衡量的是什么，再决定是否能据大小作出全面判断。",
+      "questions": [
+        {
+          "prompt": "What detail did the student notice?",
+          "promptZh": "学生注意到什么细节？",
+          "options": [
+            "Both boxes had the same price.",
+            "Every shopper ate fifty grams.",
+            "The suggested serving sizes differed.",
+            "The boxes contained no cereal."
+          ],
+          "optionsZh": [
+            "两盒价格相同。",
+            "每位顾客都吃五十克。",
+            "建议份量不同。",
+            "盒子里没有麦片。"
+          ],
+          "answer": 2,
+          "explanation": "第一段末句指出比较条件不同。",
+          "tag": "reading"
+        },
+        {
+          "prompt": "Why mention notebooks?",
+          "promptZh": "为何提到笔记本？",
+          "options": [
+            "To recommend another product.",
+            "To calculate the shop's profit.",
+            "To describe the student's homework.",
+            "To illustrate an unequal comparison."
+          ],
+          "optionsZh": [
+            "推荐另一产品。",
+            "计算商店利润。",
+            "描述学生作业。",
+            "说明比较数量不相等。"
+          ],
+          "answer": 3,
+          "explanation": "类比解释不同份量下直接比较的缺陷。",
+          "tag": "reading"
+        },
+        {
+          "prompt": "What happened after recalculation?",
+          "promptZh": "重新计算后怎样？",
+          "options": [
+            "The difference became smaller but remained.",
+            "The difference disappeared completely.",
+            "The boxes became identical in every way.",
+            "The sugar figures became unavailable."
+          ],
+          "optionsZh": [
+            "差距缩小，但仍存在。",
+            "差距完全消失。",
+            "两盒各方面完全相同。",
+            "糖量数字无法获取。"
+          ],
+          "answer": 0,
+          "explanation": "although限定结论，不能把缩小当消失。",
+          "tag": "reading"
+        },
+        {
+          "prompt": "What is the student's purpose?",
+          "promptZh": "学生的目的是什么？",
+          "options": [
+            "To claim price never matters.",
+            "To help shoppers interpret numbers carefully.",
+            "To choose breakfast for everyone.",
+            "To ban every sweet food."
+          ],
+          "optionsZh": [
+            "声称价格从不重要。",
+            "帮助顾客谨慎解释数字。",
+            "替所有人选早餐。",
+            "禁止所有甜食。"
+          ],
+          "answer": 1,
+          "explanation": "最后两句直接说明目的及边界。",
+          "tag": "reading"
+        }
+      ]
+    },
+    "listening": {
+      "title": "Compare Equal Quantities",
+      "level": "四级原创短篇 · 浏览器合成朗读",
+      "topic": "整卷模考二：比较时先对齐单位",
+      "passage": "Please check the serving sizes before comparing the two cereal labels. One figure refers to thirty grams, while the other refers to fifty. Use the same quantity for both calculations and show your method. Do not round the figures until the final step. Our display should explain the comparison, not recommend a single breakfast. Keep the original labels beside the corrected figures for reference. We will review the display together before the shop opens tomorrow.",
+      "passageZh": "比较两盒麦片标签前，请检查份量。一个数字对应三十克，另一个对应五十克。两次计算使用相同数量，并展示方法。最后一步之前不要四舍五入。展示应该解释比较，而不是推荐唯一早餐。保留原标签在修正数字旁，供参考。明天商店开门前，我们将一起检查展示。",
+      "questions": [
+        {
+          "prompt": "When should the figures be rounded?",
+          "promptZh": "何时应四舍五入？",
+          "options": [
+            "After every word.",
+            "Before any calculation.",
+            "At the final step.",
+            "Before checking serving sizes."
+          ],
+          "optionsZh": [
+            "每读一个词后。",
+            "任何计算之前。",
+            "最后一步。",
+            "检查份量之前。"
+          ],
+          "answer": 2,
+          "explanation": "第四段until限定时间。",
+          "tag": "listeningChoice"
+        },
+        {
+          "prompt": "Why keep the original labels?",
+          "promptZh": "为何保留原标签？",
+          "options": [
+            "To hide the method.",
+            "To prevent comparison.",
+            "To replace all calculations.",
+            "So readers can refer to them."
+          ],
+          "optionsZh": [
+            "隐藏方法。",
+            "阻止比较。",
+            "替代全部计算。",
+            "让读者能参照它们。"
+          ],
+          "answer": 3,
+          "explanation": "第六段for reference明确用途。",
+          "tag": "listeningChoice"
+        }
+      ]
+    },
+    "sent": {
+      "text": "The label that lists less sugar uses a portion which is smaller than the other one.",
+      "main": "The label uses a portion.",
+      "mainZh": "标签使用一种份量。",
+      "translation": "标注糖量较少的标签使用比另一种更小的份量。",
+      "core": [
+        "label",
+        "uses",
+        "portion"
+      ],
+      "keywords": [
+        "标签",
+        "使用",
+        "份量"
+      ],
+      "structure": "that lists less sugar修饰label；which从句修饰portion；主句谓语uses。",
+      "grammar": [
+        "that lists less sugar修饰label；which从句修饰portion；主句谓语uses。"
+      ],
+      "examTip": "今日约150分钟：使用2023年12月四级第一套，写作30分钟（120—180词）、原录音听力25分钟（1—25题）、阅读40分钟（26—55题）、整段翻译30分钟，共125分钟；另用20分钟学默今日40词、5分钟标记主要错因。此安排替换下方常规七模块，不叠加。题本、答案与原录音：https://eol.nju.edu.cn/cet4/papers/202312-1.html 。先下载题本，完成后再看解析，首遍听力不暂停；做过此套应标记复测，不冒充陌生卷。若词汇未完成则保留草稿，不赶答。本站独立原创题与泛读供次日查漏；没有连续125分钟时，用60分钟保底版替换，不称整套模考。",
+      "level": "四级长难句",
+      "topic": "整卷模考二：比较时先对齐单位"
+    },
+    "trans": [
+      {
+        "source": "只有比较相同数量，数字才更有意义。",
+        "answer": "The figures are more meaningful only when we compare equal quantities.",
+        "alternative": "Only when we compare equal quantities are the figures more meaningful.",
+        "acceptedAnswers": [
+          "The figures are more meaningful only when we compare equal quantities.",
+          "Only when we compare equal quantities are the figures more meaningful."
+        ],
+        "keywords": [
+          "figures",
+          "meaningful",
+          "equal",
+          "quantities"
+        ],
+        "grammar": "only when置于句首时主句倒装；正常语序可放句末。",
+        "chunks": [
+          "equal quantities",
+          "more meaningful"
+        ],
+        "level": "四级翻译",
+        "topic": "整卷模考二：比较时先对齐单位"
+      },
+      {
+        "source": "较少的糖并不一定意味着更好的整体选择。",
+        "answer": "Less sugar does not necessarily mean a better overall choice.",
+        "alternative": "A lower sugar content does not always mean a better choice overall.",
+        "acceptedAnswers": [
+          "Less sugar does not necessarily mean a better overall choice.",
+          "A lower sugar content does not always mean a better choice overall."
+        ],
+        "keywords": [
+          "sugar",
+          "mean",
+          "better",
+          "choice"
+        ],
+        "grammar": "not necessarily表示不一定，避免绝对化。",
+        "chunks": [
+          "less sugar",
+          "a better overall choice"
+        ],
+        "level": "四级翻译",
+        "topic": "整卷模考二：比较时先对齐单位"
+      }
+    ],
+    "examPractice": {
+      "kind": "full-paper mock",
+      "sourceUrl": "https://eol.nju.edu.cn/cet4/papers/202312-1.html",
+      "sourceVerifiedOn": "2026-12-03",
+      "note": "Public source page checked; 202312-1 original MP3 returned HTTP 200 audio/mpeg, Content-Length 24187048. Local core questions are original supplementary exercises."
+    }
+  },
+  "2026-12-05": {
+    "title": "模考复盘：区分体验与原物证据",
+    "grammarTip": "周末210分钟。词汇45、听力35、语法20、阅读30、主干翻译25、泛读40、复盘15分钟。将12月4日2023年12月第一套的错题复盘纳入这些时间，不另加一套：听力最多回听3题，阅读最多重查2题，给每题标出原文依据；主干翻译时检查原卷表达中的主谓、be动词与拼写。题本与原录音：https://eol.nju.edu.cn/cet4/papers/202312-1.html 。未做整卷则照本日原创材料练习，不推定完成或零分。",
+    "words": [
+      {
+        "word": "sob",
+        "phonetic": "/sɒb/",
+        "pos": "v.; n.",
+        "meaning": "啜泣；抽泣声",
+        "phrase": "quiet sob",
+        "example": "The child gave a quiet sob.",
+        "exampleZh": "孩子轻轻抽泣了一声。"
+      },
+      {
+        "word": "laughter",
+        "phonetic": "/'lɑ:ftә/",
+        "pos": "n.",
+        "meaning": "笑声；笑",
+        "phrase": "filled with laughter",
+        "example": "The room was filled with laughter.",
+        "exampleZh": "房间里充满笑声。"
+      },
+      {
+        "word": "grin",
+        "phonetic": "/grin/",
+        "pos": "v.; n.",
+        "meaning": "露齿而笑；咧嘴笑",
+        "phrase": "broad grin",
+        "example": "He answered with a broad grin.",
+        "exampleZh": "他咧嘴大笑着回答。"
+      },
+      {
+        "word": "frown",
+        "phonetic": "/fraun/",
+        "pos": "v.; n.",
+        "meaning": "皱眉；皱眉的神情",
+        "phrase": "with a frown",
+        "example": "She looked at it with a frown.",
+        "exampleZh": "她皱着眉看着它。"
+      },
+      {
+        "word": "tremble",
+        "phonetic": "/'trembl/",
+        "pos": "v.",
+        "meaning": "发抖；颤动",
+        "phrase": "tremble with fear",
+        "example": "His hands began to tremble with fear.",
+        "exampleZh": "他的双手开始因恐惧而颤抖。"
+      },
+      {
+        "word": "shiver",
+        "phonetic": "/'ʃivә/",
+        "pos": "v.; n.",
+        "meaning": "发抖；寒战",
+        "phrase": "shiver in the cold",
+        "example": "We began to shiver in the cold.",
+        "exampleZh": "我们开始在寒冷中发抖。"
+      },
+      {
+        "word": "shudder",
+        "phonetic": "/'ʃʌdә/",
+        "pos": "v.; n.",
+        "meaning": "战栗；颤抖",
+        "phrase": "sudden shudder",
+        "example": "She felt a sudden shudder.",
+        "exampleZh": "她突然感到一阵战栗。"
+      },
+      {
+        "word": "fright",
+        "phonetic": "/frait/",
+        "pos": "n.",
+        "meaning": "惊吓；恐惧",
+        "phrase": "a fright",
+        "example": "The noise gave me a fright.",
+        "exampleZh": "那声音吓了我一跳。"
+      },
+      {
+        "word": "frighten",
+        "phonetic": "/'fraitn/",
+        "pos": "v.",
+        "meaning": "使害怕；吓唬",
+        "phrase": "frighten animals",
+        "example": "Loud noises can frighten animals.",
+        "exampleZh": "巨大的噪声会吓到动物。"
+      },
+      {
+        "word": "scare",
+        "phonetic": "/skєә/",
+        "pos": "v.; n.",
+        "meaning": "使害怕；惊吓",
+        "phrase": "scare the birds",
+        "example": "Do not scare the birds.",
+        "exampleZh": "不要惊吓鸟儿。"
+      },
+      {
+        "word": "alarm",
+        "phonetic": "/ә'lɑ:m/",
+        "pos": "n.; v.",
+        "meaning": "警报；惊恐；使惊恐",
+        "phrase": "fire alarm",
+        "example": "The fire alarm sounded.",
+        "exampleZh": "火灾警报响了。"
+      },
+      {
+        "word": "astonish",
+        "phonetic": "/ә'stɒniʃ/",
+        "pos": "v.",
+        "meaning": "使惊讶",
+        "phrase": "astonish the team",
+        "example": "The result may astonish the team.",
+        "exampleZh": "这个结果可能使团队惊讶。"
+      }
+    ],
+    "additionalWords": [
+      {
+        "word": "astonishment",
+        "phonetic": "/ә'stɒniʃmәnt/",
+        "pos": "n.",
+        "meaning": "惊讶；惊愕",
+        "phrase": "in astonishment",
+        "example": "He stared in astonishment.",
+        "exampleZh": "他惊讶地盯着看。"
+      },
+      {
+        "word": "amaze",
+        "phonetic": "/ә'meiz/",
+        "pos": "v.",
+        "meaning": "使惊奇",
+        "phrase": "amaze us",
+        "example": "Her skill continues to amaze us.",
+        "exampleZh": "她的技巧不断让我们惊叹。"
+      },
+      {
+        "word": "amazement",
+        "phonetic": "/ә'meizmәnt/",
+        "pos": "n.",
+        "meaning": "惊奇；惊愕",
+        "phrase": "amazement",
+        "example": "To my amazement, the key worked.",
+        "exampleZh": "令我惊奇的是，这把钥匙能用。"
+      },
+      {
+        "word": "amuse",
+        "phonetic": "/ә'mju:z/",
+        "pos": "v.",
+        "meaning": "逗乐；使消遣",
+        "phrase": "amuse the children",
+        "example": "The story will amuse the children.",
+        "exampleZh": "这个故事会逗乐孩子们。"
+      },
+      {
+        "word": "amusement",
+        "phonetic": "/ә'mju:zmәnt/",
+        "pos": "n.",
+        "meaning": "娱乐；消遣；乐趣",
+        "phrase": "for amusement",
+        "example": "They read the stories for amusement.",
+        "exampleZh": "他们读这些故事消遣。"
+      },
+      {
+        "word": "delight",
+        "phonetic": "/di'lait/",
+        "pos": "n.; v.",
+        "meaning": "高兴；使高兴",
+        "phrase": "with delight",
+        "example": "She accepted the news with delight.",
+        "exampleZh": "她高兴地接受了这个消息。"
+      },
+      {
+        "word": "delightful",
+        "phonetic": "/di'laitful/",
+        "pos": "adj.",
+        "meaning": "令人愉快的",
+        "phrase": "delightful afternoon",
+        "example": "We had a delightful afternoon.",
+        "exampleZh": "我们度过了愉快的下午。"
+      },
+      {
+        "word": "thankful",
+        "phonetic": "/'θæŋkfәl/",
+        "pos": "adj.",
+        "meaning": "感激的",
+        "phrase": "thankful for your help",
+        "example": "I am thankful for your help.",
+        "exampleZh": "我感谢你的帮助。"
+      },
+      {
+        "word": "appreciation",
+        "phonetic": "/ә.pri:ʃi'eiʃәn/",
+        "pos": "n.",
+        "meaning": "感激；欣赏；理解",
+        "phrase": "sincere appreciation",
+        "example": "We expressed our sincere appreciation.",
+        "exampleZh": "我们表达了真诚的感谢。"
+      },
+      {
+        "word": "admiration",
+        "phonetic": "/.ædmә'reiʃәn/",
+        "pos": "n.",
+        "meaning": "钦佩；赞赏",
+        "phrase": "with admiration",
+        "example": "They watched her with admiration.",
+        "exampleZh": "他们钦佩地看着她。"
+      }
+    ],
+    "grammar": [
+      {
+        "prompt": "The copy that visitors can hold ___ made of a different material.",
+        "promptZh": "访客能拿起的复制品由另一材料制成。",
+        "options": [
+          "are",
+          "being",
+          "have",
+          "is"
+        ],
+        "optionsZh": [
+          "是（复数）",
+          "分词",
+          "有",
+          "是（单数）"
+        ],
+        "answer": 3,
+        "explanation": "copy单数；is made of为被动结构。",
+        "tag": "grammar"
+      },
+      {
+        "prompt": "The guide explained the difference before ___ the activity.",
+        "promptZh": "讲解员在开始活动前解释差别。",
+        "options": [
+          "starting",
+          "start",
+          "started",
+          "to start"
+        ],
+        "optionsZh": [
+          "开始（动名词）",
+          "原形",
+          "过去式",
+          "不定式"
+        ],
+        "answer": 0,
+        "explanation": "before在此作介词，后接动名词。",
+        "tag": "grammar"
+      },
+      {
+        "prompt": "The original must remain ___ the glass case.",
+        "promptZh": "原物必须留在玻璃柜内。",
+        "options": [
+          "except",
+          "inside",
+          "despite",
+          "during"
+        ],
+        "optionsZh": [
+          "除了",
+          "在内部",
+          "尽管",
+          "在期间"
+        ],
+        "answer": 1,
+        "explanation": "inside表示位置。",
+        "tag": "grammar"
+      },
+      {
+        "prompt": "Visitors were interested in ___ the bowl had been made.",
+        "promptZh": "访客对碗怎样制成感兴趣。",
+        "options": [
+          "whose",
+          "unless",
+          "how",
+          "that"
+        ],
+        "optionsZh": [
+          "谁的",
+          "除非",
+          "如何",
+          "连接词"
+        ],
+        "answer": 2,
+        "explanation": "how引导宾语从句表示方法。",
+        "tag": "grammar"
+      },
+      {
+        "prompt": "The model is useful, ___ it cannot reproduce every feature.",
+        "promptZh": "模型有用，但无法复制每个特点。",
+        "options": [
+          "so",
+          "because",
+          "until",
+          "but"
+        ],
+        "optionsZh": [
+          "所以",
+          "因为",
+          "直到",
+          "但是"
+        ],
+        "answer": 3,
+        "explanation": "两分句构成转折。",
+        "tag": "grammar"
+      },
+      {
+        "prompt": "The questions ___ by visitors helped improve the label.",
+        "promptZh": "访客提出的问题有助改进标签。",
+        "options": [
+          "asked",
+          "asking",
+          "ask",
+          "to asking"
+        ],
+        "optionsZh": [
+          "被提出的",
+          "主动分词",
+          "原形",
+          "错误结构"
+        ],
+        "answer": 0,
+        "explanation": "asked by visitors为过去分词后置定语，表示被动。",
+        "tag": "grammar"
+      }
+    ],
+    "reading": {
+      "title": "A Copy That Visitors Could Touch",
+      "titleZh": "可以触摸的复制品",
+      "level": "四级原创限时阅读",
+      "topic": "模考复盘：区分体验与原物证据",
+      "passage": "A museum displayed a small clay bowl behind glass. Visitors could see its painted surface, but they could not feel its weight or the shape of its handle. A guide suggested placing a modern copy on a nearby table so that visitors could explore these features by touch.\n\nThe copy was made to the same size as the original, but it used a stronger material. Staff therefore added a clear label explaining both the similarities and the differences. They wanted visitors to understand the bowl's design without concluding that the copy revealed exactly how the ancient material felt. A volunteer initially worried that this explanation would make the activity less exciting. In practice, it encouraged useful questions about how objects were made and preserved.\n\nThe original remained protected behind glass. The copy supported a different kind of learning, rather than replacing the historical object. Staff watched how visitors used the table and adjusted the instructions when misunderstandings appeared. Accessibility improved because people had another way to explore the design, while honest labelling preserved the distinction between an educational model and historical evidence.",
+      "passageZh": "博物馆把一只小陶碗放在玻璃后展示。访客能看到绘制的表面，却无法感受重量或把手形状。一位讲解员建议在附近桌上放一件现代复制品，让访客通过触摸探索这些特点。\n\n复制品与原物尺寸相同，但使用更坚固的材料。因此，工作人员加上清晰标签，说明相似与不同之处。他们希望访客理解碗的设计，同时不误以为复制品能精确反映古代材料的触感。一名志愿者起初担心解释会让活动不够有趣。实际上，它引出了关于制作和保存的有益问题。\n\n原物仍在玻璃后受到保护。复制品支持另一种学习方式，而不是取代历史实物。工作人员观察访客如何使用桌面，发现误解就调整说明。人们有了探索设计的另一种方式，便利性得以改善；诚实的标注则保留了教学模型与历史证据之间的区别。",
+      "questions": [
+        {
+          "prompt": "Why was a copy introduced?",
+          "promptZh": "为何引入复制品？",
+          "options": [
+            "To sell the original bowl.",
+            "To remove all labels.",
+            "To hide the design.",
+            "To let visitors explore features by touch."
+          ],
+          "optionsZh": [
+            "出售原碗。",
+            "移除所有标签。",
+            "隐藏设计。",
+            "让访客通过触摸探索特点。"
+          ],
+          "answer": 3,
+          "explanation": "第一段解释触摸学习的目的。",
+          "tag": "reading"
+        },
+        {
+          "prompt": "How did the copy differ from the original?",
+          "promptZh": "复制品与原物有何不同？",
+          "options": [
+            "It used a stronger material.",
+            "It had no handle.",
+            "It was twice the size.",
+            "It was older."
+          ],
+          "optionsZh": [
+            "它使用更坚固的材料。",
+            "它没有把手。",
+            "它大一倍。",
+            "它更古老。"
+          ],
+          "answer": 0,
+          "explanation": "第二段区分相同尺寸和不同材料。",
+          "tag": "reading"
+        },
+        {
+          "prompt": "What did clear labelling encourage?",
+          "promptZh": "清楚标注促进了什么？",
+          "options": [
+            "The end of all discussion.",
+            "Questions about making and preserving objects.",
+            "The belief that the materials were identical.",
+            "The removal of the original."
+          ],
+          "optionsZh": [
+            "终止所有讨论。",
+            "关于制作和保存物件的提问。",
+            "相信材料完全相同。",
+            "移走原物。"
+          ],
+          "answer": 1,
+          "explanation": "in practice引出实际结果，与先前担忧不同。",
+          "tag": "reading"
+        },
+        {
+          "prompt": "Which statement matches the conclusion?",
+          "promptZh": "哪项符合结论？",
+          "options": [
+            "Visitors should never ask questions.",
+            "Stronger material proves greater historical value.",
+            "A model can improve access while its limits remain clear.",
+            "Models always replace historical evidence."
+          ],
+          "optionsZh": [
+            "访客不应提问。",
+            "更强材料证明更高历史价值。",
+            "模型可提高可接近性，同时明确自身局限。",
+            "模型总能取代历史证据。"
+          ],
+          "answer": 2,
+          "explanation": "结尾强调便利与准确区分并存。",
+          "tag": "reading"
+        }
+      ]
+    },
+    "listening": {
+      "title": "Introduce the Replica Clearly",
+      "level": "四级原创短篇 · 浏览器合成朗读",
+      "topic": "模考复盘：区分体验与原物证据",
+      "passage": "The bowl on the table is a modern teaching copy. Visitors may hold it with both hands while standing beside the table. Its size matches the original, but the material is different. Please mention that difference before inviting anyone to touch it. The ancient bowl must remain inside the glass case. If a visitor asks about the original texture, explain the model's limit. Record repeated questions so we can improve the label next week.",
+      "passageZh": "桌上的碗是现代教学复制品。访客站在桌旁时可以双手拿起它。它的尺寸与原物一致，但材料不同。邀请别人触摸前，请先说明这一差别。古碗必须留在玻璃展柜内。若访客询问原物质地，请解释模型的局限。记录反复出现的问题，以便下周改进标签。",
+      "questions": [
+        {
+          "prompt": "What should the guide explain first?",
+          "promptZh": "讲解员应先解释什么？",
+          "options": [
+            "The original can be handled freely.",
+            "All copies are ancient.",
+            "The museum will close next week.",
+            "The material differs from the original."
+          ],
+          "optionsZh": [
+            "原物可以随意拿取。",
+            "所有复制品都古老。",
+            "博物馆下周关闭。",
+            "材料与原物不同。"
+          ],
+          "answer": 3,
+          "explanation": "第四段要求先说明材料差别。",
+          "tag": "listeningChoice"
+        },
+        {
+          "prompt": "Why record repeated questions?",
+          "promptZh": "为何记录反复出现的问题？",
+          "options": [
+            "To improve the label.",
+            "To change the bowl's history.",
+            "To forbid visitors from speaking.",
+            "To remove the glass case."
+          ],
+          "optionsZh": [
+            "改进标签。",
+            "改变碗的历史。",
+            "禁止访客说话。",
+            "移除展柜。"
+          ],
+          "answer": 0,
+          "explanation": "最后一段so引出目的。",
+          "tag": "listeningChoice"
+        }
+      ]
+    },
+    "sent": {
+      "text": "The model that visitors can touch explains a design which the glass case makes difficult to explore.",
+      "main": "The model explains a design.",
+      "mainZh": "模型解释一种设计。",
+      "translation": "访客能触摸的模型解释了玻璃柜使人难以探索的设计。",
+      "core": [
+        "model",
+        "explains",
+        "design"
+      ],
+      "keywords": [
+        "模型",
+        "解释",
+        "设计"
+      ],
+      "structure": "两个定语从句分别修饰model和design；主句谓语explains。",
+      "grammar": [
+        "两个定语从句分别修饰model和design；主句谓语explains。"
+      ],
+      "examTip": "周末210分钟。词汇45、听力35、语法20、阅读30、主干翻译25、泛读40、复盘15分钟。将12月4日2023年12月第一套的错题复盘纳入这些时间，不另加一套：听力最多回听3题，阅读最多重查2题，给每题标出原文依据；主干翻译时检查原卷表达中的主谓、be动词与拼写。题本与原录音：https://eol.nju.edu.cn/cet4/papers/202312-1.html 。未做整卷则照本日原创材料练习，不推定完成或零分。",
+      "level": "四级长难句",
+      "topic": "模考复盘：区分体验与原物证据"
+    },
+    "trans": [
+      {
+        "source": "复制品让更多人能够探索这件物品的形状。",
+        "answer": "The copy allows more people to explore the shape of the object.",
+        "alternative": "The replica enables more people to explore the object's shape.",
+        "acceptedAnswers": [
+          "The copy allows more people to explore the shape of the object.",
+          "The replica enables more people to explore the object's shape."
+        ],
+        "keywords": [
+          "copy",
+          "replica",
+          "people",
+          "shape"
+        ],
+        "grammar": "allow或enable后用宾语加to do。",
+        "chunks": [
+          "allows more people",
+          "explore the shape"
+        ],
+        "level": "四级翻译",
+        "topic": "模考复盘：区分体验与原物证据"
+      },
+      {
+        "source": "清楚的标签可以防止人们把模型误认为原物。",
+        "answer": "A clear label can prevent people from mistaking the model for the original.",
+        "alternative": "Clear labelling can stop people from confusing the model with the original.",
+        "acceptedAnswers": [
+          "A clear label can prevent people from mistaking the model for the original.",
+          "Clear labelling can stop people from confusing the model with the original."
+        ],
+        "keywords": [
+          "clear",
+          "model",
+          "original"
+        ],
+        "grammar": "prevent...from doing；mistake A for B表示把A误认作B。",
+        "chunks": [
+          "a clear label",
+          "mistaking the model for the original"
+        ],
+        "level": "四级翻译",
+        "topic": "模考复盘：区分体验与原物证据"
+      }
+    ],
+    "examPractice": {
+      "kind": "review",
+      "sourceUrl": "https://eol.nju.edu.cn/cet4/papers/202312-1.html",
+      "sourceVerifiedOn": "2026-12-03",
+      "note": "Public source page checked; 202312-1 original MP3 returned HTTP 200 audio/mpeg, Content-Length 24187048. Local core questions are original supplementary exercises."
+    }
+  },
+  "2026-12-06": {
+    "title": "模考查漏：看见结果背后的工作",
+    "grammarTip": "周末210分钟，沿用七模块45、35、20、30、25、40、15分钟。接续2023年12月第一套查漏，在听力模块内处理尚未弄懂的转折或指代，在阅读模块内各选一道匹配题和仔细阅读题重新找证据，在主干翻译模块修订原卷表达中的2处问题；均保留首次答案，不叠加整卷。来源：https://eol.nju.edu.cn/cet4/papers/202312-1.html 。没有实际记录就完成今天独立的原创练习，不推定已完成原卷。复盘结束写明下一次模考最要防止的一种错误。",
+    "words": [
+      {
+        "word": "admire",
+        "phonetic": "/әd'maiә/",
+        "pos": "v.",
+        "meaning": "钦佩；欣赏",
+        "phrase": "admire her courage",
+        "example": "I admire her courage.",
+        "exampleZh": "我钦佩她的勇气。"
+      },
+      {
+        "word": "admirable",
+        "phonetic": "/'ædmәrәbl/",
+        "pos": "adj.",
+        "meaning": "令人钦佩的",
+        "phrase": "admirable patience",
+        "example": "He showed admirable patience.",
+        "exampleZh": "他表现出令人钦佩的耐心。"
+      },
+      {
+        "word": "envy",
+        "phonetic": "/'envi/",
+        "pos": "n.; v.",
+        "meaning": "羡慕；嫉妒",
+        "phrase": "envy his position",
+        "example": "I do not envy his position.",
+        "exampleZh": "我不羡慕他的处境。"
+      },
+      {
+        "word": "jealous",
+        "phonetic": "/'dʒelәs/",
+        "pos": "adj.",
+        "meaning": "嫉妒的；妒忌的",
+        "phrase": "jealous of his success",
+        "example": "She was jealous of his success.",
+        "exampleZh": "她嫉妒他的成功。"
+      },
+      {
+        "word": "jealousy",
+        "phonetic": "/'dʒelәsi/",
+        "pos": "n.",
+        "meaning": "嫉妒；妒忌",
+        "phrase": "a moment of jealousy",
+        "example": "Their friendship survived a moment of jealousy.",
+        "exampleZh": "他们的友谊经受住了一时嫉妒的考验。"
+      },
+      {
+        "word": "resentment",
+        "phonetic": "/ri'zentmәnt/",
+        "pos": "n.",
+        "meaning": "怨恨；不满",
+        "phrase": "deep resentment",
+        "example": "The unfair rule caused deep resentment.",
+        "exampleZh": "不公平的规定引起强烈不满。"
+      },
+      {
+        "word": "resent",
+        "phonetic": "/ri'zent/",
+        "pos": "v.",
+        "meaning": "怨恨；对……不满",
+        "phrase": "resent unfair treatment",
+        "example": "Workers resent unfair treatment.",
+        "exampleZh": "工人对不公平待遇感到不满。"
+      },
+      {
+        "word": "hatred",
+        "phonetic": "/'heitrid/",
+        "pos": "n.",
+        "meaning": "仇恨；憎恶",
+        "phrase": "racial hatred",
+        "example": "The speaker rejected racial hatred.",
+        "exampleZh": "演讲者反对种族仇恨。"
+      },
+      {
+        "word": "affection",
+        "phonetic": "/ә'fekʃәn/",
+        "pos": "n.",
+        "meaning": "喜爱；感情",
+        "phrase": "with affection",
+        "example": "She spoke with affection.",
+        "exampleZh": "她充满感情地说话。"
+      },
+      {
+        "word": "affectionate",
+        "phonetic": "/ә'fekʃәnәt/",
+        "pos": "adj.",
+        "meaning": "亲切的；充满爱意的",
+        "phrase": "affectionate greeting",
+        "example": "They gave him an affectionate greeting.",
+        "exampleZh": "他们亲切地向他问候。"
+      },
+      {
+        "word": "fond",
+        "phonetic": "/fɒnd/",
+        "pos": "adj.",
+        "meaning": "喜爱的；深情的",
+        "phrase": "fond of animals",
+        "example": "He is fond of animals.",
+        "exampleZh": "他喜爱动物。"
+      },
+      {
+        "word": "tenderness",
+        "phonetic": "/'tendәnis/",
+        "pos": "n.",
+        "meaning": "温柔；柔软；触痛",
+        "phrase": "with tenderness",
+        "example": "She treated the child with tenderness.",
+        "exampleZh": "她温柔地对待孩子。"
+      }
+    ],
+    "additionalWords": [
+      {
+        "word": "tender",
+        "phonetic": "/'tendә/",
+        "pos": "adj.",
+        "meaning": "温柔的；柔嫩的；疼痛的",
+        "phrase": "tender voice",
+        "example": "He spoke in a tender voice.",
+        "exampleZh": "他用温柔的声音说话。"
+      },
+      {
+        "word": "gentle",
+        "phonetic": "/'dʒentl/",
+        "pos": "adj.",
+        "meaning": "温和的；轻柔的",
+        "phrase": "gentle touch",
+        "example": "Use a gentle touch.",
+        "exampleZh": "动作要轻柔。"
+      },
+      {
+        "word": "compassion",
+        "phonetic": "/kәm'pæʃәn/",
+        "pos": "n.",
+        "meaning": "同情；怜悯",
+        "phrase": "compassion for others",
+        "example": "They showed compassion for others.",
+        "exampleZh": "他们对别人表现出同情。"
+      },
+      {
+        "word": "compassionate",
+        "phonetic": "/kәm'pæʃәnit/",
+        "pos": "adj.",
+        "meaning": "富有同情心的",
+        "phrase": "compassionate response",
+        "example": "She gave a compassionate response.",
+        "exampleZh": "她作出了富有同情心的回应。"
+      },
+      {
+        "word": "mercy",
+        "phonetic": "/'mә:si/",
+        "pos": "n.",
+        "meaning": "仁慈；宽恕",
+        "phrase": "begged for mercy",
+        "example": "The defeated soldier begged for mercy.",
+        "exampleZh": "战败的士兵请求宽恕。"
+      },
+      {
+        "word": "merciful",
+        "phonetic": "/'mә:siful/",
+        "pos": "adj.",
+        "meaning": "仁慈的；宽大的",
+        "phrase": "merciful decision",
+        "example": "They hoped for a merciful decision.",
+        "exampleZh": "他们希望得到宽大的决定。"
+      },
+      {
+        "word": "cruel",
+        "phonetic": "/'kru:әl/",
+        "pos": "adj.",
+        "meaning": "残忍的；残酷的",
+        "phrase": "cruel to hurt animals",
+        "example": "It is cruel to hurt animals.",
+        "exampleZh": "伤害动物是残忍的。"
+      },
+      {
+        "word": "cruelty",
+        "phonetic": "/'kru:әlti/",
+        "pos": "n.",
+        "meaning": "残忍；残酷行为",
+        "phrase": "prevent cruelty",
+        "example": "The charity works to prevent cruelty.",
+        "exampleZh": "该慈善机构致力于防止残虐行为。"
+      },
+      {
+        "word": "violent",
+        "phonetic": "/'vaiәlәnt/",
+        "pos": "adj.",
+        "meaning": "暴力的；猛烈的",
+        "phrase": "violent storm",
+        "example": "A violent storm damaged the roof.",
+        "exampleZh": "猛烈的暴风雨损坏了屋顶。"
+      },
+      {
+        "word": "violence",
+        "phonetic": "/'vaiәlәns/",
+        "pos": "n.",
+        "meaning": "暴力；猛烈",
+        "phrase": "against violence",
+        "example": "The community spoke against violence.",
+        "exampleZh": "社区发声反对暴力。"
+      }
+    ],
+    "grammar": [
+      {
+        "prompt": "The volunteers who cleaned the hall ___ also included.",
+        "promptZh": "打扫大厅的志愿者也被包括在内。",
+        "options": [
+          "were",
+          "was",
+          "is",
+          "being"
+        ],
+        "optionsZh": [
+          "过去复数",
+          "过去单数",
+          "现在单数",
+          "分词"
+        ],
+        "answer": 0,
+        "explanation": "主语volunteers复数，被动结构were included。",
+        "tag": "grammar"
+      },
+      {
+        "prompt": "The organiser asked each team ___ its tasks.",
+        "promptZh": "组织者请各组描述任务。",
+        "options": [
+          "described",
+          "to describe",
+          "describe",
+          "describing"
+        ],
+        "optionsZh": [
+          "过去式",
+          "描述（不定式）",
+          "原形",
+          "分词"
+        ],
+        "answer": 1,
+        "explanation": "ask someone to do结构。",
+        "tag": "grammar"
+      },
+      {
+        "prompt": "Some work was less visible, ___ it was still essential.",
+        "promptZh": "一些工作不显眼，但仍必不可少。",
+        "options": [
+          "unless",
+          "until",
+          "yet",
+          "because"
+        ],
+        "optionsZh": [
+          "除非",
+          "直到",
+          "然而",
+          "因为"
+        ],
+        "answer": 2,
+        "explanation": "yet连接转折。",
+        "tag": "grammar"
+      },
+      {
+        "prompt": "The notes helped us remember ___ had arranged transport.",
+        "promptZh": "记录帮助我们记起谁安排了交通。",
+        "options": [
+          "which",
+          "whose",
+          "where",
+          "who"
+        ],
+        "optionsZh": [
+          "哪一个（不指明确人群）",
+          "谁的",
+          "哪里",
+          "谁"
+        ],
+        "answer": 3,
+        "explanation": "who在从句中作主语。",
+        "tag": "grammar"
+      },
+      {
+        "prompt": "Not every contribution ___ in the photograph.",
+        "promptZh": "并非每项贡献都出现在照片中。",
+        "options": [
+          "appears",
+          "appear",
+          "appearing",
+          "have appeared"
+        ],
+        "optionsZh": [
+          "出现（单数）",
+          "原形",
+          "分词",
+          "复数完成式"
+        ],
+        "answer": 0,
+        "explanation": "every contribution为单数主语，not every表示部分否定。",
+        "tag": "grammar"
+      },
+      {
+        "prompt": "We thanked them for ___ after the event.",
+        "promptZh": "我们感谢他们在活动后留下。",
+        "options": [
+          "to stay",
+          "staying",
+          "stay",
+          "stayed"
+        ],
+        "optionsZh": [
+          "不定式",
+          "留下（动名词）",
+          "原形",
+          "过去式"
+        ],
+        "answer": 1,
+        "explanation": "thank someone for doing。",
+        "tag": "grammar"
+      }
+    ],
+    "reading": {
+      "title": "The Work Outside the Photograph",
+      "titleZh": "照片之外的工作",
+      "level": "四级原创限时阅读",
+      "topic": "模考查漏：看见结果背后的工作",
+      "passage": "After a successful charity event, a club planned to thank its volunteers with a photograph and a list of names. The first list included everyone who had spoken on stage or served visitors at the entrance. Those roles were easy to remember because they appeared in most of the pictures.\n\nWhen the organiser checked the preparation notes, she found several missing names. Some volunteers had translated instructions, arranged transport, or cleaned the hall after everyone else had left. Their work was less visible, but the event could not have run smoothly without it. The organiser asked each team to describe its tasks rather than simply nominate the people it remembered best.\n\nThe final message grouped contributions by what they had helped achieve. It did not claim that every person had worked the same number of hours or faced the same difficulty. Instead, it made different kinds of work visible and thanked people accurately. The club also kept the preparation notes for its next event. Recognition became more useful when it was based on records of contribution rather than the accident of appearing in a photograph.",
+      "passageZh": "一次慈善活动成功结束后，社团准备以合影和名单感谢志愿者。最初名单包括台上发言及入口接待的人员。这些角色容易记住，因为他们出现在多数照片里。\n\n组织者检查准备记录时，发现遗漏了几个人。有的志愿者翻译说明、安排交通，或在其他人离开后打扫大厅。他们的工作不那么显眼，但没有这些工作，活动就无法顺利进行。组织者请各组描述自己的任务，而不是只提名印象最深的人。\n\n最终的感谢信按各项工作帮助实现的成果来归类。它没有声称人人工作时间一样长、面对的困难一样大，而是让不同工作被看见，并准确致谢。社团也保留了准备记录供下次活动使用。认可建立在贡献记录上，而不是偶然出现在照片里，就更有价值。",
+      "questions": [
+        {
+          "prompt": "Why were some roles easier to remember?",
+          "promptZh": "为何一些角色更容易被记住？",
+          "options": [
+            "They appeared in many photographs.",
+            "They did all the work alone.",
+            "Their names were printed on every ticket.",
+            "They worked for the longest time."
+          ],
+          "optionsZh": [
+            "他们出现在很多照片里。",
+            "他们独自完成全部工作。",
+            "他们名字印在每张票上。",
+            "他们工作时间最长。"
+          ],
+          "answer": 0,
+          "explanation": "第一段给出可见性原因，并未比较工时。",
+          "tag": "reading"
+        },
+        {
+          "prompt": "How were missing contributions discovered?",
+          "promptZh": "怎样发现遗漏的贡献？",
+          "options": [
+            "By asking only the speakers.",
+            "By checking preparation notes.",
+            "By deleting all the photographs.",
+            "By cancelling the event."
+          ],
+          "optionsZh": [
+            "通过只询问演讲者。",
+            "通过检查准备记录。",
+            "通过删除所有照片。",
+            "通过取消活动。"
+          ],
+          "answer": 1,
+          "explanation": "第二段开头说明信息来源。",
+          "tag": "reading"
+        },
+        {
+          "prompt": "What did the final message avoid claiming?",
+          "promptZh": "最终感谢信避免声称什么？",
+          "options": [
+            "Some work was less visible.",
+            "Records could help next time.",
+            "Everyone worked equal hours and faced equal difficulty.",
+            "Different tasks helped the event."
+          ],
+          "optionsZh": [
+            "有些工作不显眼。",
+            "记录可用于下次活动。",
+            "人人工时和困难都相等。",
+            "不同任务帮助了活动。"
+          ],
+          "answer": 2,
+          "explanation": "第三段明确指出不作相等断言。",
+          "tag": "reading"
+        },
+        {
+          "prompt": "What is the main lesson?",
+          "promptZh": "文章主要启示是什么？",
+          "options": [
+            "Photographs are always useless.",
+            "Only public roles deserve thanks.",
+            "Preparation notes should replace every event.",
+            "Recognition should consider recorded contributions, including less visible work."
+          ],
+          "optionsZh": [
+            "照片总是无用。",
+            "只有公开角色值得感谢。",
+            "准备记录应取代所有活动。",
+            "认可应考虑有记录的贡献，包括不显眼的工作。"
+          ],
+          "answer": 3,
+          "explanation": "最后一句强调依据贡献记录，而非照片中的偶然出现。",
+          "tag": "reading"
+        }
+      ]
+    },
+    "listening": {
+      "title": "Check the Complete Volunteer List",
+      "level": "四级原创短篇 · 浏览器合成朗读",
+      "topic": "模考查漏：看见结果背后的工作",
+      "passage": "Before posting the thank-you message, please check each team's preparation notes. The photograph does not show everyone who helped with the event. Include the people who translated instructions and arranged transport. Ask the cleaning team to confirm its list as well. We are describing contributions, not ranking people by their public visibility. If a name is uncertain, check with that person before publishing it. Save the corrected list for planning our next event.",
+      "passageZh": "发布感谢信前，请检查各组准备记录。照片没有展示每一位帮助活动的人。把翻译说明和安排交通的人员包括进来。也请清洁组确认自己的名单。我们在描述贡献，而不是按公开露面程度给人排名。如果名字不确定，发布前先与本人核实。保存更正名单，供计划下次活动使用。",
+      "questions": [
+        {
+          "prompt": "Which source should be checked first?",
+          "promptZh": "应先检查哪个来源？",
+          "options": [
+            "Each team's preparation notes.",
+            "Only the main photograph.",
+            "A list of ticket prices.",
+            "Last year's weather report."
+          ],
+          "optionsZh": [
+            "各组准备记录。",
+            "只有主照片。",
+            "票价表。",
+            "去年天气报告。"
+          ],
+          "answer": 0,
+          "explanation": "开头直接提出检查准备记录。",
+          "tag": "listeningChoice"
+        },
+        {
+          "prompt": "What should happen when a name is uncertain?",
+          "promptZh": "名字不确定时怎么办？",
+          "options": [
+            "Delete every team member.",
+            "Confirm it with the person before publishing.",
+            "Guess from a photograph.",
+            "Publish it immediately."
+          ],
+          "optionsZh": [
+            "删除全组成员。",
+            "发布前与本人确认。",
+            "从照片猜测。",
+            "立即发布。"
+          ],
+          "answer": 1,
+          "explanation": "第六段给出条件与对应行动。",
+          "tag": "listeningChoice"
+        }
+      ]
+    },
+    "sent": {
+      "text": "The records that each team kept revealed contributions which the photograph did not show.",
+      "main": "The records revealed contributions.",
+      "mainZh": "记录揭示了贡献。",
+      "translation": "各组保留的记录揭示了照片未展示的贡献。",
+      "core": [
+        "records",
+        "revealed",
+        "contributions"
+      ],
+      "keywords": [
+        "记录",
+        "揭示",
+        "贡献"
+      ],
+      "structure": "that从句修饰records；which从句修饰contributions；主句谓语revealed。",
+      "grammar": [
+        "that从句修饰records；which从句修饰contributions；主句谓语revealed。"
+      ],
+      "examTip": "周末210分钟，沿用七模块45、35、20、30、25、40、15分钟。接续2023年12月第一套查漏，在听力模块内处理尚未弄懂的转折或指代，在阅读模块内各选一道匹配题和仔细阅读题重新找证据，在主干翻译模块修订原卷表达中的2处问题；均保留首次答案，不叠加整卷。来源：https://eol.nju.edu.cn/cet4/papers/202312-1.html 。没有实际记录就完成今天独立的原创练习，不推定已完成原卷。复盘结束写明下一次模考最要防止的一种错误。",
+      "level": "四级长难句",
+      "topic": "模考查漏：看见结果背后的工作"
+    },
+    "trans": [
+      {
+        "source": "不太显眼的工作也值得被准确地认可。",
+        "answer": "Less visible work also deserves accurate recognition.",
+        "alternative": "Work that is less visible also deserves to be recognised accurately.",
+        "acceptedAnswers": [
+          "Less visible work also deserves accurate recognition.",
+          "Work that is less visible also deserves to be recognised accurately."
+        ],
+        "keywords": [
+          "less",
+          "visible",
+          "work",
+          "deserves"
+        ],
+        "grammar": "work不可数，主句谓语用deserves。",
+        "chunks": [
+          "less visible work",
+          "accurate recognition"
+        ],
+        "level": "四级翻译",
+        "topic": "模考查漏：看见结果背后的工作"
+      },
+      {
+        "source": "我们应先核实姓名，再发布感谢名单。",
+        "answer": "We should check the names before publishing the thank-you list.",
+        "alternative": "We should confirm the names before we publish the list of thanks.",
+        "acceptedAnswers": [
+          "We should check the names before publishing the thank-you list.",
+          "We should confirm the names before we publish the list of thanks."
+        ],
+        "keywords": [
+          "names",
+          "before",
+          "list"
+        ],
+        "grammar": "before后可接动名词或完整从句。",
+        "chunks": [
+          "check the names",
+          "publishing the thank-you list"
+        ],
+        "level": "四级翻译",
+        "topic": "模考查漏：看见结果背后的工作"
+      }
+    ],
+    "examPractice": {
+      "kind": "review",
+      "sourceUrl": "https://eol.nju.edu.cn/cet4/papers/202312-1.html",
+      "sourceVerifiedOn": "2026-12-03",
+      "note": "Public source page checked; 202312-1 original MP3 returned HTTP 200 audio/mpeg, Content-Length 24187048. Local core questions are original supplementary exercises."
+    }
   }
 }

@@ -2637,5 +2637,125 @@
       "text": "Clear records will help us avoid paying for the same work twice.",
       "zh": "清楚的记录将帮助我们避免为同样的工作付两次钱。"
     }
+  ],
+  "2026-12-03": [
+    {
+      "text": "Please revise the heading before we share the study room report.",
+      "zh": "分享自习室报告前，请修改标题。"
+    },
+    {
+      "text": "The replies describe eighty users, not every student at the university.",
+      "zh": "这些答复描述八十名使用者，并非学校的每个学生。"
+    },
+    {
+      "text": "Keep the original figures and explain where the questionnaire was placed.",
+      "zh": "保留原数字，并解释问卷放在哪里。"
+    },
+    {
+      "text": "We will invite students who did not visit the room to respond.",
+      "zh": "我们将邀请没有到过房间的学生答复。"
+    },
+    {
+      "text": "Ask about travel, working hours, and other reasons for staying away.",
+      "zh": "询问交通、工作时间及其他未到场原因。"
+    },
+    {
+      "text": "The study area will remain open during this follow-up survey.",
+      "zh": "补充调查期间，自习区将保持开放。"
+    },
+    {
+      "text": "Please send the revised report on Friday, after checking its wording.",
+      "zh": "检查措辞后，请于周五发出修改后的报告。"
+    }
+  ],
+  "2026-12-04": [
+    {
+      "text": "Please check the serving sizes before comparing the two cereal labels.",
+      "zh": "比较两盒麦片标签前，请检查份量。"
+    },
+    {
+      "text": "One figure refers to thirty grams, while the other refers to fifty.",
+      "zh": "一个数字对应三十克，另一个对应五十克。"
+    },
+    {
+      "text": "Use the same quantity for both calculations and show your method.",
+      "zh": "两次计算使用相同数量，并展示方法。"
+    },
+    {
+      "text": "Do not round the figures until the final step.",
+      "zh": "最后一步之前不要四舍五入。"
+    },
+    {
+      "text": "Our display should explain the comparison, not recommend a single breakfast.",
+      "zh": "展示应该解释比较，而不是推荐唯一早餐。"
+    },
+    {
+      "text": "Keep the original labels beside the corrected figures for reference.",
+      "zh": "保留原标签在修正数字旁，供参考。"
+    },
+    {
+      "text": "We will review the display together before the shop opens tomorrow.",
+      "zh": "明天商店开门前，我们将一起检查展示。"
+    }
+  ],
+  "2026-12-05": [
+    {
+      "text": "The bowl on the table is a modern teaching copy.",
+      "zh": "桌上的碗是现代教学复制品。"
+    },
+    {
+      "text": "Visitors may hold it with both hands while standing beside the table.",
+      "zh": "访客站在桌旁时可以双手拿起它。"
+    },
+    {
+      "text": "Its size matches the original, but the material is different.",
+      "zh": "它的尺寸与原物一致，但材料不同。"
+    },
+    {
+      "text": "Please mention that difference before inviting anyone to touch it.",
+      "zh": "邀请别人触摸前，请先说明这一差别。"
+    },
+    {
+      "text": "The ancient bowl must remain inside the glass case.",
+      "zh": "古碗必须留在玻璃展柜内。"
+    },
+    {
+      "text": "If a visitor asks about the original texture, explain the model's limit.",
+      "zh": "若访客询问原物质地，请解释模型的局限。"
+    },
+    {
+      "text": "Record repeated questions so we can improve the label next week.",
+      "zh": "记录反复出现的问题，以便下周改进标签。"
+    }
+  ],
+  "2026-12-06": [
+    {
+      "text": "Before posting the thank-you message, please check each team's preparation notes.",
+      "zh": "发布感谢信前，请检查各组准备记录。"
+    },
+    {
+      "text": "The photograph does not show everyone who helped with the event.",
+      "zh": "照片没有展示每一位帮助活动的人。"
+    },
+    {
+      "text": "Include the people who translated instructions and arranged transport.",
+      "zh": "把翻译说明和安排交通的人员包括进来。"
+    },
+    {
+      "text": "Ask the cleaning team to confirm its list as well.",
+      "zh": "也请清洁组确认自己的名单。"
+    },
+    {
+      "text": "We are describing contributions, not ranking people by their public visibility.",
+      "zh": "我们在描述贡献，而不是按公开露面程度给人排名。"
+    },
+    {
+      "text": "If a name is uncertain, check with that person before publishing it.",
+      "zh": "如果名字不确定，发布前先与本人核实。"
+    },
+    {
+      "text": "Save the corrected list for planning our next event.",
+      "zh": "保存更正名单，供计划下次活动使用。"
+    }
   ]
 }
