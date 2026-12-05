@@ -6992,5 +6992,153 @@
     "speakingPrompt": "In 30–60 seconds, compare the narrator’s situation with that of rented cab horses.",
     "speakingPromptZh": "用30—60秒比较叙述者与被出租马匹的处境。",
     "sourceExcerptSha256": "5aad418f40212ed4b68ecc0aa965189ec122b872e13eb3718e65de9690d76238"
+  },
+  {
+    "date": "2026-12-07",
+    "title": "Two Drivers on the Same Street",
+    "titleZh": "同一条街上的两位车夫",
+    "author": "Anna Sewell",
+    "work": "Black Beauty",
+    "chapter": "Part III, Chapter 41 — The Butcher",
+    "sourceUrl": "https://www.gutenberg.org/files/271/271-h/271-h.htm",
+    "sourceType": "public-domain excerpt",
+    "sourceVerifiedOn": "2026-12-05",
+    "rightsNote": "英文为公版名著连续原文。中文翻译、题目、解析及听说任务为配套内容。",
+    "sourceNote": "本次于 2026-12-05 对照 Project Gutenberg 第 271 号电子书核验了这一连续节选。中文翻译、理解题和听说任务为配套内容。",
+    "category": "公版名著原文",
+    "text": "There was a young coster-boy who came up our street with greens and potatoes; he had an old pony, not very handsome, but the cheerfullest and pluckiest little thing I ever saw, and to see how fond those two were of each other was a treat. The pony followed his master like a dog, and when he got into his cart would trot off without a whip or a word, and rattle down the street as merrily as if he had come out of the queen's stables. Jerry liked the boy, and called him “Prince Charlie”, for he said he would make a king of drivers some day. There was an old man, too, who used to come up our street with a little coal cart; he wore a coal-heaver's hat, and looked rough and black. He and his old horse used to plod together along the street, like two good partners who understood each other; the horse would stop of his own accord at the doors where they took coal of him; he used to keep one ear bent toward his master. The old man's cry could be heard up the street long before he came near.",
+    "textZh": "有个卖菜的小伙子，常拉着青菜和土豆来到我们街上。他有一匹老矮马，长得算不上漂亮，却是我见过的最开朗、最有胆气的小家伙。眼看他俩那么亲热，真让人高兴。小马像狗一样跟着主人。等他上了车，不用扬鞭，也不用开口，小马便会小跑起来，拉着车一路哒哒作响，快活得仿佛刚从女王的马厩出来。杰里很喜欢这个男孩，叫他“查理王子”，因为他说这孩子总有一天会成为车夫中的佼佼者。\n\n还有一位老人，常赶着小煤车来我们这条街。他戴着装卸煤炭的工人常戴的帽子，一副粗犷模样，浑身沾黑。他和自己的老马常一起在街上慢慢走，像是两个彼此相知的好搭档。每到向老人买煤的人家门前，那匹马便会自己停下，它总把一只耳朵转向主人。老人还离得很远，整条街便听得见他的吆喝声。",
+    "keyPhrases": [
+      {
+        "en": "like a dog",
+        "zh": "像狗一样（紧跟主人）"
+      },
+      {
+        "en": "of his own accord",
+        "zh": "出于自己的意愿；自发地"
+      },
+      {
+        "en": "long before",
+        "zh": "早在……之前"
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "What happens when the young seller gets into his cart?",
+        "promptZh": "年轻菜贩一上车，小马会怎么做？",
+        "options": [
+          "It stops beside the coal cart.",
+          "It starts trotting without a command.",
+          "It follows a dog to the stables.",
+          "It waits for Jerry to lead it."
+        ],
+        "optionsZh": [
+          "它停在煤车旁。",
+          "它不用等口令便小跑起来。",
+          "它跟着一条狗去马厩。",
+          "它等杰里来牵。"
+        ],
+        "answer": 1,
+        "explanation": "without a whip or a word 说明小马看到主人的动作就出发了。",
+        "tag": "extensive"
+      },
+      {
+        "prompt": "How does the coal horse show that it knows its route?",
+        "promptZh": "运煤的老马如何表现出它熟悉路线？",
+        "options": [
+          "It walks behind the young seller.",
+          "It turns back whenever it hears a cry.",
+          "It stops by itself at customers’ doors.",
+          "It goes straight to the queen’s stables."
+        ],
+        "optionsZh": [
+          "它走在卖菜男孩的后面。",
+          "一听见喊声它就掉头。",
+          "它到了买煤的人家门前会自己停下。",
+          "它径直走向女王的马厩。"
+        ],
+        "answer": 2,
+        "explanation": "the horse would stop of his own accord 说明它认得要送煤的人家。",
+        "tag": "extensive"
+      }
+    ],
+    "listeningTip": "先盲听抓住叙述者的态度，再带文查词。选三组短句做影子跟读，最后合上原文复述。可调速、暂停、继续或停止合成朗读。",
+    "speakingPrompt": "In 30–60 seconds, tell how each horse knows what to do. Give one detail about each driver and horse.",
+    "speakingPromptZh": "用30—60秒说说两匹马怎样知道该做什么，分别用一个细节描述它们与车夫的配合。",
+    "sourceExcerptSha256": "938a7f5c802a3e3ca0f29fbc995d260801567260c5fd7358abd59c5b01c14d17"
+  },
+  {
+    "date": "2026-12-08",
+    "title": "A Cab and a Vote",
+    "titleZh": "马车与选票",
+    "author": "Anna Sewell",
+    "work": "Black Beauty",
+    "chapter": "Part III, Chapter 42 — The Election",
+    "sourceUrl": "https://www.gutenberg.org/files/271/271-h/271-h.htm",
+    "sourceType": "public-domain excerpt",
+    "sourceVerifiedOn": "2026-12-05",
+    "rightsNote": "英文为公版名著连续原文。中文翻译、题目、解析及听说任务为配套内容。",
+    "sourceNote": "本次于 2026-12-05 对照 Project Gutenberg 第 271 号电子书核验了这一连续节选。中文翻译、理解题和听说任务为配套内容。",
+    "category": "公版名著原文",
+    "text": "As we came into the yard one afternoon Polly came out. “Jerry! I've had Mr. B—— here asking about your vote, and he wants to hire your cab for the election; he will call for an answer.” “Well, Polly, you may say that my cab will be otherwise engaged. I should not like to have it pasted over with their great bills, and as to making Jack and Captain race about to the public-houses to bring up half-drunken voters, why, I think 'twould be an insult to the horses. No, I shan't do it.” “I suppose you'll vote for the gentleman? He said he was of your politics.” “So he is in some things, but I shall not vote for him, Polly; you know what his trade is?” “Yes.” “Well, a man who gets rich by that trade may be all very well in some ways, but he is blind as to what workingmen want; I could not in my conscience send him up to make the laws. I dare say they'll be angry, but every man must do what he thinks to be the best for his country.”",
+    "textZh": "一天下午，我们刚进院子，波莉就迎了出来。“杰里！B先生刚才来问你打算把票投给谁，他还想在选举时租你的马车。他会再来听你的答复。”\n\n“嗯，波莉，你可以说我的马车那天另有安排。我可不想让他们用大张招贴把车糊得满满的。至于让杰克和上尉四处奔跑，到各家酒馆去接那些半醉的选民，我觉得那简直是对两匹马的侮辱。我不接这趟活儿。”\n\n“我想你会给这位先生投票吧？他说他的政治主张跟你一样。”\n\n“有些事上是一致的。不过，波莉，我不会给他投票。你知道他是做什么生意的吧？”\n\n“知道。”\n\n“嗯，靠那门生意发财的人，在有些方面也许挺好，可他看不见劳动者需要什么。凭我的良心，我不能选他去制定法律。我猜他们会生气，可每个人都应当做自己认为对国家最好的事。”",
+    "keyPhrases": [
+      {
+        "en": "call for an answer",
+        "zh": "再来听答复"
+      },
+      {
+        "en": "vote for",
+        "zh": "投票支持"
+      },
+      {
+        "en": "make the laws",
+        "zh": "制定法律"
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "What does Mr. B want to hire?",
+        "promptZh": "B先生希望租用什么？",
+        "options": [
+          "A public house for his voters.",
+          "A yard where his horses can rest.",
+          "Jerry's cab for the election.",
+          "A room for a meeting with Polly."
+        ],
+        "optionsZh": [
+          "一家供选民使用的酒馆。",
+          "一个让他的马休息的院子。",
+          "杰里的马车，选举时使用。",
+          "一间与波莉开会的房间。"
+        ],
+        "answer": 2,
+        "explanation": "波莉开头转述来意，说除打听投票意向外，他还想租马车。",
+        "tag": "extensive"
+      },
+      {
+        "prompt": "Why does Jerry decline to vote for the man?",
+        "promptZh": "杰里为什么决定不把票投给对方？",
+        "options": [
+          "He knows the man has already withdrawn.",
+          "He thinks they disagree about absolutely everything.",
+          "He has agreed to let Polly choose how he votes.",
+          "He doubts the man understands what working people need."
+        ],
+        "optionsZh": [
+          "他知道对方已经退出选举。",
+          "他认为双方在每一件事上都意见相反。",
+          "他已经同意让波莉替他决定投给谁。",
+          "他怀疑对方是否了解劳动者的需要。"
+        ],
+        "answer": 3,
+        "explanation": "杰里承认两人在某些事情上意见一致，随后指出对方忽视劳动者的需要，这影响了他的投票决定。",
+        "tag": "extensive"
+      }
+    ],
+    "listeningTip": "先盲听抓住叙述者的态度，再带文查词。选三组短句做影子跟读，最后合上原文复述。可调速、暂停、继续或停止合成朗读。",
+    "speakingPrompt": "In 30–60 seconds, explain the two decisions Jerry makes. Give his reason for each.",
+    "speakingPromptZh": "用30—60秒说明杰里对租马车和投票分别作了什么决定，并各说出一个理由。",
+    "sourceExcerptSha256": "e8ff5f85845345c21b0cc226c578730af04c41f2d94c06c8866993472af88784"
   }
 ]

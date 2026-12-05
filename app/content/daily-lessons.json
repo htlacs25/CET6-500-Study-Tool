@@ -41229,5 +41229,1054 @@
       "sourceVerifiedOn": "2026-12-03",
       "note": "Public source page checked; 202312-1 original MP3 returned HTTP 200 audio/mpeg, Content-Length 24187048. Local core questions are original supplementary exercises."
     }
+  },
+  "2026-12-07": {
+    "title": "整卷模考三：听清承诺在什么条件下成立",
+    "grammarTip": "周一150分钟。选用2024年12月四级第一套，按顺序完成写作30分钟（快递服务的发展及影响，120—180词）、听力25分钟（1—25题，使用题本页面的配套MP3，首遍连续播放）、阅读40分钟（26—55题）、段落翻译30分钟。用20分钟学习并默写今日40词，5分钟在一道最犹豫的题旁记下决定答案的条件。先做卷，再看解析。若曾做过，标记为复测。题本、音频和答案：https://eol.nju.edu.cn/cet4/papers/202412-1.html 。本日整卷安排替换常规七模块；本站原创专项与公版泛读留作查漏。时间不足可选网页60分钟保底版，保留未答词汇草稿。",
+    "words": [
+      {
+        "word": "guilt",
+        "phonetic": "/ɡɪlt/",
+        "pos": "n.",
+        "meaning": "内疚；罪责",
+        "phrase": "a sense of guilt",
+        "example": "He felt a sense of guilt after blaming his friend.",
+        "exampleZh": "错怪朋友后，他感到内疚。"
+      },
+      {
+        "word": "shame",
+        "phonetic": "/ʃeɪm/",
+        "pos": "n.; v.",
+        "meaning": "羞愧；使羞愧",
+        "phrase": "a wave of shame",
+        "example": "She felt a wave of shame when she saw the damage.",
+        "exampleZh": "看到造成的损害时，她感到一阵羞愧。"
+      },
+      {
+        "word": "ashamed",
+        "phonetic": "/əˈʃeɪmd/",
+        "pos": "adj.",
+        "meaning": "羞愧的；惭愧的",
+        "phrase": "ashamed of his behaviour",
+        "example": "He was ashamed of his behaviour and offered to help.",
+        "exampleZh": "他为自己的行为感到羞愧，并主动提出帮忙。"
+      },
+      {
+        "word": "embarrass",
+        "phonetic": "/ɪmˈbærəs/",
+        "pos": "v.",
+        "meaning": "使尴尬；使窘迫",
+        "phrase": "embarrass its author",
+        "example": "Reading the note aloud might embarrass its author.",
+        "exampleZh": "当众念出那张便条可能让作者感到尴尬。"
+      },
+      {
+        "word": "embarrassment",
+        "phonetic": "/ɪmˈbærəsmənt/",
+        "pos": "n.",
+        "meaning": "尴尬；窘迫",
+        "phrase": "avoid embarrassment",
+        "example": "To avoid embarrassment, the nurse quietly explained the mistake.",
+        "exampleZh": "为免大家尴尬，护士轻声说明了这个差错。"
+      },
+      {
+        "word": "awkward",
+        "phonetic": "/ˈɔːkwəd/",
+        "pos": "adj.",
+        "meaning": "尴尬的；笨拙的；难处理的",
+        "phrase": "an awkward silence",
+        "example": "There was an awkward silence when the music suddenly stopped.",
+        "exampleZh": "音乐突然停止时，场面陷入了尴尬的沉默。"
+      },
+      {
+        "word": "awkwardness",
+        "phonetic": "/ˈɔːkwədnəs/",
+        "pos": "n.",
+        "meaning": "尴尬；笨拙",
+        "phrase": "ease the awkwardness",
+        "example": "A friendly greeting helped ease the awkwardness.",
+        "exampleZh": "一句友好的问候缓解了尴尬。"
+      },
+      {
+        "word": "dignity",
+        "phonetic": "/ˈdɪɡnəti/",
+        "pos": "n.",
+        "meaning": "尊严；庄重",
+        "phrase": "protect her dignity",
+        "example": "Staff offered help in private to protect her dignity.",
+        "exampleZh": "工作人员私下提供帮助，以维护她的尊严。"
+      },
+      {
+        "word": "humble",
+        "phonetic": "/ˈhʌmbəl/",
+        "pos": "adj.; v.",
+        "meaning": "谦逊的；卑微的；使谦卑",
+        "phrase": "remained humble",
+        "example": "She remained humble even after winning the prize.",
+        "exampleZh": "即便获奖后，她依然谦逊。"
+      },
+      {
+        "word": "humility",
+        "phonetic": "/hjuːˈmɪləti/",
+        "pos": "n.",
+        "meaning": "谦逊；谦卑",
+        "phrase": "humility to admit",
+        "example": "It took humility to admit that the younger worker was right.",
+        "exampleZh": "承认那位年轻工人是对的，需要谦逊。"
+      },
+      {
+        "word": "proud",
+        "phonetic": "/praʊd/",
+        "pos": "adj.",
+        "meaning": "自豪的；骄傲的",
+        "phrase": "proud of the team",
+        "example": "The coach was proud of the team for helping an injured runner.",
+        "exampleZh": "教练为队员们帮助受伤的跑步者感到骄傲。"
+      },
+      {
+        "word": "pride",
+        "phonetic": "/praɪd/",
+        "pos": "n.; v.",
+        "meaning": "自豪；自尊；以……自豪",
+        "phrase": "take pride in",
+        "example": "The workers take pride in the care they give each bike.",
+        "exampleZh": "工人们为自己精心照料每辆自行车而自豪。"
+      }
+    ],
+    "additionalWords": [
+      {
+        "word": "modesty",
+        "phonetic": "/ˈmɒdəsti/",
+        "pos": "n.",
+        "meaning": "谦虚；谦逊",
+        "phrase": "with modesty",
+        "example": "She accepted the praise with modesty and thanked her partners.",
+        "exampleZh": "她谦虚地接受了称赞，并感谢了搭档。"
+      },
+      {
+        "word": "arrogant",
+        "phonetic": "/ˈærəɡənt/",
+        "pos": "adj.",
+        "meaning": "傲慢的；自大的",
+        "phrase": "arrogant reply",
+        "example": "His arrogant reply made it hard to continue the discussion.",
+        "exampleZh": "他傲慢的回答让大家很难继续讨论。"
+      },
+      {
+        "word": "arrogance",
+        "phonetic": "/ˈærəɡəns/",
+        "pos": "n.",
+        "meaning": "傲慢；自大",
+        "phrase": "a sign of arrogance",
+        "example": "Ignoring the warning was a sign of arrogance.",
+        "exampleZh": "无视警告是傲慢的表现。"
+      },
+      {
+        "word": "boast",
+        "phonetic": "/bəʊst/",
+        "pos": "v.; n.",
+        "meaning": "吹嘘；夸口",
+        "phrase": "boast about his speed",
+        "example": "He would boast about his speed before every race.",
+        "exampleZh": "每次比赛前他都要吹嘘一番自己的速度。"
+      },
+      {
+        "word": "boastful",
+        "phonetic": "/ˈbəʊstfəl/",
+        "pos": "adj.",
+        "meaning": "爱吹嘘的；自夸的",
+        "phrase": "a boastful claim",
+        "example": "The editor cut a boastful claim that nobody could prove.",
+        "exampleZh": "编辑删掉了一句没人能证实的夸口。"
+      },
+      {
+        "word": "considerate",
+        "phonetic": "/kənˈsɪdərət/",
+        "pos": "adj.",
+        "meaning": "体贴的；考虑周到的",
+        "phrase": "considerate of you",
+        "example": "It was considerate of you to save a seat for her.",
+        "exampleZh": "你为她留了座位，真体贴。"
+      },
+      {
+        "word": "consideration",
+        "phonetic": "/kənˌsɪdəˈreɪʃən/",
+        "pos": "n.",
+        "meaning": "考虑；体谅",
+        "phrase": "consideration for others",
+        "example": "Choosing a quiet place showed consideration for others.",
+        "exampleZh": "选择安静的地方体现了对他人的体谅。"
+      },
+      {
+        "word": "thoughtful",
+        "phonetic": "/ˈθɔːtfəl/",
+        "pos": "adj.",
+        "meaning": "体贴的；深思熟虑的",
+        "phrase": "a thoughtful gesture",
+        "example": "Leaving a dry towel by the door was a thoughtful gesture.",
+        "exampleZh": "在门旁放一条干毛巾是个体贴的举动。"
+      },
+      {
+        "word": "thoughtless",
+        "phonetic": "/ˈθɔːtləs/",
+        "pos": "adj.",
+        "meaning": "欠考虑的；不体贴的",
+        "phrase": "thoughtless remark",
+        "example": "A thoughtless remark upset the visitor.",
+        "exampleZh": "一句欠考虑的话让这位访客很难受。"
+      },
+      {
+        "word": "selfish",
+        "phonetic": "/ˈselfɪʃ/",
+        "pos": "adj.",
+        "meaning": "自私的",
+        "phrase": "a selfish act",
+        "example": "Taking the last two seats for his bags was a selfish act.",
+        "exampleZh": "把最后两个座位都用来放自己的包，是一种自私的行为。"
+      }
+    ],
+    "grammar": [
+      {
+        "prompt": "The message that lists the shelf number ___ your parcel is ready.",
+        "promptZh": "列有货架编号的消息说明你的包裹已可领取。",
+        "options": [
+          "to mean",
+          "means",
+          "mean",
+          "meaning"
+        ],
+        "optionsZh": [
+          "表示（不定式）",
+          "表示（一般现在时单数）",
+          "表示（原形）",
+          "表示（分词）"
+        ],
+        "answer": 1,
+        "explanation": "that lists the shelf number 修饰 message，主句仍需谓语；单数主语用 means。",
+        "tag": "grammar"
+      },
+      {
+        "prompt": "The boxes are inside, but the desk ___ ready to open yet.",
+        "promptZh": "箱子已经运到，但服务台还没准备好开放。",
+        "options": [
+          "has not",
+          "not being",
+          "is not",
+          "does not"
+        ],
+        "optionsZh": [
+          "完成时助动词否定",
+          "分词的否定式",
+          "还没有处于该状态",
+          "助动词否定"
+        ],
+        "answer": 2,
+        "explanation": "ready 是形容词，desk 为单数，填 is not 构成主系表结构。",
+        "tag": "grammar"
+      },
+      {
+        "prompt": "I check the notice ___ before I leave for class.",
+        "promptZh": "我每天出发去上课前查看通知。",
+        "options": [
+          "everyday",
+          "all days of",
+          "daily life",
+          "every day"
+        ],
+        "optionsZh": [
+          "日常的",
+          "所有……的日子",
+          "日常生活",
+          "每天"
+        ],
+        "answer": 3,
+        "explanation": "修饰 check 并回答频率，用时间短语 every day。",
+        "tag": "grammar"
+      },
+      {
+        "prompt": "If a second message ___, you can collect the parcel.",
+        "promptZh": "如果收到第二条消息，就可以取件。",
+        "options": [
+          "arrives",
+          "arriving",
+          "to arrive",
+          "arrive"
+        ],
+        "optionsZh": [
+          "到达（单数）",
+          "到达（分词）",
+          "到达（不定式）",
+          "到达（原形）"
+        ],
+        "answer": 0,
+        "explanation": "if 条件从句中用一般现在时，message 为单数。",
+        "tag": "grammar"
+      },
+      {
+        "prompt": "The student asked ___ the code had already been sent.",
+        "promptZh": "学生问取件码是否已经发出。",
+        "options": [
+          "whose",
+          "whether",
+          "which",
+          "what"
+        ],
+        "optionsZh": [
+          "谁的",
+          "是否",
+          "哪个",
+          "什么"
+        ],
+        "answer": 1,
+        "explanation": "从句 the code had already been sent 成分齐全；问的是事情是否发生。",
+        "tag": "grammar"
+      },
+      {
+        "prompt": "Read the first line before ___ to the office.",
+        "promptZh": "去快递站之前先看第一行。",
+        "options": [
+          "to walk",
+          "walk",
+          "walking",
+          "walked"
+        ],
+        "optionsZh": [
+          "步行（不定式）",
+          "步行（原形）",
+          "步行（动名词）",
+          "步行（过去式）"
+        ],
+        "answer": 2,
+        "explanation": "这里 before 是介词，后接动名词。",
+        "tag": "grammar"
+      }
+    ],
+    "reading": {
+      "title": "Does a Receipt Reserve a Parcel?",
+      "titleZh": "拿到凭条就能取到包裹吗？",
+      "level": "四级原创限时阅读",
+      "topic": "整卷模考三：听清承诺在什么条件下成立",
+      "passage": "A student ordered a desk lamp for her room. At noon, her phone showed a receipt from the campus delivery office. She walked there between two classes, but the clerk could not find the lamp. The receipt recorded the arrival of a van. It told her nothing about whether her particular box had reached a shelf.\n\nThe office used to send the same short message for both events. That saved a little time for the staff, but students sometimes made two trips. To solve the problem, the clerk proposed sending a second message only after a worker had scanned the box on its shelf. The second message would include a collection code and the number of the shelf.\n\nDuring a trial, fewer students came too early. Yet some still waited longer than before: they kept checking their phones even after the code appeared because both messages began with the same words. The office kept the two notices but changed the opening line of each. A student could then tell at a glance whether to start walking or carry on with the day.",
+      "passageZh": "一名学生为宿舍买了一盏台灯。中午，手机显示她收到校园快递站的凭条。她在两节课之间走过去，工作人员却找不到那盏灯。凭条记下的是一辆货车到站，并没有说明她的那个箱子是否已经上架。\n\n快递站过去对这两件事发同一条简短通知。员工省了一点时间，学生却有时得跑两趟。工作人员提议，等有人把箱子放上货架并扫码，再发第二条消息。消息里会写明取件码和货架编号。\n\n试行期间，过早到站的人减少了。不过有些人比以前等得还久。两条消息开头相同，取件码已经到了，他们却还在刷手机。于是快递站保留两次通知，分别改写了首句。学生一眼就能判断是该动身，还是该继续做自己的事。",
+      "questions": [
+        {
+          "prompt": "Why did the student visit the office at noon?",
+          "promptZh": "学生中午为什么去快递站？",
+          "options": [
+            "She wanted to change her order before it arrived.",
+            "She understood the receipt as a signal to collect her order.",
+            "The clerk asked her to help unload a van.",
+            "She had received a shelf number from a friend."
+          ],
+          "optionsZh": [
+            "她想在到货前更改订单。",
+            "她以为凭条表示可以取件。",
+            "工作人员请她帮忙卸车。",
+            "朋友发给了她货架编号。"
+          ],
+          "answer": 1,
+          "explanation": "她在收到凭条后就走去取灯，此时凭条只记录了货车到站。",
+          "tag": "reading"
+        },
+        {
+          "prompt": "What triggered the proposed second message?",
+          "promptZh": "在提议的流程中，什么动作会触发第二条消息？",
+          "options": [
+            "A student paid for an order.",
+            "A clerk sent the first receipt.",
+            "A worker scanned the individual box on the shelf.",
+            "A van entered the campus."
+          ],
+          "optionsZh": [
+            "学生支付订单。",
+            "工作人员发出第一张凭条。",
+            "员工扫描货架上的具体包裹。",
+            "货车进入校园。"
+          ],
+          "answer": 2,
+          "explanation": "only after 限定触发时点，箱子已经上架并被扫码。",
+          "tag": "reading"
+        },
+        {
+          "prompt": "Why did some students still wait too long?",
+          "promptZh": "为什么有些学生仍然等了过久？",
+          "options": [
+            "The office had removed the option to collect a parcel in person.",
+            "Every shelf had been given the same number.",
+            "The trial stopped staff from scanning the boxes.",
+            "The two notices were hard to distinguish from their opening words."
+          ],
+          "optionsZh": [
+            "快递站取消了本人取件。",
+            "所有货架都使用同一编号。",
+            "试行安排使员工无法扫码。",
+            "两条通知的开头难以区分。"
+          ],
+          "answer": 3,
+          "explanation": "第三段指出取件码已出现，但两条短信开头相同，有人继续等。",
+          "tag": "reading"
+        },
+        {
+          "prompt": "What did the office finally change?",
+          "promptZh": "快递站最后改了什么？",
+          "options": [
+            "The first line of each notice.",
+            "The number of daily deliveries.",
+            "The shelf where every lamp was stored.",
+            "The number of messages sent about each order."
+          ],
+          "optionsZh": [
+            "两种通知各自的首句。",
+            "每天送货的次数。",
+            "所有台灯存放的货架。",
+            "关于每个订单发送的消息数量。"
+          ],
+          "answer": 0,
+          "explanation": "kept the two notices 表明通知次数维持两次，改动针对开头的措辞。",
+          "tag": "reading"
+        }
+      ]
+    },
+    "listening": {
+      "title": "Listen for the Second Message",
+      "level": "四级原创短篇 · 浏览器合成朗读",
+      "topic": "整卷模考三：听清承诺在什么条件下成立",
+      "passage": "This is a message for students waiting for a parcel today. Our first notice means that the delivery van has arrived. We still need to sort the boxes and scan them. Please wait for the message that includes your collection code. That message also tells you which shelf to visit. If it arrives during class, you can come afterwards. The desk will stay open until seven this evening.",
+      "passageZh": "这是给今天等包裹的同学的一则通知。第一条通知表示送货车已经到站。我们还要分拣箱子并扫码。请等到收到含有取件码的消息。那条消息还会告诉你去哪个货架。如果上课时收到消息，可以下课再来。服务台今晚七点才关门。",
+      "questions": [
+        {
+          "prompt": "Which message tells a student the parcel is ready?",
+          "promptZh": "哪条消息表示包裹已经可以领取？",
+          "options": [
+            "The one announcing today's classes.",
+            "The one with a collection code.",
+            "The one reporting the van's arrival.",
+            "The one confirming payment."
+          ],
+          "optionsZh": [
+            "通知今天课程的那条。",
+            "带取件码的那条。",
+            "通知货车到站的那条。",
+            "确认付款的那条。"
+          ],
+          "answer": 1,
+          "explanation": "第三和第四句说明还要分拣扫码，取件要等含代码的消息。",
+          "tag": "listeningChoice"
+        },
+        {
+          "prompt": "What may a student do if the code comes during class?",
+          "promptZh": "如果上课时收到取件码，学生可以怎么做？",
+          "options": [
+            "Request another code from the teacher.",
+            "Wait until the van returns tomorrow.",
+            "Collect the parcel after class before the desk closes.",
+            "Leave immediately to keep the code valid."
+          ],
+          "optionsZh": [
+            "向老师申请另一组取件码。",
+            "等货车明天再来。",
+            "下课后在服务台关门前领取。",
+            "马上离开教室以保持取件码有效。"
+          ],
+          "answer": 2,
+          "explanation": "afterwards 承接 during class，末句补充关门时间是晚上七点。",
+          "tag": "listeningChoice"
+        }
+      ]
+    },
+    "sent": {
+      "text": "The message that the clerk sends after scanning the box tells the student where to collect it.",
+      "main": "The message tells the student where to collect it.",
+      "mainZh": "消息告诉学生去哪里取件。",
+      "translation": "工作人员扫描箱子后发送的消息告诉学生去哪里取件。",
+      "core": [
+        "message",
+        "tells",
+        "student",
+        "where"
+      ],
+      "keywords": [
+        "消息",
+        "告诉",
+        "学生",
+        "哪里"
+      ],
+      "structure": "that the clerk sends after scanning the box 修饰 message，其中 sends 是从句谓语。主句谓语是 tells，where to collect it 交代所告知的内容。",
+      "grammar": [
+        "that the clerk sends after scanning the box 修饰 message，其中 sends 是从句谓语。主句谓语是 tells，where to collect it 交代所告知的内容。"
+      ],
+      "examTip": "周一150分钟。选用2024年12月四级第一套，按顺序完成写作30分钟（快递服务的发展及影响，120—180词）、听力25分钟（1—25题，使用题本页面的配套MP3，首遍连续播放）、阅读40分钟（26—55题）、段落翻译30分钟。用20分钟学习并默写今日40词，5分钟在一道最犹豫的题旁记下决定答案的条件。先做卷，再看解析。若曾做过，标记为复测。题本、音频和答案：https://eol.nju.edu.cn/cet4/papers/202412-1.html 。本日整卷安排替换常规七模块；本站原创专项与公版泛读留作查漏。时间不足可选网页60分钟保底版，保留未答词汇草稿。",
+      "level": "四级长难句",
+      "topic": "整卷模考三：听清承诺在什么条件下成立"
+    },
+    "trans": [
+      {
+        "source": "送货车已经到了，但你的包裹可能还没准备好。",
+        "answer": "The delivery van has arrived, but your parcel may not be ready yet.",
+        "alternative": "The van has already arrived, but your package might not be ready yet.",
+        "acceptedAnswers": [
+          "The delivery van has arrived, but your parcel may not be ready yet.",
+          "The van has already arrived, but your package might not be ready yet."
+        ],
+        "keywords": [
+          "van",
+          "arrived",
+          "ready"
+        ],
+        "grammar": "表达“可能还没准备好”用 may not be ready yet，形容词 ready 前保留 be。",
+        "chunks": [
+          "the delivery van",
+          "has arrived",
+          "may not be ready yet"
+        ],
+        "level": "四级翻译",
+        "topic": "整卷模考三：听清承诺在什么条件下成立"
+      },
+      {
+        "source": "给学生发取件码的人每天都要核对货架编号。",
+        "answer": "The person who sends students their collection codes checks the shelf numbers every day.",
+        "alternative": "The person who sends collection codes to students checks the shelf numbers each day.",
+        "acceptedAnswers": [
+          "The person who sends students their collection codes checks the shelf numbers every day.",
+          "The person who sends collection codes to students checks the shelf numbers each day."
+        ],
+        "keywords": [
+          "person",
+          "codes",
+          "checks",
+          "shelf"
+        ],
+        "grammar": "who sends 引出定语从句；主句仍需单数谓语 checks。每天可用 every day 或 each day。",
+        "chunks": [
+          "the person who sends",
+          "checks the shelf numbers",
+          "every day"
+        ],
+        "level": "四级翻译",
+        "topic": "整卷模考三：听清承诺在什么条件下成立"
+      }
+    ]
+  },
+  "2026-12-08": {
+    "title": "模考查漏：读出规则里的条件和例外",
+    "grammarTip": "工作日150分钟。词汇35分钟完成40词学习与默写。语法15分钟做6题。核心听力25分钟，盲听做2题、分段听写、跟读与脱稿复述；若12月7日整卷有听错条件的一题，用最后3分钟回听原录音。核心阅读20分钟，前9分钟限时完成4题，余时圈条件词并复查原卷一道错题的证据。主干与翻译15分钟，分析1句，译2句，在昨日作文或翻译中检查一个主句谓语。泛读听说30分钟，完成2题并用30—60秒复述。复盘10分钟写下一个改变答案的条件和下次检查它的动作。原卷记录缺失时，用当天材料举例；可选60分钟保底版。",
+    "words": [
+      {
+        "word": "selfless",
+        "phonetic": "/ˈselfləs/",
+        "pos": "adj.",
+        "meaning": "无私的",
+        "phrase": "a selfless act",
+        "example": "Sharing her last meal was a selfless act.",
+        "exampleZh": "把最后一顿饭分给别人是无私的举动。"
+      },
+      {
+        "word": "greed",
+        "phonetic": "/ɡriːd/",
+        "pos": "n.",
+        "meaning": "贪婪；贪欲",
+        "phrase": "greed for money",
+        "example": "The story shows how greed for money divides two friends.",
+        "exampleZh": "这个故事描写了对金钱的贪欲如何使两个朋友反目。"
+      },
+      {
+        "word": "greedy",
+        "phonetic": "/ˈɡriːdi/",
+        "pos": "adj.",
+        "meaning": "贪婪的；贪吃的",
+        "phrase": "greedy for power",
+        "example": "He admitted that he had been greedy for power.",
+        "exampleZh": "他承认自己曾贪恋权力。"
+      },
+      {
+        "word": "sincerity",
+        "phonetic": "/sɪnˈserəti/",
+        "pos": "n.",
+        "meaning": "真诚；诚意",
+        "phrase": "with real sincerity",
+        "example": "She thanked the volunteers with real sincerity.",
+        "exampleZh": "她真诚地感谢了志愿者们。"
+      },
+      {
+        "word": "loyalty",
+        "phonetic": "/ˈlɔɪəlti/",
+        "pos": "n.",
+        "meaning": "忠诚；忠心",
+        "phrase": "loyalty to the team",
+        "example": "Her loyalty to the team lasted through a difficult season.",
+        "exampleZh": "整个艰难的赛季，她都对球队忠心耿耿。"
+      },
+      {
+        "word": "loyal",
+        "phonetic": "/ˈlɔɪəl/",
+        "pos": "adj.",
+        "meaning": "忠诚的；忠实的",
+        "phrase": "remained loyal to",
+        "example": "He remained loyal to the club after it lost its ground.",
+        "exampleZh": "俱乐部失去场地后，他依然对它忠心耿耿。"
+      },
+      {
+        "word": "devotion",
+        "phonetic": "/dɪˈvəʊʃən/",
+        "pos": "n.",
+        "meaning": "关爱；奉献；专心",
+        "phrase": "devotion to her family",
+        "example": "The letter describes her devotion to her family.",
+        "exampleZh": "信中写到了她对家庭的付出。"
+      },
+      {
+        "word": "devoted",
+        "phonetic": "/dɪˈvəʊtɪd/",
+        "pos": "adj.",
+        "meaning": "挚爱的；尽心尽力的",
+        "phrase": "a devoted reader",
+        "example": "He is a devoted reader of the village paper.",
+        "exampleZh": "他是村报的忠实读者。"
+      },
+      {
+        "word": "faithful",
+        "phonetic": "/ˈfeɪθfəl/",
+        "pos": "adj.",
+        "meaning": "忠实的；如实的",
+        "phrase": "a faithful picture",
+        "example": "The drawing gives a faithful picture of the old harbour.",
+        "exampleZh": "这幅画如实描绘了老港口的面貌。"
+      },
+      {
+        "word": "faith",
+        "phonetic": "/feɪθ/",
+        "pos": "n.",
+        "meaning": "信任；信心；信仰",
+        "phrase": "faith in the process",
+        "example": "A careful explanation restored her faith in the process.",
+        "exampleZh": "一番细致的解释恢复了她对这一流程的信心。"
+      },
+      {
+        "word": "trust",
+        "phonetic": "/trʌst/",
+        "pos": "n./v.",
+        "meaning": "信任；信赖",
+        "phrase": "earn someone's trust",
+        "example": "It takes time to earn someone's trust.",
+        "exampleZh": "赢得一个人的信任需要时间。"
+      },
+      {
+        "word": "wisdom",
+        "phonetic": "/ˈwɪzdəm/",
+        "pos": "n.",
+        "meaning": "智慧；明智",
+        "phrase": "the wisdom of",
+        "example": "She questioned the wisdom of moving the desk outdoors in winter.",
+        "exampleZh": "她怀疑冬天把服务台搬到室外的做法是否明智。"
+      }
+    ],
+    "additionalWords": [
+      {
+        "word": "wise",
+        "phonetic": "/waɪz/",
+        "pos": "adj.",
+        "meaning": "明智的；有智慧的",
+        "phrase": "a wise decision",
+        "example": "It was a wise decision to ask who would use the room.",
+        "exampleZh": "先问清谁会使用这个房间，是个明智的决定。"
+      },
+      {
+        "word": "foolish",
+        "phonetic": "/ˈfuːlɪʃ/",
+        "pos": "adj.",
+        "meaning": "愚蠢的；欠考虑的",
+        "phrase": "foolish about",
+        "example": "I felt foolish about leaving the map at home.",
+        "exampleZh": "我把地图落在家里，觉得自己很傻。"
+      },
+      {
+        "word": "silly",
+        "phonetic": "/ˈsɪli/",
+        "pos": "adj.",
+        "meaning": "傻的；可笑的",
+        "phrase": "a silly mistake",
+        "example": "We laughed at a silly mistake in our first rehearsal.",
+        "exampleZh": "我们因第一次排练中一个可笑的失误而笑起来。"
+      },
+      {
+        "word": "clever",
+        "phonetic": "/ˈklevə/",
+        "pos": "adj.",
+        "meaning": "聪明的；巧妙的",
+        "phrase": "a clever solution",
+        "example": "A folding door was a clever solution for the narrow hall.",
+        "exampleZh": "对于狭窄的过道，折叠门是个巧妙的解决办法。"
+      },
+      {
+        "word": "wit",
+        "phonetic": "/wɪt/",
+        "pos": "n.",
+        "meaning": "机智；风趣",
+        "phrase": "quick wit",
+        "example": "His quick wit made the nervous audience relax.",
+        "exampleZh": "他敏捷的机智让紧张的观众放松了下来。"
+      },
+      {
+        "word": "witty",
+        "phonetic": "/ˈwɪti/",
+        "pos": "adj.",
+        "meaning": "机智风趣的",
+        "phrase": "a witty remark",
+        "example": "She ended the interview with a witty remark about the rain.",
+        "exampleZh": "她用一句关于这场雨的俏皮话结束了访谈。"
+      },
+      {
+        "word": "polite",
+        "phonetic": "/pəˈlaɪt/",
+        "pos": "adj.",
+        "meaning": "有礼貌的；客气的",
+        "phrase": "polite request",
+        "example": "A polite request helped us settle the matter quietly.",
+        "exampleZh": "一句客气的请求帮助我们平静地解决了这件事。"
+      },
+      {
+        "word": "politeness",
+        "phonetic": "/pəˈlaɪtnəs/",
+        "pos": "n.",
+        "meaning": "礼貌；客气",
+        "phrase": "out of politeness",
+        "example": "He stayed out of politeness until everyone had finished speaking.",
+        "exampleZh": "出于礼貌，他一直留到大家都说完。"
+      },
+      {
+        "word": "courtesy",
+        "phonetic": "/ˈkɜːtəsi/",
+        "pos": "n.",
+        "meaning": "礼貌；礼节",
+        "phrase": "a matter of courtesy",
+        "example": "Answering the invitation is a matter of courtesy.",
+        "exampleZh": "回复邀请是礼节问题。"
+      },
+      {
+        "word": "courteous",
+        "phonetic": "/ˈkɜːtiəs/",
+        "pos": "adj.",
+        "meaning": "有礼貌的；谦恭的",
+        "phrase": "courteous to visitors",
+        "example": "Please be courteous to visitors even when the desk is busy.",
+        "exampleZh": "即使服务台很忙，也请有礼貌地对待来访者。"
+      }
+    ],
+    "grammar": [
+      {
+        "prompt": "The visitor who booked the room ___ already at the desk when I arrived.",
+        "promptZh": "我到达时，预约房间的那位来访者已经在服务台了。",
+        "options": [
+          "being",
+          "be",
+          "was",
+          "were"
+        ],
+        "optionsZh": [
+          "现在分词",
+          "原形",
+          "过去式单数",
+          "过去式复数"
+        ],
+        "answer": 2,
+        "explanation": "who booked the room修饰visitor。主句以单数visitor为主语，需要过去式was。",
+        "tag": "grammar"
+      },
+      {
+        "prompt": "Please let us know ___ you can no longer attend.",
+        "promptZh": "如果你不能参加了，请告诉我们。",
+        "options": [
+          "despite",
+          "during",
+          "owing to",
+          "if"
+        ],
+        "optionsZh": [
+          "尽管，介词",
+          "在……期间，介词",
+          "因为，介词短语",
+          "如果"
+        ],
+        "answer": 3,
+        "explanation": "后面是完整的主谓结构，if在这里引出告知的条件。",
+        "tag": "grammar"
+      },
+      {
+        "prompt": "By the time Mei entered, the staff member ___ her name.",
+        "promptZh": "梅进房间时，工作人员已经记下了她的名字。",
+        "options": [
+          "had recorded",
+          "will record",
+          "has recorded",
+          "is recording"
+        ],
+        "optionsZh": [
+          "过去完成时",
+          "一般将来时",
+          "现在完成时",
+          "现在进行时"
+        ],
+        "answer": 0,
+        "explanation": "entered是过去的参照点，记名字在此之前已完成，用had recorded。",
+        "tag": "grammar"
+      },
+      {
+        "prompt": "Please check the waiting list ___ before the office closes.",
+        "promptZh": "请每天在办公室关门前核对候补名单。",
+        "options": [
+          "day every",
+          "every day",
+          "everyday",
+          "daily's"
+        ],
+        "optionsZh": [
+          "错误词序",
+          "每天，时间状语",
+          "日常的，形容词",
+          "错误形式"
+        ],
+        "answer": 1,
+        "explanation": "句子缺少表示频率的状语。every day分开写，everyday主要放在名词前。",
+        "tag": "grammar"
+      },
+      {
+        "prompt": "Being on the list does not ___ a place on the tour.",
+        "promptZh": "列入候补名单并不能保证获得参观名额。",
+        "options": [
+          "guaranteeing",
+          "guaranteed",
+          "guarantee",
+          "guarantees"
+        ],
+        "optionsZh": [
+          "现在分词",
+          "过去式或过去分词",
+          "动词原形",
+          "第三人称单数"
+        ],
+        "answer": 2,
+        "explanation": "does not后接动词原形。整句主语是Being on the list。",
+        "tag": "grammar"
+      },
+      {
+        "prompt": "Only after the reply arrived ___ the next student.",
+        "promptZh": "收到回复之后，工作人员才联系了下一名学生。",
+        "options": [
+          "the staff did contact",
+          "the staff contacted",
+          "contacting the staff",
+          "did the staff contact"
+        ],
+        "optionsZh": [
+          "陈述语序",
+          "陈述语序",
+          "非谓语短语",
+          "助动词提前"
+        ],
+        "answer": 3,
+        "explanation": "Only引出的时间状语放在句首，主句部分倒装；过去时用did，contact保持原形。",
+        "tag": "grammar"
+      }
+    ],
+    "reading": {
+      "title": "Ten Minutes at the Desk",
+      "titleZh": "服务台的十分钟",
+      "level": "四级原创限时阅读",
+      "topic": "模考查漏：读出规则里的条件和例外",
+      "passage": "A university library kept a small room for students who needed to record interviews. The notice on its door said that staff could offer a booking to someone else if the student failed to arrive within ten minutes of the starting time. A second line explained that students should report to the desk as soon as they arrived.\n\nOn Tuesday Mei reached the desk at three minutes past two for a two o'clock booking. A member of staff wrote down her name. The last group was still inside the room, so Mei sat outside until a quarter past two. When a student on the waiting list saw her enter, he wondered why the rule had been ignored. He had noticed the time on the door clock but had missed her visit to the desk.\n\nThe librarian showed him which time counted. The rule gave staff a way to fill a room when someone was absent. It also protected a student who arrived on time but had to wait for the library. The waiting list offered a chance to use an empty room. It gave no promise that a particular room would become available.",
+      "passageZh": "一所大学的图书馆留了一间小房间，供需要录制访谈的学生使用。门上的通知写着，如果预约人未在预约开始后的十分钟内到达，工作人员可以把这个时段让给别人。第二行还说明，学生一到就应去服务台报到。\n\n星期二，梅预约了两点的房间，两点零三分就到了服务台。一位工作人员记下她的名字。上一组还在房间里，梅便坐在外面，一直等到两点一刻。一名在候补名单上的学生看到她进去，纳闷工作人员为什么没按规定办。他注意到了门上时钟显示的时间，却没看到她去服务台报到。\n\n馆员向他说明了该按哪个时间计算。有人缺席时，这项规定让工作人员可以把房间安排给别人。学生如果按时到了，却因图书馆方面的原因必须等待，也能得到保障。排进候补名单意味着有机会使用空房间，至于某个房间是否一定会空出来，馆方并没有作出承诺。",
+      "questions": [
+        {
+          "prompt": "Which time did the library use for Mei's booking?",
+          "promptZh": "图书馆按哪个时间判断梅的预约是否有效？",
+          "options": [
+            "Ten minutes past two, when the waiting period ended.",
+            "A quarter past two, when she entered the room.",
+            "Three minutes past two, when she reported to the desk.",
+            "Two o'clock, when the previous group should have left."
+          ],
+          "optionsZh": [
+            "两点十分，十分钟期限结束时。",
+            "两点一刻，她走进房间时。",
+            "两点零三分，她到服务台报到时。",
+            "两点整，上一组本应离开时。"
+          ],
+          "answer": 2,
+          "explanation": "通知要求到服务台报到。第二段分开给出了报到时间和实际进房时间。",
+          "tag": "reading"
+        },
+        {
+          "prompt": "Why did the waiting student question the decision?",
+          "promptZh": "候补学生为什么对这一决定感到困惑？",
+          "options": [
+            "He saw staff change the time on the door clock.",
+            "He had been promised this particular room at two.",
+            "He thought the previous group had cancelled its booking.",
+            "He saw Mei enter late and did not see her report earlier."
+          ],
+          "optionsZh": [
+            "他看见工作人员调整了门上的时钟。",
+            "有人答应他两点一定能用这个房间。",
+            "他以为上一组取消了预约。",
+            "他看到梅较晚才进房间，却没看到她早已报到。"
+          ],
+          "answer": 3,
+          "explanation": "第二段末句用but连接他看到的和他错过的两件事，说明了误会怎样发生。",
+          "tag": "reading"
+        },
+        {
+          "prompt": "What could staff do if a student never reported to the desk?",
+          "promptZh": "如果预约人一直没有报到，工作人员可以怎样处理？",
+          "options": [
+            "Offer the slot to another student once the ten minutes had passed.",
+            "Give the room away as soon as the starting time arrived.",
+            "Ask the previous group to find the missing student.",
+            "Promise the room in advance to every student on the list."
+          ],
+          "optionsZh": [
+            "十分钟过去后，把该时段让给另一名学生。",
+            "预约时间一到就把房间给别人。",
+            "让上一组去寻找缺席者。",
+            "提前向每个候补学生保证都能用到这个房间。"
+          ],
+          "answer": 0,
+          "explanation": "第一段could表示允许，if引出条件；两点整还没到十分钟期限。",
+          "tag": "reading"
+        },
+        {
+          "prompt": "Which summary best fits the notice?",
+          "promptZh": "哪项最准确地概括了这则通知？",
+          "options": [
+            "The library allows every interview to last ten extra minutes.",
+            "Reporting on arrival protects a booking while unused slots may go to others.",
+            "Anyone waiting outside a room will get the next turn.",
+            "Using a room depends only on when its door opens."
+          ],
+          "optionsZh": [
+            "图书馆允许每场访谈都延长十分钟。",
+            "到场报到可保留预约，未使用的时段也有机会安排给他人。",
+            "在房间外等候的人都保证能接着使用。",
+            "能否用房间完全取决于门何时打开。"
+          ],
+          "answer": 1,
+          "explanation": "末段说明这项规定兼顾已按时报到者与候补者。最后一句限定了候补能获得的权利。",
+          "tag": "reading"
+        }
+      ]
+    },
+    "listening": {
+      "title": "A Place on the Waiting List",
+      "level": "四级原创短篇 · 浏览器合成朗读",
+      "topic": "模考查漏：读出规则里的条件和例外",
+      "passage": "This message is for students on the waiting list for Saturday's tour. If a place becomes available, we will email the first person in line. Please reply by six this evening to accept the place. Opening the email alone will not reserve your seat. If you can no longer come, a short reply will help us. We can then contact the next student before the office closes. The tour still starts at nine tomorrow morning.",
+      "passageZh": "这则消息给在周六参观活动候补名单上的同学。如果有名额空出，我们会给排在最前面的人发邮件。请在今晚六点前回复，确认接受名额。只打开邮件并不能为你保留座位。如果你已经不能参加，简短回复一下就能帮到我们。这样我们就能在办公室关门前联系下一位同学。参观活动仍在明天上午九点开始。",
+      "questions": [
+        {
+          "prompt": "How can a student accept an offered place?",
+          "promptZh": "收到名额通知的学生怎样才能确认参加？",
+          "options": [
+            "Join the waiting list again at six.",
+            "Contact the next person on the list.",
+            "Reply to the email by six this evening.",
+            "Open the email before nine tomorrow morning."
+          ],
+          "optionsZh": [
+            "六点重新加入候补名单。",
+            "联系候补名单上的下一位。",
+            "在今晚六点前回复邮件。",
+            "在明早九点前打开邮件。"
+          ],
+          "answer": 2,
+          "explanation": "听到reply by six后，下一句又说明只打开邮件不能保留座位。",
+          "tag": "listeningChoice"
+        },
+        {
+          "prompt": "Why should someone who cannot come send a reply?",
+          "promptZh": "已经不能参加的人为什么也应回复？",
+          "options": [
+            "Staff can move the tour to a later date.",
+            "The student can claim two seats next time.",
+            "The office needs to check the starting time.",
+            "Staff can offer the place to the next student in time."
+          ],
+          "optionsZh": [
+            "工作人员可以把参观推迟到另一天。",
+            "该学生下次可以领取两个名额。",
+            "办公室需要核对出发时间。",
+            "工作人员能及时把名额给下一位同学。"
+          ],
+          "answer": 3,
+          "explanation": "听到then后留意结果，回复使工作人员能在下班前联系下一位。",
+          "tag": "listeningChoice"
+        }
+      ]
+    },
+    "sent": {
+      "text": "The rule that the librarian explained protected students who had already reported to the desk.",
+      "main": "The rule protected students.",
+      "mainZh": "这项规定保护了学生。",
+      "translation": "馆员解释的那项规定保护了已经到服务台报到的学生。",
+      "core": [
+        "rule",
+        "protected",
+        "students"
+      ],
+      "keywords": [
+        "规定",
+        "保护",
+        "学生"
+      ],
+      "structure": "that the librarian explained修饰rule，who had already reported to the desk修饰students。主句谓语是protected。",
+      "grammar": [
+        "that the librarian explained修饰rule，who had already reported to the desk修饰students。主句谓语是protected。"
+      ],
+      "examTip": "工作日150分钟。词汇35分钟完成40词学习与默写。语法15分钟做6题。核心听力25分钟，盲听做2题、分段听写、跟读与脱稿复述；若12月7日整卷有听错条件的一题，用最后3分钟回听原录音。核心阅读20分钟，前9分钟限时完成4题，余时圈条件词并复查原卷一道错题的证据。主干与翻译15分钟，分析1句，译2句，在昨日作文或翻译中检查一个主句谓语。泛读听说30分钟，完成2题并用30—60秒复述。复盘10分钟写下一个改变答案的条件和下次检查它的动作。原卷记录缺失时，用当天材料举例；可选60分钟保底版。",
+      "level": "四级长难句",
+      "topic": "模考查漏：读出规则里的条件和例外"
+    },
+    "trans": [
+      {
+        "source": "请在今天下午六点前回复，即使你不能参加。",
+        "answer": "Please reply by six this evening, even if you cannot attend.",
+        "alternative": "Please reply by six this evening even if you cannot come.",
+        "acceptedAnswers": [
+          "Please reply by six this evening, even if you cannot attend.",
+          "Please reply by six this evening even if you cannot come."
+        ],
+        "keywords": [
+          "reply",
+          "six",
+          "even if"
+        ],
+        "grammar": "by表示截止时间；even if引出让步条件。",
+        "chunks": [
+          "reply by six",
+          "even if you cannot attend"
+        ],
+        "level": "四级翻译",
+        "topic": "模考查漏：读出规则里的条件和例外"
+      },
+      {
+        "source": "那位按时报到的学生已经准备好了。",
+        "answer": "The student who reported on time is ready.",
+        "alternative": "The student who checked in on time is ready.",
+        "acceptedAnswers": [
+          "The student who reported on time is ready.",
+          "The student who checked in on time is ready."
+        ],
+        "keywords": [
+          "student",
+          "on time",
+          "is ready"
+        ],
+        "grammar": "who引出定语从句，ready是形容词，主句需要系动词is。",
+        "chunks": [
+          "the student who reported on time",
+          "is ready"
+        ],
+        "level": "四级翻译",
+        "topic": "模考查漏：读出规则里的条件和例外"
+      }
+    ]
   }
 }

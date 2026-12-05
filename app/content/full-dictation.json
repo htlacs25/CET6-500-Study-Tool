@@ -2757,5 +2757,65 @@
       "text": "Save the corrected list for planning our next event.",
       "zh": "保存更正名单，供计划下次活动使用。"
     }
+  ],
+  "2026-12-07": [
+    {
+      "text": "This is a message for students waiting for a parcel today.",
+      "zh": "这是给今天等包裹的同学的一则通知。"
+    },
+    {
+      "text": "Our first notice means that the delivery van has arrived.",
+      "zh": "第一条通知表示送货车已经到站。"
+    },
+    {
+      "text": "We still need to sort the boxes and scan them.",
+      "zh": "我们还要分拣箱子并扫码。"
+    },
+    {
+      "text": "Please wait for the message that includes your collection code.",
+      "zh": "请等到收到含有取件码的消息。"
+    },
+    {
+      "text": "That message also tells you which shelf to visit.",
+      "zh": "那条消息还会告诉你去哪个货架。"
+    },
+    {
+      "text": "If it arrives during class, you can come afterwards.",
+      "zh": "如果上课时收到消息，可以下课再来。"
+    },
+    {
+      "text": "The desk will stay open until seven this evening.",
+      "zh": "服务台今晚七点才关门。"
+    }
+  ],
+  "2026-12-08": [
+    {
+      "text": "This message is for students on the waiting list for Saturday's tour.",
+      "zh": "这则消息给在周六参观活动候补名单上的同学。"
+    },
+    {
+      "text": "If a place becomes available, we will email the first person in line.",
+      "zh": "如果有名额空出，我们会给排在最前面的人发邮件。"
+    },
+    {
+      "text": "Please reply by six this evening to accept the place.",
+      "zh": "请在今晚六点前回复，确认接受名额。"
+    },
+    {
+      "text": "Opening the email alone will not reserve your seat.",
+      "zh": "只打开邮件并不能为你保留座位。"
+    },
+    {
+      "text": "If you can no longer come, a short reply will help us.",
+      "zh": "如果你已经不能参加，简短回复一下就能帮到我们。"
+    },
+    {
+      "text": "We can then contact the next student before the office closes.",
+      "zh": "这样我们就能在办公室关门前联系下一位同学。"
+    },
+    {
+      "text": "The tour still starts at nine tomorrow morning.",
+      "zh": "参观活动仍在明天上午九点开始。"
+    }
   ]
 }
